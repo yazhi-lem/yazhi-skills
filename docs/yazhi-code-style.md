@@ -59,6 +59,17 @@ Scope: The concrete style rules behind `code-designer` and `code-architect`. Rea
 - **Alt text is part of the asset.** Decorative images use empty alt; informative images say what the reader needs, not the filename.
 - **Do not bake Tamil into an image.** Live text remains selectable, searchable, and screen-readable.
 
+
+## Internal companions
+
+The shared skills stay portable. The repo-specific paths, commands, and invariants live in the consuming repo:
+
+| Repo | Read |
+|---|---|
+| `yazhi-api` | `AGENTS.md`, `.yazhi/README.md`, `.yazhi/skills/api-components`, `.yazhi/skills/architecture`, `.yazhi/skills/design`, `.yazhi/skills/testing` |
+| `yazhi-dev` | `AGENTS.md`, `docs/SITE.md`, `src/README.md`, `brand-kit/`, `packages/README.md` |
+
+When a shared rule and a repo companion disagree, the repo's current `CONTEXT.md` / `docs/GUIDE.md` / `docs/SITE.md` wins for that repository.
 ## Review checklist
 
 - [ ] The owning repo's `CONTEXT.md` / `docs/GUIDE.md` / `docs/SITE.md` was read before the design.
