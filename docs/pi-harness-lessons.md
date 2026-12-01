@@ -22,6 +22,23 @@ Pi ships a small core on purpose: model requests, tool calls, sessions, and reso
 | Subagent example uses isolated processes for `scout` → `planner` → `worker` → `reviewer`; project-local agents require trust and confirmation. | Delegate recon/review for context isolation, but never load project agents from untrusted repos. | `yazhi-code-design`, `yazhi-code-handoff` |
 | `/handoff` generates a self-contained prompt with context, decisions, files, and next task; the user reviews the draft before a new session. | A handoff note must stand alone without the old conversation. | `yazhi-code-handoff` |
 
+
+## Recent session signals (2026-11-28 → 12-01)
+
+Parsed 11 recent Pi sessions across the skills, API, workspace, Capitol, and Open Sangam checkouts. The failures cluster into a few repeatable shapes; each now has an owning rule.
+
+| Signal | Seen | Rule | Owner |
+|---|---:|---|---|
+| Script tracebacks from assumed JSON/YAML fields or paths | 14 | Print one record and its keys before sorting; `test -e` before reading a path | `yazhi-code-debug` |
+| `rg`/`grep` "failed" with no output | 9 | Exit 1 means no match, not a broken tool; use `|| true` or `-c` | `yazhi-code-debug` |
+| Exit 137/143 after `pkill` or timeout | 9 | A signal exit is not proof of failure; check the process and port | `yazhi-code-debug` |
+| Missing files from plan-era paths | 8 | Resolve paths from the repo root; verify before scripting | `yazhi-code-orient` |
+| Shell quoting and heredoc failures | 4 | Put multi-line automation in a temp script and quote the delimiter | `yazhi-code-implement` |
+| Stacked-PR conflicts and assumed merge metadata | 4 | Read the real base/head graph; simulate in a disposable worktree | `org-cross-repo-change` |
+| Stale generated bundles after a skill edit | 1 | Rebuild and prune `dist/skills/<old>.skill` before commit | `yazhi-code-maintain`, `skill-authoring` |
+
+The common thread is not model quality; it is **unverified assumptions about the environment** — a path, a field name, an exit code, a dependency graph. The skills now ask for one cheap observation before the expensive action.
+
 ## Resulting yazhi-code set
 
 Core path: `orient` → `frame` → `design` → `standards` → `implement` → `handoff` → `deliver`.

@@ -30,7 +30,7 @@ Every skill lives at `skills/<category>/<skill-name>/SKILL.md`. The directory na
 
 ## Review checklist for a new skill PR
 
-Run `python3 scripts/build_index.py && python3 scripts/validate_skills.py` first — it mechanises every row below that a script can check, plus `skills.json` and the plugin manifest. Review by hand only what it can't judge; the validator requires 3+ numbered steps and 3+ named anti-patterns, so stubs fail CI.
+Run `python3 scripts/build_index.py && python3 scripts/validate_skills.py` first — it mechanises the script-checkable rows, `skills.json`, and the plugin manifest. Review only what it cannot judge; the validator catches stubs.
 
 | Check | How to verify |
 |---|---|
@@ -53,6 +53,8 @@ Run `python3 scripts/build_index.py && python3 scripts/validate_skills.py` first
 - **Generic essay body.** Platitudes with no numbers, checklist, or table — reads like a blog post, not something an agent can execute.
 - **Duplicating a sibling skill's content** instead of cross-referencing it — two sources of truth that drift apart.
 - **Missing anti-patterns section**, or one filled with vague entries like "don't write bad code" instead of named, specific failures with a reason.
-- **Undated status snapshot.** A phase table with no verified date looks authoritative forever and quietly becomes wrong; date it and link the index that owns it.
+- **Undated status snapshot.** An undated phase table looks authoritative forever and quietly becomes wrong.
+
+- **Retiring a skill.** Delete the directory, remove its README row and update the count, delete `dist/skills/<name>.skill`, fix inbound references, then run the three build checks.
 
 See `mcp-server-development`, `cli-tool-design`, and `api-design` as worked examples; see `org-plan-reset-recovery` for how dated plans are retired.

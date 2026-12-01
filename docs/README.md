@@ -6,8 +6,9 @@ Documentation index for the yazhi-skills repository.
 
 | Document | Covers |
 |---|---|
-| [`../README.md`](../README.md) | Install, catalog (117 skills), contribution workflow |
+| [`../README.md`](../README.md) | Install, catalog (119 skills), contribution workflow |
 | [`choose-a-skill.md`](./choose-a-skill.md) | Task/audience front door for maintainers, developers, designers, and commons |
+| [`yazhi-code-style.md`](./yazhi-code-style.md) | Concrete code, architecture, and image style for the Python service and Next.js site |
 | [`../collections/README.md`](../collections/README.md) | Human-facing split of the catalog by audience/domain |
 | [`skill-efficiency.md`](./skill-efficiency.md) | Conciseness, routing, and status-claim rules for skills |
 | [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) | Hard review: duplicate triggers, stale facts, consistency debt, consolidation plan |

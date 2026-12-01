@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 117 skills in this repo.
+Scope: A task-first front door for the 119 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -68,12 +68,14 @@ Stages 3 and 4 both consult [`yazhi-code-standards`](../skills/yazhi-code/yazhi-
 
 ## Code support loop
 
-The core pipeline handles a change from idea to client. These ten skills handle the work around it in any repository, and each can open a new frame rather than expanding the current one.
+The core pipeline handles a change from idea to client. These twelve skills handle the work around it in any repository, and each can open a new frame rather than expanding the current one.
 
 | Situation | Skill | What it produces |
 |---|---|---|
 | Start a contributor session | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md) | Person, Plane task, repo, and first move |
 | New repo or unfamiliar task | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | Read-only map: truth source, gates, boundary, risks |
+| Cross-boundary or scaling design | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) | Ownership, contracts, data, failure, observability, rollout |
+| Readable code or image/asset design | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) | Names, boundaries, types, tokens, and asset rules |
 | Daily queue and light review across repos | [`yazhi-work-status`](../skills/org/yazhi-work-status/SKILL.md) | Dated queue plus JSON handoff |
 | Turn review findings into GitHub actions | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) | Sanitized, idempotent comments and routed next actions |
 | Build/test/runtime failure with unknown cause | [`yazhi-code-debug`](../skills/yazhi-code/yazhi-code-debug/SKILL.md) | Repro, root cause, regression check, recovery note |
