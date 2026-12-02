@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 119,
+  "count": 121,
   "categories": [
     {
       "id": "org",
@@ -89,7 +89,7 @@
       "id": "yazhi-code",
       "title": "Yazhi Code",
       "path": "skills/yazhi-code",
-      "count": 14
+      "count": 16
     },
     {
       "id": "yazhi-purpose",
@@ -692,6 +692,18 @@
       "category": "design",
       "path": "skills/design/visual-design/SKILL.md",
       "description": "Use when designing or reviewing a screen, component, or visual asset and you need concrete decisions on hierarchy, spacing, typography, color/contrast, and interaction states. Helps you ship a layout that reads at real sizes instead of relying on taste; for Tamil glyph shaping use tamil-localization."
+    },
+    {
+      "name": "code-architect",
+      "category": "yazhi-code",
+      "path": "skills/yazhi-code/code-architect/SKILL.md",
+      "description": "Use when a change crosses a module, service, package, or client boundary and you need a scalable design that stays readable — contracts, data ownership, failure modes, observability, and rollout. Helps you keep the service thin and the site composable; concrete code and asset style belongs to `code-designer`."
+    },
+    {
+      "name": "code-designer",
+      "category": "yazhi-code",
+      "path": "skills/yazhi-code/code-designer/SKILL.md",
+      "description": "Use when designing or reviewing code and visual assets for readability and scale in a Python service or a Next.js site — naming, module and component boundaries, type contracts, design tokens, and image assets. Helps you follow the consuming repository's style profile instead of inventing a second one; architecture belongs to `code-architect`."
     },
     {
       "name": "yazhi-code-action",

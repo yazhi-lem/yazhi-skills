@@ -15,7 +15,7 @@ Not sure which one to use? [`docs/choose-a-skill.md`](../docs/choose-a-skill.md)
 | `org/` | Internal ways of working: ethos, doc colors, healthy code, PRs, releases, operating rhythm, contributor session init, daily work status, and cross-repo workflows |
 | `tools/` | `skill-authoring` (contract), `technical-documentation` (doc contract), Google style adoption, API/CLI/MCP design |
 | `design/` | `visual-design` — hierarchy, spacing, type, contrast, states, real-content checks |
-| `yazhi-code/` | Idea-to-client pipeline (`orient` → `frame` → `design` → `implement` → `handoff` → `deliver`), shared `standards`, and support loop (`debug`, `refactor`, `prune`, `maintain`, `writeup`, `action`, `improve`) |
+| `yazhi-code/` | Idea-to-client pipeline (`orient` → `frame` → `design` → `implement` → `handoff` → `deliver`), shared `standards`, and support loop (`debug`, `refactor`, `prune`, `maintain`, `writeup`, `action`, `improve`, `code-designer`, `code-architect`) |
 | `yazhi-purpose/` | `purpose-gate` (sovereign, Tamil-native, open by default) and `yazhi-review` (security/code/language verdict) |
 | `indic/` | Evolving multilingual/multicultural skills: scripts, transliteration, content, localization, cultural register |
 

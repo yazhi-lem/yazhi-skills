@@ -9,6 +9,8 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md), then the repo's own docs |
 | Start a contributor session | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md), then [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) |
 | Decide if a feature belongs | [`yazhi-purpose-gate`](../skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) |
+| Design the code and assets | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) |
+| Design a cross-boundary change | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) |
 | Run a change from idea to client | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md) → [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) → `frame` → `design` → `implement` → `handoff` → `deliver` |
 | Final verdict before merge | [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) |
 | Run the organization cadence | [`yazhi-ops`](../skills/org/yazhi-ops/SKILL.md), [`yazhi-daily-rhythm`](../skills/org/yazhi-daily-rhythm/SKILL.md) |

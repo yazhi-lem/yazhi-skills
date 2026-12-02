@@ -9,6 +9,8 @@ For developers, reviewers, and forward-deployed engineers.
 | Interface design | [`api-design`](../skills/tools/api-design/SKILL.md), [`cli-tool-design`](../skills/tools/cli-tool-design/SKILL.md), [`mcp-server-development`](../skills/tools/mcp-server-development/SKILL.md) |
 | Start a contributor session | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md) |
 | Better-code standard | [`yazhi-code-standards`](../skills/yazhi-code/yazhi-code-standards/SKILL.md) |
+| Cross-boundary architecture | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) |
+| Readable code and image/asset design | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) |
 | Debug unknown failure | [`yazhi-code-debug`](../skills/yazhi-code/yazhi-code-debug/SKILL.md) |
 | Refactor without behavior change | [`yazhi-code-refactor`](../skills/yazhi-code/yazhi-code-refactor/SKILL.md) |
 | Prune dead code, deps, and duplication | [`yazhi-code-prune`](../skills/yazhi-code/yazhi-code-prune/SKILL.md) |

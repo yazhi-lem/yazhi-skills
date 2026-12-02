@@ -22,7 +22,7 @@ Repos rot between features: a generated index goes stale, a status page keeps a 
 | Check | Healthy signal | Action when not |
 |---|---|---|
 | Build / test gate | Declared command passes, result named | Record command and failure; open a debug frame |
-| Generated artifacts | `--check` or equivalent is clean | Regenerate in a separate PR with the source change |
+| Generated artifacts | `--check` is clean and no stale per-skill bundles remain | Regenerate in a separate PR; delete `dist/skills/<old>.skill` when retiring a skill |
 | Current docs | Dated `Status/Owner/Verified`, live links | Flag owner; use `org-plan-reset-recovery` |
 | Conventions | Formatter/linter clean; skill/index consistent | Point to `yazhi-code-standards` |
 | Toolchain drift | Declared and CI versions match | One candidate improvement, no upgrade here |

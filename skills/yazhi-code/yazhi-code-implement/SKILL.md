@@ -30,8 +30,10 @@ Pi runs turns of model output plus tool calls; steering arrives between turns, f
 
 1. **Checkpoint before edits.** Commit, branch, or stash before a multi-file slice; Pi's own checkpoint example takes a stash at `turn_start`.
 2. **Batch independent reads.** Use parallel tools or a sandboxed script for `read`/`grep`/`find`; write large output to a file and return only the decision-relevant excerpt.
-3. **Write the recovery note.** After each slice, record outcome, constraints, done/in-progress/blocked, decisions, next step, critical context, and modified files. Compaction keeps that summary, not every tool result.
-4. **Stop cleanly.** When the slice is verified, stop. A queued follow-up is a new frame, not hidden scope.
+3. **Keep automation in a temp script.** Nested heredocs and unmatched quotes are the most common tool-loop failure; write multi-line Python or shell to a file, then run it.
+4. **Read exit codes correctly.** `rg`/`grep` exit 1 means no match, not a broken tool; verify paths with `test -e` before reading. A signal exit after `pkill` or a timeout is not proof of failure — check the process and port.
+5. **Write the recovery note.** After each slice, record outcome, constraints, done/in-progress/blocked, decisions, next step, critical context, and modified files. Compaction keeps that summary, not every tool result.
+6. **Stop cleanly.** When the slice is verified, stop. A queued follow-up is a new frame, not hidden scope.
 
 ## Prompting techniques that reduce rework
 
