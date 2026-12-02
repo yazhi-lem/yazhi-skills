@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 117 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 119 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -71,12 +71,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 117 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 119 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 117 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 119 reference files.
 
-Those 117 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 117 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 119 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 119 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -102,16 +102,18 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (117 skills)
+## Catalog (119 skills)
 
 ### Agentic (agentic)
 
-Designing agents that run without a human watching: bounded loops, idempotent side effects, and a trust boundary that survives prompt injection.
+Designing and operating agents that run without a human watching: bounded loops, idempotent side effects, a trust boundary that survives prompt injection, the platform seams a framework's tests never cover, and an explicit language contract for a multilingual harness.
 
 | Skill | Covers |
 | --- | --- |
-| [`agentic-reliability`](skills/agentic/agentic-reliability/SKILL.md) | Idempotency, bounded loops, checkpoints, and measurable success conditions |
+| [`agentic-reliability`](skills/agentic/agentic-reliability/SKILL.md) | Idempotency, bounded loops, checkpoints, honest degradation, measurable success conditions |
 | [`agentic-security`](skills/agentic/agentic-security/SKILL.md) | Prompt injection, least privilege, and human confirm for irreversible actions |
+| [`agent-platform-hardening`](skills/agentic/agent-platform-hardening/SKILL.md) | Registration, config, transport, provenance, fallback, and eval seams of an agent service |
+| [`harness-language-contract`](skills/agentic/harness-language-contract/SKILL.md) | Script/romanized/mixed detection, register, think-vs-answer language, tag validation |
 
 ### Go-To-Market (gtm)
 

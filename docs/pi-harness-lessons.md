@@ -5,6 +5,10 @@ Scope: What the Pi coding agent harness actually does, and which `yazhi-code` sk
 
 Sources read from `<pi-package>/`: `README.md`; `docs/skills.md`, `how-pi-works.md`, `sessions.md`, `compaction.md`, `security.md`, `codemode.md`, `prompt-templates.md`, `sdk.md`; and the `examples/extensions/` implementations for git checkpoints, permission gates, plan mode, subagents, dirty-repo guards, confirm-destructive, and handoff.
 
+## Two harnesses, two skills
+
+This document is about the **coding** harness — Pi, the tool that edits repositories. A **product** harness — the pipeline that takes a user query, picks a language and register, calls a model, and returns an answer — has its own lessons and its own owners: `agent-platform-hardening` covers its registration, config, provenance, fallback, and eval seams, and `harness-language-contract` covers script, register, and think-vs-answer language. Do not carry a coding-harness rule (sessions, compaction, checkpoints) into product behaviour.
+
 Pi ships a small core on purpose: model requests, tool calls, sessions, and resources. Subagents, plan mode, and extra safety gates are examples/packages, not defaults. We should copy the patterns, not assume the features exist.
 
 ## What Pi does

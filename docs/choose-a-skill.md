@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 117 skills in this repo.
+Scope: A task-first front door for the 119 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -31,6 +31,7 @@ Rules of thumb: every repo map or status note is dated orientation, not the sour
 | Review a normal PR diff | [`secure-code-review`](../skills/security/secure-code-review/SKILL.md) | Use `pr-loophole-review` only when a control looks bypassed; `codebase-vulnerability-audit` is for whole-codebase sweeps |
 | Design a trust boundary | [`threat-modeling`](../skills/security/threat-modeling/SKILL.md) | `secure-design-patterns` for the code shape; `llm-security-review` for LLM/agent features |
 | Build an unattended agent | [`agentic-reliability`](../skills/agentic/agentic-reliability/SKILL.md) + [`agentic-security`](../skills/agentic/agentic-security/SKILL.md) | `gui-agent-design` only for screenshot/coordinate control |
+| Operate an agent platform or harness | [`agent-platform-hardening`](../skills/agentic/agent-platform-hardening/SKILL.md) + [`harness-language-contract`](../skills/agentic/harness-language-contract/SKILL.md) | `llm-evaluation` for the golden set; `api-design` for the wire contract |
 | Build LLM features | [`prompt-engineering`](../skills/ai-ml/prompt-engineering/SKILL.md), [`rag-pipeline-design`](../skills/ai-ml/rag-pipeline-design/SKILL.md), [`llm-evaluation`](../skills/ai-ml/llm-evaluation/SKILL.md), [`model-monitoring`](../skills/ai-ml/model-monitoring/SKILL.md) | Pick the stage you are in; `fine-tuning-workflow` is for training decisions |
 | Handle Tamil strings or input | [`tamil-text-processing`](../skills/tamil/tamil-text-processing/SKILL.md) for code; [`tamil-input-methods`](../skills/tamil/tamil-input-methods/SKILL.md) for keyboards; [`tamil-morphology-nlp`](../skills/tamil/tamil-morphology-nlp/SKILL.md) for search/NLP | `tamil-aksharas` / `tamil-swaram-vowels` are reference inventories, not workflows |
 | Deploy to a customer | [`poc-to-production`](../skills/fde/poc-to-production/SKILL.md) → [`deployment-runbook`](../skills/fde/deployment-runbook/SKILL.md) | `fde-support-escalation` / `incident-response` after go-live |

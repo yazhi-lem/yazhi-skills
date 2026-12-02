@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 117,
+  "count": 119,
   "categories": [
     {
       "id": "org",
@@ -17,7 +17,7 @@
       "id": "agentic",
       "title": "Agentic",
       "path": "skills/agentic",
-      "count": 2
+      "count": 4
     },
     {
       "id": "gtm",
@@ -196,6 +196,12 @@
       "description": "Use when starting a work day, preparing the digest, or asking what is open and what needs attention across all repos. Produces a dated PR/issue queue with a ten-minute light review on relevance, quality, testing, readability, and size, plus a JSON handoff for `yazhi-code-action`; the scan itself never posts, labels, or merges."
     },
     {
+      "name": "agent-platform-hardening",
+      "category": "agentic",
+      "path": "skills/agentic/agent-platform-hardening/SKILL.md",
+      "description": "Use when an agent framework already works in tests and demos and you now have to operate it — registering agents, wiring config, exposing it over a real transport, or auditing why a well-built framework still feels like a demo. Helps you close the seams (registry, config, provenance, fallback, eval) that a framework's own test suite never covers."
+    },
+    {
       "name": "agentic-reliability",
       "category": "agentic",
       "path": "skills/agentic/agentic-reliability/SKILL.md",
@@ -206,6 +212,12 @@
       "category": "agentic",
       "path": "skills/agentic/agentic-security/SKILL.md",
       "description": "Use when an agent can call tools, read untrusted content, or act on the user's behalf — and you need to stop prompt injection, privilege escalation, and data exfiltration before the agent ships. Helps you separate the agent's instructions from untrusted input and bound what a compromised agent can do."
+    },
+    {
+      "name": "harness-language-contract",
+      "category": "agentic",
+      "path": "skills/agentic/harness-language-contract/SKILL.md",
+      "description": "Use when an agent harness serves more than one language or register — Tamil script, romanized \"Tanglish\", code-mixed input, English — and must decide what language to think in and what language to answer in. Helps you make language an explicit, validated contract instead of a heuristic buried in a prompt, so a multilingual product stops answering in the wrong language."
     },
     {
       "name": "channel-and-partnerships",

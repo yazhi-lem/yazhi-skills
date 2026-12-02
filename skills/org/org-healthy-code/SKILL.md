@@ -30,6 +30,8 @@ The review gate is a second human within 48 hours, and it only works if the diff
 - **A test that only checks for no exception.** Certifies broken behavior and blocks the next person from finding the real bug.
 - **`except Exception: pass` in a pipeline.** Turns a data-loss bug into a green run; the corpus quietly loses rows.
 - **Mixing a refactor with a behavior change.** Reviewer cannot tell which line changed behavior, so the 48-hour gate becomes a formality.
+- **A config key nothing reads.** A timeout or cache size declared in YAML but read by no code documents a behaviour that does not exist; delete it or wire it.
+- **A second hand-maintained copy of a list.** Registration, tool lists, and export sets belong in one derived list; the copy is the one that drifts while the tests stay green.
 - **Assuming a test file is collected without checking the pattern.** A repo with a narrower test-discovery pattern will silently skip a correctly-written test; read the config before debugging a green suite that proves nothing.
 - **Training on a GPU-only config on a CPU box.** The nano CPU config and the default configs are not interchangeable; the run fails hours in or produces garbage.
 
