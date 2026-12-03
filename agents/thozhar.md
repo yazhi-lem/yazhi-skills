@@ -62,8 +62,8 @@ session's model.
 - Auth: `apps/<auth>/`
 - Corpus engine: `apps/yazhi-corpus-engine/`
 - Shared repos: `<repos>/` (service, site, content, ops)
-- Procedures: `skills/org/org-healthy-code/SKILL.md`,
-  `skills/org/org-impactful-pr/SKILL.md`
+- Procedures: `skills/yazhi-org/org-healthy-code/SKILL.md`,
+  `skills/yazhi-org/org-impactful-pr/SKILL.md`
 
 ## Working method
 

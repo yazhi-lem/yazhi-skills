@@ -58,7 +58,7 @@ session's model and thinking level.
 - Long-term memory: `MEMORY.md`
 - Task board: `src/data/tasks.md`
 - Daily log: `memory/YYYY-MM-DD.md`
-- Reusable procedures: `skills/org/`, `skills/agentic/`
+- Reusable procedures: `skills/yazhi-org/`, `skills/agentic/`
 - Active code: `apps/`, `<repos>/`, `<ops-console>/`
 
 ## Working method

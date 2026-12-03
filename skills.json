@@ -8,9 +8,9 @@
   "count": 120,
   "categories": [
     {
-      "id": "org",
+      "id": "yazhi-org",
       "title": "Yazhi Organization",
-      "path": "skills/org",
+      "path": "skills/yazhi-org",
       "count": 15
     },
     {
@@ -107,92 +107,92 @@
   "skills": [
     {
       "name": "org-cross-repo-change",
-      "category": "org",
-      "path": "skills/org/org-cross-repo-change/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-cross-repo-change/SKILL.md",
       "description": "Use when one change must land in two or more repositories — a proto/API contract, shared language logic, a data schema, or a doc contract — and merge order matters. Helps you sequence producers before consumers and keep every repo buildable after each merge."
     },
     {
       "name": "org-doc-authoring",
-      "category": "org",
-      "path": "skills/org/org-doc-authoring/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-doc-authoring/SKILL.md",
       "description": "Use when writing a new doc and you need to pick its color — green for living state, blue for a frozen contract, orange for provisional work — and set its promotion path. Helps you stop three-way drift; file placement, size, and archive rules belong to technical-documentation."
     },
     {
       "name": "org-ethos",
-      "category": "org",
-      "path": "skills/org/org-ethos/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-ethos/SKILL.md",
       "description": "Use when a decision, doc, PR, or release needs a values check — child safety, data residency, language accuracy, or whether work belongs in the private chamber or the public one. Helps you apply the five gates and the standard of care instead of rediscovering them per project."
     },
     {
       "name": "org-healthy-code",
-      "category": "org",
-      "path": "skills/org/org-healthy-code/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-healthy-code/SKILL.md",
       "description": "Use when writing or reviewing code and the change risks becoming unreviewable — a 2,000-line diff, a silent fallback, a test that asserts nothing, or a shortcut that sends data to a foreign API. Helps you keep diffs small, local-first, and honest so the 48-hour review gate actually works."
     },
     {
       "name": "org-impactful-pr",
-      "category": "org",
-      "path": "skills/org/org-impactful-pr/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-impactful-pr/SKILL.md",
       "description": "Use when opening or reviewing a pull request in a repository and you want it to land within the 48-hour gate without rework — especially when the PR touches localized strings, child-facing code, or another repo's contract. Helps you write the scope, evidence, and honest status that a reviewer can verify instead of trust."
     },
     {
       "name": "org-issue-triage",
-      "category": "org",
-      "path": "skills/org/org-issue-triage/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-issue-triage/SKILL.md",
       "description": "Use when validating open issues and PRs across repositories after a strategy reset — aged planning imports, duplicate titles, hard dates, or PRs claiming to close issues. Helps you decide close, keep, or rewrite with evidence without silently discarding contributor work."
     },
     {
       "name": "org-plan-reset-recovery",
-      "category": "org",
-      "path": "skills/org/org-plan-reset-recovery/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-plan-reset-recovery/SKILL.md",
       "description": "Use when an old roadmap, dated issue, or archived plan resurfaces after a strategy reset and someone is about to act on it. Helps you verify what is current, cite the retirement source, and avoid resurrecting plans the team deliberately cleared."
     },
     {
       "name": "org-release",
-      "category": "org",
-      "path": "skills/org/org-release/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-release/SKILL.md",
       "description": "Use when shipping a release — a store build, a service deploy, a model checkpoint, or a public doc set — and the think-then-act rule requires a plan, an approved runbook, and a human confirm before anything changes. Helps you gate the release on safety, data residency, and rollback instead of discovering a blocker at submission."
     },
     {
       "name": "org-repo-audit",
-      "category": "org",
-      "path": "skills/org/org-repo-audit/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-repo-audit/SKILL.md",
       "description": "Use when auditing docs, task files, or configuration across multiple repositories for stale, duplicate, or unhealthy content and the team wants a reduction plan before any edits. Helps you produce a dated, evidence-backed inventory and proposal instead of deleting a live source of truth."
     },
     {
       "name": "org-service-boundaries",
-      "category": "org",
-      "path": "skills/org/org-service-boundaries/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/org-service-boundaries/SKILL.md",
       "description": "Use when deciding where a new capability belongs across a multi-repo stack — service, model, app, content, client, or site — and a local-first or sovereignty constraint is at stake. Helps you keep model weights, external APIs, and language logic in their owning repos instead of duplicating them in a client."
     },
     {
       "name": "yazhi-agency",
-      "category": "org",
-      "path": "skills/org/yazhi-agency/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/yazhi-agency/SKILL.md",
       "description": "Use when delegating a task to one or more specialist agents or roles, or when a request spans several domains and needs routing. Helps you pick the right owner, sequence the handoffs, and avoid dispatching a read-only auditor to patch code."
     },
     {
       "name": "yazhi-daily-rhythm",
-      "category": "org",
-      "path": "skills/org/yazhi-daily-rhythm/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/yazhi-daily-rhythm/SKILL.md",
       "description": "Use when starting an engineering day or when a day has gone sideways and you need the hour-by-hour recovery. Gives the four blocks, three boundaries, and close checks; for weekly/monthly cadence or escalation use yazhi-ops instead."
     },
     {
       "name": "yazhi-ops",
-      "category": "org",
-      "path": "skills/org/yazhi-ops/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/yazhi-ops/SKILL.md",
       "description": "Use when setting or running the operating cadence — the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system; for the hour-by-hour day itself use yazhi-daily-rhythm."
     },
     {
       "name": "yazhi-work-start",
-      "category": "org",
-      "path": "skills/org/yazhi-work-start/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/yazhi-work-start/SKILL.md",
       "description": "Use when an individual contributor starts a session and needs their identity, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state."
     },
     {
       "name": "yazhi-work-status",
-      "category": "org",
-      "path": "skills/org/yazhi-work-status/SKILL.md",
+      "category": "yazhi-org",
+      "path": "skills/yazhi-org/yazhi-work-status/SKILL.md",
       "description": "Use when starting a work day, preparing the digest, or asking what is open and what needs attention across all repos. Produces a dated PR/issue queue with a ten-minute light review on relevance, quality, testing, readability, and size, plus a JSON handoff for `yazhi-code-action`; the scan itself never posts, labels, or merges."
     },
     {

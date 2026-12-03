@@ -23,6 +23,6 @@ Documentation index for the yazhi-skills repository.
 ## Rules
 
 - A skill's contract is owned by `skill-authoring`; do not duplicate it here.
-- Internal ways of working (ethos, doc colors, healthy code, PRs, releases) and cross-repo workflows (daily work status, audits, triage, contract sequencing, plan recovery, service boundaries) live in `skills/org/`.
+- Internal ways of working (ethos, doc colors, healthy code, PRs, releases) and cross-repo workflows (daily work status, audits, triage, contract sequencing, plan recovery, service boundaries) live in `skills/yazhi-org/`.
 - Every SKILL.md change requires regenerated `skills.json`, plugin manifest and bundles.
 - The skill contract is portable: frontmatter stays to `name` + `description` so the same files load in Claude Code, Pi, and any Agent Skills host. Host-specific instructions live in `README.md` and `pi.md`, not in SKILL.md.

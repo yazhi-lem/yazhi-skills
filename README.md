@@ -36,7 +36,7 @@ Pi reads the same `SKILL.md` tree. Install with the preset, or point Pi at the c
 ```bash
 ./install.sh --pi            # all skills -> ~/.pi/agent/skills
 ./install.sh --pi-project    # all skills -> ./.pi/skills
-./install.sh --pi -c org     # just the org/ category
+./install.sh --pi -c yazhi-org # just the yazhi-org/ category
 ```
 
 Or add the checkout to `~/.pi/agent/settings.json` (or `.pi/settings.json`):
@@ -131,21 +131,21 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 
 | Skill | Covers |
 | --- | --- |
-| [`yazhi-work-start`](skills/org/yazhi-work-start/SKILL.md) | Contributor session init: resolve the Plane member, focus, task, repo, and first move |
-| [`org-ethos`](skills/org/org-ethos/SKILL.md) | The five அறம் rules, அன்பு in craft and review, and அகம்/புறம் chambers for private vs public work |
-| [`org-doc-authoring`](skills/org/org-doc-authoring/SKILL.md) | Green, blue and orange docs: which color, header, expiry, and promotion path |
-| [`org-healthy-code`](skills/org/org-healthy-code/SKILL.md) | Writing code that stays reviewable: small diffs, local-first, honest tests |
-| [`org-impactful-pr`](skills/org/org-impactful-pr/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
-| [`org-release`](skills/org/org-release/SKILL.md) | Releasing under எண்ணித் துணிக: runbook, rollback, safety and data-residency gates |
-| [`yazhi-ops`](skills/org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the escalation ladder |
-| [`yazhi-daily-rhythm`](skills/org/yazhi-daily-rhythm/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
-| [`yazhi-work-status`](skills/org/yazhi-work-status/SKILL.md) | Daily read-only queue across all repos: light PR/issue review on relevance, quality, testing, readability, and size |
-| [`org-repo-audit`](skills/org/org-repo-audit/SKILL.md) | Report-only audits of stale, duplicate, or unhealthy docs and task artifacts across repos |
-| [`org-issue-triage`](skills/org/org-issue-triage/SKILL.md) | Validating open issues and PRs after a strategy reset without discarding contributor work |
-| [`org-cross-repo-change`](skills/org/org-cross-repo-change/SKILL.md) | Sequencing a proto, data, or doc contract change across producer and consumer repos |
-| [`org-plan-reset-recovery`](skills/org/org-plan-reset-recovery/SKILL.md) | Checking source authority when an old roadmap or dated issue resurfaces |
-| [`org-service-boundaries`](skills/org/org-service-boundaries/SKILL.md) | Deciding which repo owns a new capability under the no-weights/local-first rules |
-| [`yazhi-agency`](skills/org/yazhi-agency/SKILL.md) | Routing work across nine roles: owner, dispatch mode, handoff contract, verification |
+| [`yazhi-work-start`](skills/yazhi-org/yazhi-work-start/SKILL.md) | Contributor session init: resolve the Plane member, focus, task, repo, and first move |
+| [`org-ethos`](skills/yazhi-org/org-ethos/SKILL.md) | The five அறம் rules, அன்பு in craft and review, and அகம்/புறம் chambers for private vs public work |
+| [`org-doc-authoring`](skills/yazhi-org/org-doc-authoring/SKILL.md) | Green, blue and orange docs: which color, header, expiry, and promotion path |
+| [`org-healthy-code`](skills/yazhi-org/org-healthy-code/SKILL.md) | Writing code that stays reviewable: small diffs, local-first, honest tests |
+| [`org-impactful-pr`](skills/yazhi-org/org-impactful-pr/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
+| [`org-release`](skills/yazhi-org/org-release/SKILL.md) | Releasing under எண்ணித் துணிக: runbook, rollback, safety and data-residency gates |
+| [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the escalation ladder |
+| [`yazhi-daily-rhythm`](skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
+| [`yazhi-work-status`](skills/yazhi-org/yazhi-work-status/SKILL.md) | Daily read-only queue across all repos: light PR/issue review on relevance, quality, testing, readability, and size |
+| [`org-repo-audit`](skills/yazhi-org/org-repo-audit/SKILL.md) | Report-only audits of stale, duplicate, or unhealthy docs and task artifacts across repos |
+| [`org-issue-triage`](skills/yazhi-org/org-issue-triage/SKILL.md) | Validating open issues and PRs after a strategy reset without discarding contributor work |
+| [`org-cross-repo-change`](skills/yazhi-org/org-cross-repo-change/SKILL.md) | Sequencing a proto, data, or doc contract change across producer and consumer repos |
+| [`org-plan-reset-recovery`](skills/yazhi-org/org-plan-reset-recovery/SKILL.md) | Checking source authority when an old roadmap or dated issue resurfaces |
+| [`org-service-boundaries`](skills/yazhi-org/org-service-boundaries/SKILL.md) | Deciding which repo owns a new capability under the no-weights/local-first rules |
+| [`yazhi-agency`](skills/yazhi-org/yazhi-agency/SKILL.md) | Routing work across nine roles: owner, dispatch mode, handoff contract, verification |
 
 ### Forward-Deployed Engineering (fde)
 

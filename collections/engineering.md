@@ -7,7 +7,7 @@ For developers, reviewers, and forward-deployed engineers.
 | Task | Skills |
 |---|---|
 | Interface design | [`api-design`](../skills/tools/api-design/SKILL.md), [`cli-tool-design`](../skills/tools/cli-tool-design/SKILL.md), [`mcp-server-development`](../skills/tools/mcp-server-development/SKILL.md) |
-| Start a contributor session | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md) |
+| Start a contributor session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) |
 | Better-code standard | [`yazhi-code-standards`](../skills/yazhi-code/yazhi-code-standards/SKILL.md) |
 | Stop slop and shred dead code in a local change or PR | [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) |
 | Cross-boundary architecture | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) |

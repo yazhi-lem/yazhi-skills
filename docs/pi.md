@@ -20,7 +20,7 @@ cd yazhi-skills
 
 ./install.sh --pi            # all skills -> ~/.pi/agent/skills
 ./install.sh --pi-project    # all skills -> ./.pi/skills (this repo only)
-./install.sh --pi -c org     # just the org/ category
+./install.sh --pi -c yazhi-org # just the yazhi-org/ category
 ```
 
 `--pi` symlinks by default; pass `--mode copy` to vendor the files instead.

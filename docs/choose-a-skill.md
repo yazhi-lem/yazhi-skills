@@ -10,16 +10,16 @@ The full catalog is ordered by category. This page is ordered by **who is asking
 | Task | Start here | Then, only if needed |
 |---|---|---|
 | Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | The repo's `README.md` / `docs/README.md` |
-| Start a contributor session | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
-| Decide values, privacy, publication chamber | [`org-ethos`](../skills/org/org-ethos/SKILL.md) | `org-service-boundaries` |
-| Run the day / week / month / quarter | [`yazhi-daily-rhythm`](../skills/org/yazhi-daily-rhythm/SKILL.md) or [`yazhi-ops`](../skills/org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
-| Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
-| Open or review a PR | [`org-impactful-pr`](../skills/org/org-impactful-pr/SKILL.md) | `org-healthy-code`, `secure-code-review` |
+| Start a contributor session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
+| Decide values, privacy, publication chamber | [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) | `org-service-boundaries` |
+| Run the day / week / month / quarter | [`yazhi-daily-rhythm`](../skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) or [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
+| Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/yazhi-org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
+| Open or review a PR | [`org-impactful-pr`](../skills/yazhi-org/org-impactful-pr/SKILL.md) | `org-healthy-code`, `secure-code-review` |
 | Draft a contentful issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | `org-impactful-pr` for the PR contract, `yazhi-code-handoff` for the change |
-| Daily PR/issue status across repos | [`yazhi-work-status`](../skills/org/yazhi-work-status/SKILL.md) | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) for sanitized comments and next actions |
-| Ship a release | [`org-release`](../skills/org/org-release/SKILL.md) | `deployment-runbook` for customer sites |
-| Clean up stale docs/tasks/issues | [`org-repo-audit`](../skills/org/org-repo-audit/SKILL.md) (files) or [`org-issue-triage`](../skills/org/org-issue-triage/SKILL.md) (issues/PRs) | `org-plan-reset-recovery` for authority |
-| Change something across repos | [`org-cross-repo-change`](../skills/org/org-cross-repo-change/SKILL.md) | `org-service-boundaries` for ownership |
+| Daily PR/issue status across repos | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) for sanitized comments and next actions |
+| Ship a release | [`org-release`](../skills/yazhi-org/org-release/SKILL.md) | `deployment-runbook` for customer sites |
+| Clean up stale docs/tasks/issues | [`org-repo-audit`](../skills/yazhi-org/org-repo-audit/SKILL.md) (files) or [`org-issue-triage`](../skills/yazhi-org/org-issue-triage/SKILL.md) (issues/PRs) | `org-plan-reset-recovery` for authority |
+| Change something across repos | [`org-cross-repo-change`](../skills/yazhi-org/org-cross-repo-change/SKILL.md) | `org-service-boundaries` for ownership |
 
 Rules of thumb: every repo map or status note is dated orientation, not the source of truth — each repo's `README.md` / `docs/README.md` is. Read one repo's docs at a time; do not load the whole catalog.
 
@@ -72,11 +72,11 @@ The core pipeline handles a change from idea to client. These twelve skills hand
 
 | Situation | Skill | What it produces |
 |---|---|---|
-| Start a contributor session | [`yazhi-work-start`](../skills/org/yazhi-work-start/SKILL.md) | Person, Plane task, repo, and first move |
+| Start a contributor session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | Person, Plane task, repo, and first move |
 | New repo or unfamiliar task | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | Read-only map: truth source, gates, boundary, risks |
 | Cross-boundary or scaling design | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) | Ownership, contracts, data, failure, observability, rollout |
 | Readable code or image/asset design | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) | Names, boundaries, types, tokens, and asset rules |
-| Daily queue and light review across repos | [`yazhi-work-status`](../skills/org/yazhi-work-status/SKILL.md) | Dated queue plus JSON handoff |
+| Daily queue and light review across repos | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) | Dated queue plus JSON handoff |
 | Turn review findings into GitHub actions | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) | Sanitized, idempotent comments and routed next actions |
 | Build/test/runtime failure with unknown cause | [`yazhi-code-debug`](../skills/yazhi-code/yazhi-code-debug/SKILL.md) | Repro, root cause, regression check, recovery note |
 | Structure change, behavior must stay the same | [`yazhi-code-refactor`](../skills/yazhi-code/yazhi-code-refactor/SKILL.md) | Characterization checks and small mechanical steps |

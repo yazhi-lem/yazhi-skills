@@ -36,9 +36,9 @@ Options:
       --pi-agents      Install the Pi subagent roster (agents/*.md) into
                        ~/.pi/agent/agents. Requires the subagent extension.
   -c, --category NAME  Install only this category (repeatable).
-                       One of: agentic ai-ml computer-use design fde gtm indic org repos
+                       One of: agentic ai-ml computer-use design fde gtm indic
                                security social-media sovereign tamil tools yazh-life
-                               yazhi-code yazhi-purpose
+                               yazhi-code yazhi-org yazhi-purpose
   -m, --mode MODE      symlink (default) or copy
   -f, --force          Overwrite existing entries with the same name
   -n, --dry-run        Print what would happen, change nothing
