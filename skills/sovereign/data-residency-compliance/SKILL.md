@@ -3,7 +3,7 @@ name: data-residency-compliance
 description: Use when a project must keep data within a specific jurisdiction (GDPR, India's DPDP Act, sector rules) or a government/regulated-industry customer asks where data lives and who can access it. Helps you map data flows, pick applicable regimes, and produce an auditable residency posture.
 ---
 
-Regulators and enterprise customers increasingly require proof — not just promises — that personal or sensitive data never leaves an approved jurisdiction, that access is logged, and that foreign subpoenas cannot reach it via a subprocessor. Getting this wrong blocks deals, triggers fines (GDPR: up to 4% global revenue; DPDP Act: up to INR 250 crore), and forces expensive re-architecture after the fact. Treat residency as a design constraint from day one, not a compliance checkbox added later.
+Regulators and enterprise customers increasingly require proof — not just promises — that personal or sensitive data never leaves an approved jurisdiction, that access is logged, and that foreign subpoenas cannot reach it via a subprocessor. Getting this wrong blocks deals, triggers fines (GDPR: up to 4% global revenue; DPDP Act: up to INR 250 crore), and forces expensive re-architecture. Treat residency as a design constraint from day one, not a compliance checkbox added later.
 
 ## Workflow
 
@@ -43,4 +43,4 @@ Regulators and enterprise customers increasingly require proof — not just prom
 - **Skipping backups and DR sites in the inventory** — a compliant primary region with an out-of-region backup still violates residency.
 - **One-time compliance review** — new features and vendors drift out of compliance silently; without periodic re-audit (step 8) you find out during a customer's security questionnaire or a breach, not before.
 
-Cross-reference `sovereign-cloud-architecture` for infrastructure-level isolation and `secrets-management` for key-control patterns that keep encryption keys out of foreign-jurisdiction reach.
+See `sovereign-cloud-architecture` for infrastructure isolation and `secrets-management` for key control that keeps keys out of foreign-jurisdiction reach.

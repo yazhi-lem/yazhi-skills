@@ -21,8 +21,11 @@ jobs:
       - name: Committed .skill bundles are up to date
         run: python3 scripts/build_skill_bundle.py --per-skill --check
 
-      - name: SKILL.md contract
-        run: python3 scripts/validate_skills.py
+      - name: SKILL.md contract, strict (warnings fail)
+        run: python3 scripts/validate_skills.py --strict
+
+      - name: Catalog health per collection
+        run: python3 scripts/eval_skills.py --check
 
       - name: Manifests are valid JSON
         run: |

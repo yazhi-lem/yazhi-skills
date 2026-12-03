@@ -3,7 +3,7 @@ name: yazhi-code-frame
 description: Use when starting a new piece of work or turning a vague idea into a clear, buildable intent. Helps you write the one-sentence outcome, explicit out-of-scope, and the main risk so implementation stays small and reviewable.
 ---
 
-# Yazhi Code — Frame the Work
+# Frame the Work
 
 A clear frame is the fastest way to avoid rework. This skill turns an idea into a short, shared statement of intent that another developer (or an AI assistant) can act on without extra context. It owns the framing step; implementation and handoff live in the sibling skills.
 
@@ -51,6 +51,6 @@ Related skills checked: <names or “none”>
 - **Starting to code before the outcome sentence exists.** The first implementation usually solves the wrong problem.
 - **“We’ll figure out scope as we go.”** Turns a small change into an open-ended exploration that is hard to review.
 - **Listing every possible risk.** Only the ones that change the approach matter at this stage.
-- **Skipping the related-skill check.** A cross-repo change framed in isolation creates contract drift that `org-impactful-pr` cannot fix later.
+- **Skipping the related-skill check.** A cross-repo change framed in isolation creates contract drift that `org-impactful-change` cannot fix later.
 
-Map to: `yazhi-code-design` (turns the frame into a plan), `yazhi-code-implement`, `yazhi-code-handoff`, `yazhi-code-deliver` (reaches the client), `org-healthy-code` (keeps the diff small), `org-impactful-pr`, `yazhi-daily-rhythm`, `org-cross-repo-change`, `org-service-boundaries`.
+Map to: `yazhi-code-design` (turns the frame into a plan), `yazhi-code-implement`, `yazhi-code-handoff`, `yazhi-code-deliver` (reaches the client), `org-healthy-code` (keeps the diff small), `org-impactful-change`, `yazhi-daily-rhythm`, `org-cross-repo-change`, `org-service-boundaries`.

@@ -2,8 +2,9 @@
 
 Status: proposed · Owner: Vajra · Verified: 2026-11-27 against `main`
 Scope: Hard review of all 99 skills, the catalog, validators, installer, and bundles.
+> 2026-11-28: the `repos/*-status` and `yazhi-org-status` skills referenced below are retired; the current catalog is 121 skills and the tracker is Plane.
 
-> Update after `git fetch`: `origin/main` added `yazhi-code-frame`, `yazhi-code-implement`, and `yazhi-code-handoff` (commit `a121f72`); `origin/fix/yazhi-code-required-tables` added the tables their validator needed. Those were integrated, then the pipeline was extended with `yazhi-code-design`, `yazhi-code-deliver`, `yazhi-code-standards` (best practices distilled from Google engineering/style guides and public agent skills), and `design/visual-design`. It was then extended with five Pi-harness-aware support skills (`orient`, `debug`, `refactor`, `maintain`, `improve`). Then `yazhi-purpose` (purpose gate + three-axis review) and the evolving `indic/` side-collection were added, along with `collections/` maps. `styleguide-status` was then retired (rules in `google-style-adoption`, sync date in `yazhi-org-status`). The baseline below is the original 99-skill audit; the current catalog is 117 skills.
+> Update after `git fetch`: `origin/main` added `yazhi-code-frame`, `yazhi-code-implement`, and `yazhi-code-handoff` (commit `a121f72`); `origin/fix/yazhi-code-required-tables` added the tables their validator needed. Those were integrated, then the pipeline was extended with `yazhi-code-design`, `yazhi-code-deliver`, `yazhi-code-standards` (best practices distilled from Google engineering/style guides and public agent skills), and `design/visual-design`. It was then extended with five Pi-harness-aware support skills (`orient`, `debug`, `refactor`, `maintain`, `improve`). Then `yazhi-purpose` (purpose gate + three-axis review) and the evolving `indic/` side-collection were added, along with `collections/` maps. `styleguide-status` was then retired (rules in `google-style-adoption`, sync date in `yazhi-org-status`). The baseline below is the original 99-skill audit; the current catalog is 121 skills.
 
 ## Verdict
 
@@ -30,7 +31,7 @@ Do not mass-delete skills. Narrow the triggers, name one owner per topic, and ad
 
 ### No audience front door
 
-The README catalog is grouped by implementation category (`agentic`, `fde`, `gtm`, `repos`, …). A developer looking for "review this PR" has to read 13 category blurbs and guess between `org-impactful-pr`, `secure-code-review`, `pr-loophole-review`, `org-healthy-code`, and `codebase-vulnerability-audit`. A designer has no category at all; Tamil design guidance is scattered through `tamil-localization`, `tamil-content-writing`, `tamil-numerals-symbols`, and `tone-of-voice-application`. A non-technical adult has no route except fourteen child-focused life skills.
+The README catalog is grouped by implementation category (`agentic`, `fde`, `gtm`, `repos`, …). A developer looking for "review this PR" has to read 13 category blurbs and guess between `org-impactful-change`, `secure-code-review`, `pr-loophole-review`, `org-healthy-code`, and `codebase-vulnerability-audit`. A designer has no category at all; Tamil design guidance is scattered through `tamil-localization`, `tamil-content-writing`, `tamil-numerals-symbols`, and `tone-of-voice-application`. A non-technical adult has no route except fourteen child-focused life skills.
 
 Added [`docs/choose-a-skill.md`](./choose-a-skill.md) as a task/audience front door. Next step: link it prominently from the README and `skills/README.md`, and add `audience`/`task` tags to `skills.json` so tools can filter without string-matching descriptions.
 

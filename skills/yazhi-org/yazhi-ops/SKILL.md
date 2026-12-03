@@ -1,0 +1,54 @@
+---
+name: yazhi-ops
+description: Use when setting or running the operating cadence — the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system; for the hour-by-hour day itself use yazhi-daily-rhythm.
+---
+
+The team runs on a cadence, not a backlog: four loops — daily, weekly, monthly, quarterly — each with one owner, one artefact, and one gate. The tracker (Plane) and GitHub are the read models, so a number means the same thing on the console and in the digest. When work slips, the question is never "who is slow" but "which loop was skipped". This skill owns the loops; `yazhi-daily-rhythm` owns the day inside them.
+
+## The four loops
+
+| Loop | When | Owner | Artefact | Gate |
+|---|---|---|---|---|
+| Daily | 08:45 IST, Mon–Sat | Rotating duty engineer | Chat digest (status, overdue, this week, PRs) | PRs older than 24h flagged |
+| Weekly | Monday 10:00 IST | Guild master | Week brief: 3 headlines, 3 questions, owners | PRs older than 48h blocked |
+| Monthly | First Monday | Guild master + counsel | Launch gate review, quest close | Store credentials, child safety |
+| Quarterly | Start of quarter | Founders | Reset or continue; retire dated plans | Plan-reset note in `docs/` |
+
+## Daily loop
+
+1. **Read the digest, not the backlog.** Four blocks: status, overdue, what lands this week, and PRs with a warning marker. Everything else is optional.
+2. **Clear the ageing PRs first.** Anything over 24h gets a review or a comment today; 48h is a hard gate, not a target.
+3. **Protect one deep block.** No meetings, no digest, no chat in it; the daily loop is 30 minutes, the deep block is the rest. `yazhi-daily-rhythm` owns the hour-by-hour shape.
+4. **Close by updating status, not by reporting.** Move the Plane issue to its real state and leave a one-line note on what changed. A status update is a fact; a standup sentence is a story.
+
+## Weekly loop
+
+1. **Write the week brief as three headlines and three questions**, not a task list. Headlines say what lands; questions say what is unknown. A week with no questions is a week with no learning.
+2. **Assign one owner per headline.** Shared ownership is no ownership; the brief names a person, not a team.
+3. **Review the 48h gate and the Tamil review queue.** Count PRs older than 48h — a non-zero count is the week's first fix — and confirm every user-visible Tamil string has a native reviewer.
+4. **Re-derive the dates from the repos, not from memory.** Read `docs/README.md` and `CONTEXT.md`; a date that only exists in a chat message is not a date.
+
+## Monthly and quarterly
+
+1. **Monthly: run the launch gate review.** For each launch in the next 30 days, check the four gates — store credentials, child safety, DPDP residency, and the tested rollback. A launch without all four is not a launch.
+2. **Monthly: close the quests.** Quests that did not complete get a reason and a decision — carry, cut, or rewrite — not a silent rollover.
+3. **Quarterly: decide reset or continue.** If direction changed, write the retirement note and archive the old plan (`org-plan-reset-recovery`); if not, restate the same plan with new dates.
+4. **Quarterly: audit the cadence itself.** Which loop was skipped most? A skipped loop is a design problem, not a discipline problem.
+
+## Escalation ladder
+
+| Situation | Escalate to | Within |
+|---|---|---|
+| PR blocked on a review | Duty engineer | same day |
+| Build or CI broken on main | Duty engineer | 1 hour |
+| Gate cannot pass (credentials, counsel) | Guild master | same day |
+| Customer-facing outage | Guild master + founder | 15 minutes |
+| Direction or scope question | Founder | next weekly |
+
+## Anti-patterns
+
+- **Skipping the 48h gate "just this week".** The gate is the only thing that stops review debt compounding; one skipped week becomes a month of rubber-stamps.
+- **Quarterly reset without a retirement note.** The old plan resurfaces in an issue and someone acts on it (`org-plan-reset-recovery`).
+- **No duty rotation.** One person always reads the digest, so the cadence dies when they are away.
+
+For the hour-by-hour day see `yazhi-daily-rhythm`; for the change contract `org-impactful-change`; for the gates `org-ethos` and `org-release`.

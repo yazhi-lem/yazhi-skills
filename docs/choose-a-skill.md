@@ -1,24 +1,27 @@
 # Choose a skill
 
-Status: current · Owner: Vajra · Verified: 2026-11-27
-Scope: A task-first front door for the 117 skills in this repo.
+Status: current · Owner: Vajra · Verified: 2026-11-28
+Scope: A task-first front door for the 134 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
-## Yazhi maintainers and operators
+## Maintainers and operators
 
 | Task | Start here | Then, only if needed |
 |---|---|---|
-| Orient in the ecosystem | [`yazhi-org-status`](../skills/org/yazhi-org-status/SKILL.md) | The matching `repos/*-status` skill |
-| Decide values, privacy, publication chamber | [`org-ethos`](../skills/org/org-ethos/SKILL.md) | `org-service-boundaries` |
-| Run the day / week / month / quarter | [`yazhi-daily-rhythm`](../skills/org/yazhi-daily-rhythm/SKILL.md) or [`yazhi-ops`](../skills/org/yazhi-ops/SKILL.md) | `org-plan-reset-recovery` when old plans resurface |
-| Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
-| Open or review a PR | [`org-impactful-pr`](../skills/org/org-impactful-pr/SKILL.md) | `org-healthy-code`, `secure-code-review` |
-| Ship a release | [`org-release`](../skills/org/org-release/SKILL.md) | `deployment-runbook` for customer sites |
-| Clean up stale docs/tasks/issues | [`org-repo-audit`](../skills/org/org-repo-audit/SKILL.md) (files) or [`org-issue-triage`](../skills/org/org-issue-triage/SKILL.md) (issues/PRs) | `org-plan-reset-recovery` for authority |
-| Change something across repos | [`org-cross-repo-change`](../skills/org/org-cross-repo-change/SKILL.md) | `org-service-boundaries` for ownership |
+| Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | The repo's `README.md` / `docs/README.md` |
+| Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
+| Decide values, privacy, publication chamber | [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) | `org-service-boundaries` |
+| Run the day / week / month / quarter | [`yazhi-daily-rhythm`](../skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) or [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
+| Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/yazhi-org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
+| Open or review a PR | [`org-impactful-change`](../skills/yazhi-org/org-impactful-change/SKILL.md) | `org-healthy-code`, `secure-code-review` |
+| Draft a contentful issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | `org-impactful-change` for the PR contract, `yazhi-code-handoff` for the change |
+| Daily PR/issue status across repos | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) for sanitized comments and next actions |
+| Ship a release | [`org-release`](../skills/yazhi-org/org-release/SKILL.md) | `deployment-runbook` for customer sites |
+| Clean up stale docs/tasks/issues | [`org-repo-audit`](../skills/yazhi-org/org-repo-audit/SKILL.md) (files) or [`org-issue-triage`](../skills/yazhi-org/org-issue-triage/SKILL.md) (issues/PRs) | `org-plan-reset-recovery` for authority |
+| Change something across repos | [`org-cross-repo-change`](../skills/yazhi-org/org-cross-repo-change/SKILL.md) | `org-service-boundaries` for ownership |
 
-Rules of thumb: `yazhi-org-status` is a dated map, not the source of truth — each repo's `README.md` / `docs/README.md` is. `repos/*-status` skills are for working *inside* that repo; do not load all six.
+Rules of thumb: every repo map or status note is dated orientation, not the source of truth — each repo's `README.md` / `docs/README.md` is. Read one repo's docs at a time; do not load the whole catalog.
 
 ## Developers
 
@@ -31,7 +34,25 @@ Rules of thumb: `yazhi-org-status` is a dated map, not the source of truth — e
 | Build LLM features | [`prompt-engineering`](../skills/ai-ml/prompt-engineering/SKILL.md), [`rag-pipeline-design`](../skills/ai-ml/rag-pipeline-design/SKILL.md), [`llm-evaluation`](../skills/ai-ml/llm-evaluation/SKILL.md), [`model-monitoring`](../skills/ai-ml/model-monitoring/SKILL.md) | Pick the stage you are in; `fine-tuning-workflow` is for training decisions |
 | Handle Tamil strings or input | [`tamil-text-processing`](../skills/tamil/tamil-text-processing/SKILL.md) for code; [`tamil-input-methods`](../skills/tamil/tamil-input-methods/SKILL.md) for keyboards; [`tamil-morphology-nlp`](../skills/tamil/tamil-morphology-nlp/SKILL.md) for search/NLP | `tamil-aksharas` / `tamil-swaram-vowels` are reference inventories, not workflows |
 | Deploy to a customer | [`poc-to-production`](../skills/fde/poc-to-production/SKILL.md) → [`deployment-runbook`](../skills/fde/deployment-runbook/SKILL.md) | `fde-support-escalation` / `incident-response` after go-live |
-| Work in a specific repo | `adhan-status`, `illakiya-status`, `open-sangam-status`, `yazhi-dev-status`, `yazh-unity-status` | Read that repo's docs first |
+| Work in a specific repo | Read the repo's `README.md` and `docs/README.md` | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the map |
+
+## Founders and company operators
+
+Use these for internal company decisions — strategy, pricing, hiring, market entry, and capital allocation — not only product code. Start with the narrowest pillar; `yazhi-work-start` names the person and the pillar they own.
+
+| Task | Start here | Then, only if needed |
+|---|---|---|
+| Decide if a problem is a real opportunity | [`startup-opportunity`](../skills/startup/startup-opportunity/SKILL.md) | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md), [`startup-lean-learning`](../skills/startup/startup-lean-learning/SKILL.md) |
+| Decide under uncertainty with a capped downside | [`startup-effectuation`](../skills/startup/startup-effectuation/SKILL.md) | [`startup-bricolage`](../skills/startup/startup-bricolage/SKILL.md) |
+| Choose what to own, buy, or partner for | [`startup-resource-advantage`](../skills/startup/startup-resource-advantage/SKILL.md) | `org-service-boundaries` |
+| Make progress with scarce resources | [`startup-bricolage`](../skills/startup/startup-bricolage/SKILL.md) | [`startup-effectuation`](../skills/startup/startup-effectuation/SKILL.md) |
+| Design pricing, channels, and unit economics | [`startup-business-model`](../skills/startup/startup-business-model/SKILL.md) | [`startup-firm-drivers`](../skills/startup/startup-firm-drivers/SKILL.md) |
+| Test a plan with validated learning | [`startup-lean-learning`](../skills/startup/startup-lean-learning/SKILL.md) | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md) |
+| Read location, capital, policy, and networks | [`startup-ecosystem`](../skills/startup/startup-ecosystem/SKILL.md) | `data-residency-compliance` |
+| Diagnose why growth stalled | [`startup-firm-drivers`](../skills/startup/startup-firm-drivers/SKILL.md) | [`startup-ecosystem`](../skills/startup/startup-ecosystem/SKILL.md) |
+| Judge a study, benchmark, or “studies show” claim | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md) | `technical-documentation` |
+
+Company work enters the pipeline at `startup-opportunity` or `startup-business-model`, then hands to `yazhi-code-frame` when a decision becomes code. Do not load all nine pillars; pick the one that matches the decision.
 
 ## Designers and content people
 
@@ -40,6 +61,7 @@ There is no dedicated visual-design skill yet — the nearest reliable guidance 
 | Task | Start here | Notes |
 |---|---|---|
 | Tamil UI copy, fonts, layout, dates/numbers | [`tamil-localization`](../skills/tamil/tamil-localization/SKILL.md) | Font shaping and layout breakage live here |
+| Make an agent speak grounded Tamil/Tanglish | [`tamil-agent-voice`](../skills/tamil/tamil-agent-voice/SKILL.md) | [`tamil-tani-tamil`](../skills/tamil/tamil-tani-tamil/SKILL.md), [`tamil-content-writing`](../skills/tamil/tamil-content-writing/SKILL.md) |
 | Natural Tamil copy / register | [`tamil-content-writing`](../skills/tamil/tamil-content-writing/SKILL.md), [`tamil-tani-tamil`](../skills/tamil/tamil-tani-tamil/SKILL.md), [`tamil-technical-terms`](../skills/tamil/tamil-technical-terms/SKILL.md) | One writing decision per string; do not load all three |
 | Brand voice | [`tone-of-voice-application`](../skills/social-media/tone-of-voice-application/SKILL.md) + [`../brand-voice-reference.md`](../brand-voice-reference.md) | The reference overrides the skill's default voice |
 | Social assets | [`social-content-master`](../skills/social-media/social-content-master/SKILL.md) only for multi-piece batches | Single caption → `social-caption-writing`; single reel → `reel-script-generation`; Tamil → `tamil-social-content` |
@@ -49,7 +71,7 @@ There is no dedicated visual-design skill yet — the nearest reliable guidance 
 
 The `yazh-life` skills are written as guidance for the assistant helping a ~12-year-old, not as text to read aloud. Start with [`age-appropriate-explaining`](../skills/yazh-life/age-appropriate-explaining/SKILL.md) for tone, then pick the topic: homework, study, planning, speaking, first coding, science projects, money, feelings, habits, kitchen/home, online safety, misinformation, or emergencies. Emergency and abuse/safety questions override the normal teaching flow and escalate to a trusted adult immediately.
 
-## Yazhi Code pipeline — idea to client
+## Code pipeline — idea to client
 
 Use one stage at a time; each stage hands a short artifact to the next. Do not jump straight from frame to code when the change touches a UI, a shared contract, or a client environment.
 
@@ -57,43 +79,56 @@ Use one stage at a time; each stage hands a short artifact to the next. Do not j
 |---|---|---|
 | 1. Frame | [`yazhi-code-frame`](../skills/yazhi-code/yazhi-code-frame/SKILL.md) | Outcome, out-of-scope, main risk |
 | 2. Design | [`yazhi-code-design`](../skills/yazhi-code/yazhi-code-design/SKILL.md) | Boundary, interface, data flow, proof |
-| 3. Implement | [`yazhi-code-implement`](../skills/yazhi-code/yazhi-code-implement/SKILL.md) | Small runnable slices |
-| 4. Handoff | [`yazhi-code-handoff`](../skills/yazhi-code/yazhi-code-handoff/SKILL.md) | Cold-read diff, named checks, honest PR |
-| 5. Deliver | [`yazhi-code-deliver`](../skills/yazhi-code/yazhi-code-deliver/SKILL.md) | Client-environment proof, rollback, feedback loop |
+| 3. Implement and shred | [`yazhi-code-implement`](../skills/yazhi-code/yazhi-code-implement/SKILL.md) + [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) | Small runnable local slices with verified symbols and no dead code |
+| 4. Test | [`yazhi-code-test`](../skills/yazhi-code/yazhi-code-test/SKILL.md) | A check that fails on the bug, real assertions, and a fast suite |
+| 5. Handoff | [`yazhi-code-handoff`](../skills/yazhi-code/yazhi-code-handoff/SKILL.md) | Cold-read diff, named checks, honest PR |
+| 6. Deliver | [`yazhi-code-deliver`](../skills/yazhi-code/yazhi-code-deliver/SKILL.md) | Client-environment proof, rollback, feedback loop |
 
-Stages 3 and 4 both consult [`yazhi-code-standards`](../skills/yazhi-code/yazhi-code-standards/SKILL.md) — the shared Google-leaning code/write/review/push checklist. Harness-specific patterns live in [`pi-harness-lessons.md`](./pi-harness-lessons.md). For visual decisions inside stage 2, use [`visual-design`](../skills/design/visual-design/SKILL.md); for Tamil glyph/layout details use `tamil-localization`.
+Stages 3 and 5 both consult [`yazhi-code-standards`](../skills/yazhi-code/yazhi-code-standards/SKILL.md) — the shared Google-leaning code/write/review/push checklist — stage 3 runs the [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) no-slop pass, and stage 4 runs [`yazhi-code-test`](../skills/yazhi-code/yazhi-code-test/SKILL.md) before handoff. Harness-specific patterns live in [`pi-harness-lessons.md`](./pi-harness-lessons.md). For visual decisions inside stage 2, use [`visual-design`](../skills/design/visual-design/SKILL.md); for Tamil glyph/layout details use `tamil-localization`.
 
-## Yazhi Code support loop
+## Code support loop
 
-The core pipeline handles a change from idea to client. These five skills handle the work around it in any Yazhi repo, and each can open a new frame rather than expanding the current one.
+The core pipeline handles a change from idea to client. These fifteen skills handle the work around it in any repository, and each can open a new frame rather than expanding the current one.
 
 | Situation | Skill | What it produces |
 |---|---|---|
+| Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | Person, role, pillar, decision rights, task, repo, and first move |
 | New repo or unfamiliar task | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | Read-only map: truth source, gates, boundary, risks |
+| Cross-boundary or scaling design | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) | Ownership, contracts, data, failure, observability, rollout |
+| Readable code or image/asset design | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) | Names, boundaries, types, tokens, and asset rules |
+| Daily queue and light review across repos | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) | Dated queue plus JSON handoff |
+| Turn review findings into GitHub actions | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) | Sanitized, idempotent comments and routed next actions |
 | Build/test/runtime failure with unknown cause | [`yazhi-code-debug`](../skills/yazhi-code/yazhi-code-debug/SKILL.md) | Repro, root cause, regression check, recovery note |
+| A prompt, skill, or harness change needs proof the agent still works | [`yazhi-code-eval`](../skills/yazhi-code/yazhi-code-eval/SKILL.md) | Checkable task suite, blind grading, hard fails, cost ratchet |
 | Structure change, behavior must stay the same | [`yazhi-code-refactor`](../skills/yazhi-code/yazhi-code-refactor/SKILL.md) | Characterization checks and small mechanical steps |
+| Proof a code change is safe, or a flaky/lying suite | [`yazhi-code-test`](../skills/yazhi-code/yazhi-code-test/SKILL.md) | Lowest useful rung, failing first check, flake quarantine |
+| Slop in a local change or PR diff, or dead code met while editing | [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) | Grounded symbols, meaningful names, on-contact removal |
+| Dead code, unused deps, duplication | [`yazhi-code-prune`](../skills/yazhi-code/yazhi-code-prune/SKILL.md) | Evidence-backed reduction with measurements |
+| Draft or create an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | Contentful body, acceptance criteria, and a confirmed `gh` create |
 | Routine repo health between features | [`yazhi-code-maintain`](../skills/yazhi-code/yazhi-code-maintain/SKILL.md) | Dated health note with exactly one next improvement |
 | Repeated friction worth automating | [`yazhi-code-improve`](../skills/yazhi-code/yazhi-code-improve/SKILL.md) | Small owned artifact with baseline and adoption path |
 
 ## Indic and multilingual work
 
-The [`indic/` collection](../collections/indic.md) sits beside Tamil: [`indic-script-fundamentals`](../skills/indic/indic-script-fundamentals/SKILL.md) for cross-script text, [`indic-transliteration`](../skills/indic/indic-transliteration/SKILL.md) for romanization, [`indic-multilingual-content`](../skills/indic/indic-multilingual-content/SKILL.md) for copy, [`indic-localization`](../skills/indic/indic-localization/SKILL.md) for UI surfaces, and [`indic-cultural-context`](../skills/indic/indic-cultural-context/SKILL.md) for the living cultural register. Tamil-specific work stays in `tamil/`.
+Two collections split the language work. The [Tamil collection](../collections/tamil.md) owns everything Tamil: script, input, copy, and tooling. The [`indic/` collection](../collections/indic.md) owns the cross-script seams — [`indic-script-fundamentals`](../skills/indic/indic-script-fundamentals/SKILL.md) for multi-script text, [`indic-transliteration`](../skills/indic/indic-transliteration/SKILL.md) for generic romanization, [`indic-multilingual-content`](../skills/indic/indic-multilingual-content/SKILL.md) for copy, [`indic-localization`](../skills/indic/indic-localization/SKILL.md) for UI surfaces, and [`indic-cultural-context`](../skills/indic/indic-cultural-context/SKILL.md) for the living cultural register. Pick Tamil when the language is Tamil; pick `indic/` when two or more scripts or cultures are in play.
 
-## Yazhi purpose and review
+## Purpose and review
 
 | Need | Skill | Boundary |
 |---|---|---|
-| Decide if a feature fits Yazhi before building it | [`yazhi-purpose-gate`](../skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) | Feature-fit gate; values themselves stay in `org-ethos` |
+| Decide if a feature fits the product before building it | [`yazhi-purpose-gate`](../skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) | Feature-fit gate; values themselves stay in `org-ethos` |
 | One verdict before merge or release | [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) | Routes to security/code/language owners instead of duplicating their checks |
 
-In Pi, the [Yazhi extension](../extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-purpose`, and `/yazhi-review` to queue these skills.
+In Pi, the [Yazhi extension](../extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-change` to queue these skills.
 
 ## Collision rules
 
 - **Social media:** `social-content-master` is the batch orchestrator. For one post or one script, use the format-specific skill directly.
 - **Security:** `secure-code-review` for any PR diff; `pr-loophole-review` for a suspected bypass; `codebase-vulnerability-audit` for legacy code; `security-posture-health-check` for recurring scorecards.
 - **Docs:** `technical-documentation` owns headers, placement, size, and archives; `org-doc-authoring` owns only green/blue/orange and promotion.
-- **Status:** one repo status skill at a time, always subordinated to that repo's current docs.
+- **Status:** every repo map is dated orientation; read the repo's `README.md` / `docs/README.md` first.
 - **Tamil:** reference inventories (`tamil-aksharas`, `tamil-swaram-vowels`, `tamil-numerals-symbols`) answer "what glyphs exist"; processing/writing skills answer "what should I do with them".
+- **Issues and PRs:** `yazhi-code-writeup` owns the draft and the create step; `org-impactful-change` owns the PR body contract; `org-issue-triage` owns close/keep decisions.
+- **Session start:** `yazhi-work-start` resolves the person, Plane task, and repo; `yazhi-code-orient` maps the repo once the task is chosen.
 
 See [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) for why these boundaries exist and what is still being consolidated.

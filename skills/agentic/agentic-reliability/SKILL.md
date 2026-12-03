@@ -13,6 +13,7 @@ An agent that works once in a demo is not reliable; reliability is the property 
 | Bounded loop | Max iterations (e.g. 12), max wall-clock (e.g. 120s), max cost | Infinite tool loop burning tokens |
 | Explicit termination | A measurable success condition, not "the model stopped" | Agent stops mid-task and reports success |
 | Recoverable state | Checkpoint after each step; resume from the last one | Partial failure restarts from zero |
+| Honest degradation | A fallback marks the result `degraded` and names the backend that answered | A fixture answer that looks real |
 
 ## Workflow
 
@@ -22,7 +23,8 @@ An agent that works once in a demo is not reliable; reliability is the property 
 4. **Checkpoint after each step and make resume cheap.** Persist the step index and the tool results; a crash should resume at step N, not step 1.
 5. **Separate "tool failed" from "task failed".** A transient 429 is a retry; a 403 is a stop. Retrying an authorization failure burns time and hides the real cause.
 6. **Emit one structured event per step** — task id, step, tool, duration, outcome. Without it, a failure is unreproducible and the next run cannot be compared.
-7. **Test the failure paths, not the happy path.** Inject a timeout, a partial write, and a duplicate delivery; the happy path already works in the demo.
+7. **Make the fallback tell the truth.** A degraded run returns a flag and the backend that served it; a local fixture must be unable to pass as an answer. One test asserts a completed run did not come from a fixture. See `agent-platform-hardening` for the result-contract side.
+8. **Test the failure paths, not the happy path.** Inject a timeout, a partial write, and a duplicate delivery; the happy path already works in the demo.
 
 ## Anti-patterns
 
@@ -31,6 +33,7 @@ An agent that works once in a demo is not reliable; reliability is the property 
 - **Unbounded tool loops.** A model that keeps calling the same tool with no iteration cap runs until the budget is gone.
 - **Retrying a 403 or a 400.** These are not transient; retrying them multiplies the failure and delays the fix.
 - **No per-step event.** A failure with no trace is a support ticket nobody can answer; the next run cannot be compared to the failed one.
+- **Silent degradation to a fixture.** The harness returns an echoed prompt in the right language and register, so it passes a skim; nothing downstream knows no model ran.
 - **Treating a demo success as reliability.** One successful run proves the happy path, not the tenth run on a slow network.
 
 Follow `agentic-security` for the trust boundary, `llm-evaluation` for measuring success, `model-monitoring` for production signals, and `org-healthy-code` for the code-level habits.

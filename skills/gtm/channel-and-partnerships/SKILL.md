@@ -3,7 +3,7 @@ name: channel-and-partnerships
 description: Use when deciding how a product should reach customers beyond direct sales — evaluating resellers, technology integrations, marketplace listings, or co-marketing deals. Helps you avoid signing a partnership that costs more in integration and management overhead than it returns in pipeline.
 ---
 
-Channel and partnership strategy answers "who else can put this product in front of a buyer, and at what cost to us." It's tempting to say yes to any partnership offer that shows up, but each one carries real integration, legal, and ongoing-management cost — the right question is never "is this partner interested," it's "does this partner's audience overlap with our ICP enough to justify the overhead."
+Channel and partnership strategy answers "who else can put this product in front of a buyer, and at what cost to us." It's tempting to say yes to every offer, but each carries integration, legal, and management cost — the question is never "is this partner interested" but "does their audience overlap our ICP enough to justify the overhead."
 
 ## Channel types and what they actually cost
 

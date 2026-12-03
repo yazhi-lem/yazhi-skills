@@ -31,6 +31,36 @@ WORD_MIN, WORD_MAX = 350, 850
 TARGET_MIN, TARGET_MAX = 400, 700  # skill-authoring's stated body target
 DESC_MAX = 1024
 
+# Backticked lowercase-hyphen tokens that are tools or technical terms, not
+# skill names. Every other such token must resolve to a skill directory, so a
+# renamed or retired skill cannot leave a dead cross-reference behind. Add here
+# only when the term is genuinely not a skill.
+NON_SKILL_TERMS = frozenset(
+    {
+        "bge-reranker",
+        "data-qa",
+        "data-testid",
+        "not-reviewed",
+        "pip-audit",
+        "request-changes",
+        "ts-prune",
+        "yazhi-skills",
+    }
+)
+
+# Skills must stay portable: no machine-specific paths, internal repo names,
+# employee/tool internals, or the retired tracker. Warnings, so an intentional
+# domain example can still be justified in review.
+GENERIC_FORBIDDEN = [
+    (re.compile(r"/home/[^\s`)]+"), "absolute home path"),
+    (re.compile(r"~/"), "home-relative path"),
+    (re.compile(r"\byazhi-lem\b", re.I), "internal org name"),
+    (re.compile(r"\b(?:yazhi-api|open-sangam|yazh-unity|yazhi-dev|capitol)\b", re.I), "internal repo/tool name"),
+    (re.compile(r"\b(?:adhan|illakiya)\b", re.I), "internal repo name"),
+    (re.compile(r"\bLinear\b|\blin_issues\b|\blin_projects\b|\bLEM-\d+\b"), "retired tracker reference; use Plane"),
+    (re.compile(r"\b(?:Slack|Jira|Confluence|Notion)\b"), "vendor tool reference; use generic chat or tracker"),
+]
+
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
@@ -102,6 +132,15 @@ def main() -> int:
             )
 
         body = skill.body
+        for pattern, label in GENERIC_FORBIDDEN:
+            match = pattern.search(skill.description + "\n" + body)
+            if match:
+                error(
+                    rel,
+                    f"non-generic reference ({label}): {match.group(0)!r}; "
+                    "use a placeholder or Plane",
+                )
+
         if not re.search(r"^\|.*\|.*$", body, re.M):
             error(rel, "body has no Markdown table")
         steps = re.findall(r"^\s*\d+\.\s+\S", body, re.M)
@@ -137,17 +176,24 @@ def main() -> int:
                 "split reference material into a linked skill or trim)",
             )
 
-        # Cross-references in this repo always read "see `other-skill`" or
-        # "per `other-skill`", and no skill name contains a digit. Both filters
-        # keep inline technical terms (`data-testid`, `iso-8859-1`) out of the
-        # check; a future skill name with a digit in it would be skipped here.
-        for line in body.splitlines():
-            if not re.search(r"\b(see|per)\b", line, re.I):
+        # A backticked lowercase-hyphen token is a skill name unless it is a
+        # known tool or technical term. The scan is deliberately not limited to
+        # lines containing "see" or "per": a dead reference inside parentheses
+        # or a table cell is still a dead reference. No skill name contains a
+        # digit, which keeps `iso-8859-1`-style tokens out of the check.
+        for ref in set(re.findall(r"`([a-z]+(?:-[a-z]+)+)`", body)):
+            if (
+                ref == skill.name
+                or ref in NON_SKILL_TERMS
+                or list(SKILLS_ROOT.glob(f"*/{ref}"))
+            ):
                 continue
-            for ref in set(re.findall(r"`([a-z]+(?:-[a-z]+)+)`", line)):
-                if ref == skill.name or list(SKILLS_ROOT.glob(f"*/{ref}")):
-                    continue
-                warn(rel, f"cross-reference `{ref}` matches no skill directory")
+            error(
+                rel,
+                f"cross-reference `{ref}` matches no skill directory "
+                "(add it to NON_SKILL_TERMS in scripts/validate_skills.py if it "
+                "is a tool or technical term)",
+            )
 
         siblings = [p.name for p in skill.path.parent.iterdir() if p.name != "SKILL.md"]
         if siblings:
