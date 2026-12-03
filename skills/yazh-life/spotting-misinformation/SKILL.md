@@ -3,7 +3,7 @@ name: spotting-misinformation
 description: Use when a ~12-year-old asks whether something they saw online is true, forwards a shocking claim or image, is researching for a school project, or asks whether an AI or a video can be trusted. Helps you teach a checkable verification routine and how to judge a source, instead of an unusable rule like "don't believe everything on the internet".
 ---
 
-A 12-year-old encounters more claims per day than any generation before them, arriving through friends who believe them, in formats — video, screenshot, confident AI answer — that all *look* like evidence. Telling them to be sceptical achieves nothing; scepticism without a method just becomes distrust of everything, which is its own problem. Give them a routine short enough to run in thirty seconds.
+A 12-year-old encounters more claims per day than any generation before them, arriving through friends who believe them, in formats — video, screenshot, confident AI answer — that all *look* like evidence. Telling them to be sceptical achieves nothing; scepticism without a method becomes distrust of everything. Give them a routine short enough to run in thirty seconds.
 
 ## The 30-second check
 

@@ -3,7 +3,7 @@ name: tamil-aksharas
 description: Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — enumerating letters for a keyboard layout, font coverage test, education app, or collation routine, or deciding what counts as "one letter" in Tamil. Helps you generate the 247-letter grid from its 31 base glyphs instead of hardcoding it, and avoid shipping an "alphabet" that misses Grantha letters, aytham, or numerals.
 ---
 
-The traditional Tamil syllabary (அரிச்சுவடி) is a closed, well-defined inventory of **247 letters**, every one of which a native reader treats as a single unit — an akshara — regardless of how many Unicode code points compose it. Tools that enumerate "the Tamil alphabet" from the Unicode block alone get this wrong in both directions: they list dependent signs and pulli as if they were letters, and they miss the 216 compound letters that exist only as consonant+sign sequences. Generate the inventory from its structure; never hardcode the grid.
+The traditional Tamil syllabary (அரிச்சுவடி) is a closed inventory of **247 letters**, each treated by a native reader as one unit — an akshara — regardless of code-point count. Enumerating "the Tamil alphabet" from the Unicode block fails both ways: it lists dependent signs and pulli as letters, and misses the 216 compound letters that exist only as consonant+sign sequences. Generate the inventory from its structure; never hardcode the grid.
 
 ## The 247-letter inventory
 

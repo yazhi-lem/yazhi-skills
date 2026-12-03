@@ -3,7 +3,7 @@ name: yazhi-daily-rhythm
 description: Use when starting an engineering day or when a day has gone sideways and you need the hour-by-hour recovery. Gives the four blocks, three boundaries, and close checks; for weekly/monthly cadence or escalation use yazhi-ops instead.
 ---
 
-An engineering day has four blocks and three boundaries. The boundaries are the only places you change context. Most lost days are not lazy days — they are days where a block was never protected. This is the day-level companion to `yazhi-ops`, which owns the weekly and monthly loops.
+An engineering day has four blocks and three boundaries, and the boundaries are the only places you change context. Most lost days are not lazy days — they are days where a block was never protected. This is the day-level companion to `yazhi-ops`.
 
 ## The day (IST)
 
@@ -34,7 +34,7 @@ An engineering day has four blocks and three boundaries. The boundaries are the 
 
 1. **Review the 48h breaches first**, then the 24h queue. A review is a decision: approve, request changes, or ask a question — never "LGTM" without reading the diff.
 2. **Check the Tamil strings.** Any user-visible Tamil needs a native reviewer; flag it rather than approving on the author's word.
-3. **Check the PR body against the contract** — what changed, evidence, gaps, contract impact (`org-impactful-pr`).
+3. **Check the PR body against the contract** — what changed, evidence, gaps, contract impact (`org-impactful-change`).
 4. **Leave one actionable comment per review.** "Looks good" teaches nothing; "this changes the error contract, update the doc" is a review.
 5. **Do not start your own work here.** A review that becomes a code change is a context switch with no boundary.
 
@@ -61,6 +61,6 @@ An engineering day has four blocks and three boundaries. The boundaries are the 
 - **Reviewing without reading.** "LGTM" on a 400-line diff is the rubber-stamp the 48h gate exists to prevent.
 - **Closing with a status that is not true.** "In progress" on a task you did not touch makes the next digest useless.
 - **Carrying a whole day's plan into tomorrow.** Shrink the outcome instead of stacking two days.
-- **Running the day in chat.** A day spent in chat has no block and no boundary.
+- **Running the day in chat.** A day spent in chat has no boundary, so nothing is protected.
 
-For the weekly and monthly loops see `yazhi-ops`; for the cross-repo queue see `yazhi-work-status`; for the PR contract see `org-impactful-pr`; for code habits see `org-healthy-code`; for the gates see `org-ethos`.
+For the weekly and monthly loops see `yazhi-ops`; for the cross-repo queue `yazhi-work-status`; for the PR contract `org-impactful-change`; for code habits `org-healthy-code`; for the gates `org-ethos`.

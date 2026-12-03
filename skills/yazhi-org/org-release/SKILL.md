@@ -36,4 +36,4 @@ Our release rule is think, then act: no system-changing action without a plan, a
 - **Marking a release done while a gate is waived.** A waived gate is a documented decision with an owner and a date, not a silent omission.
 - **Shipping the release branch without updating the docs index.** The next agent reads a stale version and proposes work against a contract that no longer exists.
 
-Follow `org-ethos` for the value gates; `org-impactful-pr` for the PRs in the release; `org-cross-repo-change` when the release spans repos; `org-doc-authoring` for the plan and release notes; the owning repo's `docs/README.md` for per-repo blockers.
+Follow `org-ethos` for the value gates; `org-impactful-change` for the PRs in the release; `org-cross-repo-change` when the release spans repos; `org-doc-authoring` for the plan and release notes; the owning repo's `docs/README.md` for per-repo blockers.

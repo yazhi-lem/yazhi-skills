@@ -24,6 +24,9 @@ jobs:
       - name: SKILL.md contract
         run: python3 scripts/validate_skills.py
 
+      - name: Catalog health per collection
+        run: python3 scripts/eval_skills.py --check
+
       - name: Manifests are valid JSON
         run: |
           python3 -m json.tool .claude-plugin/plugin.json > /dev/null

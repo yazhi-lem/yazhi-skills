@@ -66,7 +66,7 @@ session's model.
 - Corpus engine: `apps/yazhi-corpus-engine/`
 - Shared repos: `<repos>/` (service, site, content, ops)
 - Procedures: `skills/yazhi-org/org-healthy-code/SKILL.md`,
-  `skills/yazhi-org/org-impactful-pr/SKILL.md`
+  `skills/yazhi-org/org-impactful-change/SKILL.md`
 
 - Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
 

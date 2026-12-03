@@ -13,9 +13,9 @@ This extension does not auto-commit, auto-push, replace tools, or change model s
 | `/yazhi-purpose` | `/skill:yazhi-purpose-gate` | Deciding if a feature is sovereign, Tamil-native, and open by default |
 | `/yazhi-review` | `/skill:yazhi-review` | Final security / code / language verdict before merge or release |
 | `/yazhi-issue` | `/skill:yazhi-code-writeup issue` | Draft a contentful, evidence-backed GitHub issue |
-| `/yazhi-pr` | `/skill:yazhi-code-writeup pr` | Draft a contentful PR with scope, evidence, and test plan |
+| `/yazhi-change` | `/skill:yazhi-code-writeup change` | Draft a contentful change — pull request, doc edit, or config — with scope, evidence, and test plan |
 
-Arguments pass through: `/yazhi-review PR 123` queues `/skill:yazhi-review PR 123`, and `/yazhi-pr fix the sandhi join` queues `/skill:yazhi-code-writeup pr fix the sandhi join`. The prompt is placed in the editor for review; submit it to load the skill. Commands require interactive mode.
+Arguments pass through: `/yazhi-review PR 123` queues `/skill:yazhi-review PR 123`, and `/yazhi-change fix the sandhi join` queues `/skill:yazhi-code-writeup change fix the sandhi join`. The prompt is placed in the editor for review; submit it to load the skill. Commands require interactive mode.
 
 ## Gates
 

@@ -28,4 +28,6 @@ This collection is expected to grow. Every new language or cultural entry must h
 3. an owner in `docs/README.md` or a living register, and
 4. a boundary against an existing Tamil skill so there is one source of truth.
 
+Boundary: Tamil work belongs to the [`tamil`](./tamil.md) collection; `indic/` owns only the cross-script and cross-language seams. A new language earns a collection of its own once it passes 8 skills — until then it lives here.
+
 See [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) for the language-axis verdict before merge.

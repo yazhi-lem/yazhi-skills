@@ -3,7 +3,7 @@ name: gui-agent-design
 description: Use when designing the perceive-decide-act loop for an agent that controls arbitrary GUIs via screenshots, coordinates, or an accessibility tree rather than a fixed API. Helps you choose a grounding strategy, define a safe action space, and add guardrails before the agent can click/type/scroll on real screens.
 ---
 
-GUI agents differ from scripted browser automation in one key way: the target UI is not known in advance, so the agent must ground a natural-language goal ("close the dialog") into a concrete coordinate or element reference at runtime. This means every loop iteration carries genuine uncertainty about what's on screen and what an action will do, so the design must budget for misgrounding and irreversible mistakes.
+GUI agents differ from scripted browser automation in one key way: the target UI is not known in advance, so the agent must ground a natural-language goal ("close the dialog") into a concrete coordinate or element reference at runtime. Every loop iteration therefore carries real uncertainty about what is on screen, so the design must budget for misgrounding and irreversible mistakes.
 
 ## Workflow
 

@@ -39,4 +39,4 @@ Docs fail when a draft, a contract, and a status page all look the same on the p
 - **Choosing a color by aesthetics.** Color is an authority level, not a theme; picking by look means readers cannot infer which doc to trust.
 - **Skipping the `docs/README.md` row.** An unregistered doc is invisible until someone finds it by grep and treats it as current.
 
-Follow `technical-documentation` for size budgets, header fields, and archive rules; follow `org-ethos` for the source and chamber rules; use `org-repo-audit` to find docs that were never colored; use `org-plan-reset-recovery` before promoting a doc that came from a retired plan.
+Follow `technical-documentation` for size, header, and archive rules; `org-ethos` for source and chamber; `org-repo-audit` to find uncolored docs; `org-plan-reset-recovery` before promoting a retired plan.
