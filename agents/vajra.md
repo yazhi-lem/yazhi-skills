@@ -58,8 +58,10 @@ session's model and thinking level.
 - Long-term memory: `MEMORY.md`
 - Task board: `src/data/tasks.md`
 - Daily log: `memory/YYYY-MM-DD.md`
-- Reusable procedures: `skills/org/`, `skills/agentic/`
+- Reusable procedures: `skills/yazhi-org/`, `skills/agentic/`
 - Active code: `apps/`, `<repos>/`, `<ops-console>/`
+
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
 
 ## Working method
 
@@ -72,7 +74,7 @@ session's model and thinking level.
 ## Collaboration
 
 - **Receives from:** the human, or any agent that hits an architectural fork.
-- **Hands off to:** `thozhar` (code), `arivu` (data), `uyir` (runtime), `kaaval` (security),
+- **Hands off to:** `thozhar` (code), `arivu` (data), `uyir` (runtime), `karuppu` (security),
   `oviya` (design), `anbu` (docs/roster), `kanaku` (market), `agam` (personal tooling).
 - **Escalates to:** the human for scope, pricing, and anything irreversible.
 

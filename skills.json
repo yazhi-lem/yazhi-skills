@@ -5,13 +5,19 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 121,
+  "count": 134,
   "categories": [
     {
-      "id": "org",
+      "id": "yazhi-org",
       "title": "Yazhi Organization",
-      "path": "skills/org",
+      "path": "skills/yazhi-org",
       "count": 15
+    },
+    {
+      "id": "startup",
+      "title": "Startup & Company",
+      "path": "skills/startup",
+      "count": 9
     },
     {
       "id": "agentic",
@@ -53,7 +59,7 @@
       "id": "tamil",
       "title": "Tamil",
       "path": "skills/tamil",
-      "count": 14
+      "count": 15
     },
     {
       "id": "computer-use",
@@ -89,7 +95,7 @@
       "id": "yazhi-code",
       "title": "Yazhi Code",
       "path": "skills/yazhi-code",
-      "count": 16
+      "count": 19
     },
     {
       "id": "yazhi-purpose",
@@ -104,732 +110,995 @@
       "count": 5
     }
   ],
+  "collections": [
+    {
+      "id": "yazhi",
+      "title": "Yazhi operating system",
+      "map": "collections/yazhi.md",
+      "audience": "Maintainers, agents, release owners working inside Yazhi",
+      "count": 37
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering",
+      "map": "collections/engineering.md",
+      "audience": "Developers, reviewers, and forward-deployed engineers",
+      "count": 38
+    },
+    {
+      "id": "expression",
+      "title": "Expression",
+      "map": "collections/expression.md",
+      "audience": "Designers, content leads, and go-to-market owners",
+      "count": 16
+    },
+    {
+      "id": "startup",
+      "title": "Startup & Company",
+      "map": "collections/startup.md",
+      "audience": "Founders, operators, strategy owners, capital allocators",
+      "count": 9
+    },
+    {
+      "id": "indic",
+      "title": "Indic & multicultural",
+      "map": "collections/indic.md",
+      "audience": "Teams shipping more than one Indian language or culture",
+      "count": 5
+    },
+    {
+      "id": "tamil",
+      "title": "Tamil",
+      "map": "collections/tamil.md",
+      "audience": "Anyone producing Tamil text, fonts, keyboards, or language tooling",
+      "count": 15
+    },
+    {
+      "id": "commons",
+      "title": "Commons",
+      "map": "collections/commons.md",
+      "audience": "Families, learners, and everyday users, often children",
+      "count": 14
+    }
+  ],
   "skills": [
     {
       "name": "org-cross-repo-change",
-      "category": "org",
-      "path": "skills/org/org-cross-repo-change/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-cross-repo-change/SKILL.md",
       "description": "Use when one change must land in two or more repositories — a proto/API contract, shared language logic, a data schema, or a doc contract — and merge order matters. Helps you sequence producers before consumers and keep every repo buildable after each merge."
     },
     {
       "name": "org-doc-authoring",
-      "category": "org",
-      "path": "skills/org/org-doc-authoring/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-doc-authoring/SKILL.md",
       "description": "Use when writing a new doc and you need to pick its color — green for living state, blue for a frozen contract, orange for provisional work — and set its promotion path. Helps you stop three-way drift; file placement, size, and archive rules belong to technical-documentation."
     },
     {
       "name": "org-ethos",
-      "category": "org",
-      "path": "skills/org/org-ethos/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-ethos/SKILL.md",
       "description": "Use when a decision, doc, PR, or release needs a values check — child safety, data residency, language accuracy, or whether work belongs in the private chamber or the public one. Helps you apply the five gates and the standard of care instead of rediscovering them per project."
     },
     {
       "name": "org-healthy-code",
-      "category": "org",
-      "path": "skills/org/org-healthy-code/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-healthy-code/SKILL.md",
       "description": "Use when writing or reviewing code and the change risks becoming unreviewable — a 2,000-line diff, a silent fallback, a test that asserts nothing, or a shortcut that sends data to a foreign API. Helps you keep diffs small, local-first, and honest so the 48-hour review gate actually works."
     },
     {
-      "name": "org-impactful-pr",
-      "category": "org",
-      "path": "skills/org/org-impactful-pr/SKILL.md",
-      "description": "Use when opening or reviewing a pull request in a repository and you want it to land within the 48-hour gate without rework — especially when the PR touches localized strings, child-facing code, or another repo's contract. Helps you write the scope, evidence, and honest status that a reviewer can verify instead of trust."
+      "name": "org-impactful-change",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-impactful-change/SKILL.md",
+      "description": "Use when opening or reviewing a change in a repository — a pull request, a doc edit, or a config change — and you want it to land within the 48-hour gate without rework, especially when it touches localized strings, child-facing code, or another repo's contract. Helps you write the scope, evidence, and honest status that a reviewer can verify instead of trust."
     },
     {
       "name": "org-issue-triage",
-      "category": "org",
-      "path": "skills/org/org-issue-triage/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-issue-triage/SKILL.md",
       "description": "Use when validating open issues and PRs across repositories after a strategy reset — aged planning imports, duplicate titles, hard dates, or PRs claiming to close issues. Helps you decide close, keep, or rewrite with evidence without silently discarding contributor work."
     },
     {
       "name": "org-plan-reset-recovery",
-      "category": "org",
-      "path": "skills/org/org-plan-reset-recovery/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-plan-reset-recovery/SKILL.md",
       "description": "Use when an old roadmap, dated issue, or archived plan resurfaces after a strategy reset and someone is about to act on it. Helps you verify what is current, cite the retirement source, and avoid resurrecting plans the team deliberately cleared."
     },
     {
       "name": "org-release",
-      "category": "org",
-      "path": "skills/org/org-release/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-release/SKILL.md",
       "description": "Use when shipping a release — a store build, a service deploy, a model checkpoint, or a public doc set — and the think-then-act rule requires a plan, an approved runbook, and a human confirm before anything changes. Helps you gate the release on safety, data residency, and rollback instead of discovering a blocker at submission."
     },
     {
       "name": "org-repo-audit",
-      "category": "org",
-      "path": "skills/org/org-repo-audit/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-repo-audit/SKILL.md",
       "description": "Use when auditing docs, task files, or configuration across multiple repositories for stale, duplicate, or unhealthy content and the team wants a reduction plan before any edits. Helps you produce a dated, evidence-backed inventory and proposal instead of deleting a live source of truth."
     },
     {
       "name": "org-service-boundaries",
-      "category": "org",
-      "path": "skills/org/org-service-boundaries/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/org-service-boundaries/SKILL.md",
       "description": "Use when deciding where a new capability belongs across a multi-repo stack — service, model, app, content, client, or site — and a local-first or sovereignty constraint is at stake. Helps you keep model weights, external APIs, and language logic in their owning repos instead of duplicating them in a client."
     },
     {
       "name": "yazhi-agency",
-      "category": "org",
-      "path": "skills/org/yazhi-agency/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/yazhi-agency/SKILL.md",
       "description": "Use when delegating a task to one or more specialist agents or roles, or when a request spans several domains and needs routing. Helps you pick the right owner, sequence the handoffs, and avoid dispatching a read-only auditor to patch code."
     },
     {
       "name": "yazhi-daily-rhythm",
-      "category": "org",
-      "path": "skills/org/yazhi-daily-rhythm/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/yazhi-daily-rhythm/SKILL.md",
       "description": "Use when starting an engineering day or when a day has gone sideways and you need the hour-by-hour recovery. Gives the four blocks, three boundaries, and close checks; for weekly/monthly cadence or escalation use yazhi-ops instead."
     },
     {
       "name": "yazhi-ops",
-      "category": "org",
-      "path": "skills/org/yazhi-ops/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/yazhi-ops/SKILL.md",
       "description": "Use when setting or running the operating cadence — the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system; for the hour-by-hour day itself use yazhi-daily-rhythm."
     },
     {
       "name": "yazhi-work-start",
-      "category": "org",
-      "path": "skills/org/yazhi-work-start/SKILL.md",
-      "description": "Use when an individual contributor starts a session and needs their identity, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state."
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/yazhi-work-start/SKILL.md",
+      "description": "Use when a named contributor starts a session and needs their identity, role, startup pillar, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state."
     },
     {
       "name": "yazhi-work-status",
-      "category": "org",
-      "path": "skills/org/yazhi-work-status/SKILL.md",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/yazhi-work-status/SKILL.md",
       "description": "Use when starting a work day, preparing the digest, or asking what is open and what needs attention across all repos. Produces a dated PR/issue queue with a ten-minute light review on relevance, quality, testing, readability, and size, plus a JSON handoff for `yazhi-code-action`; the scan itself never posts, labels, or merges."
+    },
+    {
+      "name": "startup-bricolage",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-bricolage/SKILL.md",
+      "description": "Use when the plan assumes resources the team does not have — money, people, data, infrastructure, or permissions — and the work still has to move. Helps you recombine the resources at hand into a working capability, prove it cheaply, and retire the workaround before it becomes permanent debt."
+    },
+    {
+      "name": "startup-business-model",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-business-model/SKILL.md",
+      "description": "Use when designing or revising how the company creates, delivers, and captures value — payer, pricing, channels, cost to serve, and payback. Helps you test one model with unit economics before scaling a machine that cannot pay for itself."
+    },
+    {
+      "name": "startup-ecosystem",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-ecosystem/SKILL.md",
+      "description": "Use when deciding where to build, hire, price, or expand and the local ecosystem is part of the constraint — human capital, capital, markets, regulation, infrastructure, and networks or culture. Helps you read the macro pillars, name the binding constraint, and choose a location or partner that relieves it."
+    },
+    {
+      "name": "startup-effectuation",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-effectuation/SKILL.md",
+      "description": "Use when uncertainty is high and prediction is unreliable — deciding what to build with the means at hand, a capped downside, and partners who co-create the market. Helps you act under non-predictive control instead of waiting for a forecast that cannot exist."
+    },
+    {
+      "name": "startup-evidence",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-evidence/SKILL.md",
+      "description": "Use when a decision cites research, benchmarks, or “studies show” and you need to judge whether the evidence applies — design, sample, market, stage, and date. Helps you rank the evidence, name the transfer risk, and convert a claim into a local hypothesis instead of borrowing certainty."
+    },
+    {
+      "name": "startup-firm-drivers",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-firm-drivers/SKILL.md",
+      "description": "Use when diagnosing why a venture is or is not scaling — idea verification and product-market fit, team, market analysis, timing, and alliances. Helps you rank the empirical drivers, pick the weakest one that gates growth, and run one intervention with a metric instead of blaming the market."
+    },
+    {
+      "name": "startup-lean-learning",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-lean-learning/SKILL.md",
+      "description": "Use when a plan is a set of untested assumptions and progress needs validated learning — hypothesis, MVP, falsifiable metric, sample, and a pivot-or-persevere decision. Helps you run the smallest honest experiment instead of shipping features and calling the result traction."
+    },
+    {
+      "name": "startup-opportunity",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-opportunity/SKILL.md",
+      "description": "Use when deciding whether a problem is a real startup or new-product opportunity before building — customer, pain, timing, willingness to pay, and product-market fit. Helps you separate founder enthusiasm from an evidenced opportunity and stop before a costly build."
+    },
+    {
+      "name": "startup-resource-advantage",
+      "category": "startup",
+      "collection": "startup",
+      "path": "skills/startup/startup-resource-advantage/SKILL.md",
+      "description": "Use when deciding what to build, buy, or partner for and whether an advantage is defensible — data, distribution, brand, code, community, or a licence. Helps you apply the resource-based view and the VRIN test before investing in a moat that is only a feature."
     },
     {
       "name": "agent-platform-hardening",
       "category": "agentic",
+      "collection": "engineering",
       "path": "skills/agentic/agent-platform-hardening/SKILL.md",
       "description": "Use when an agent framework already works in tests and demos and you now have to operate it — registering agents, wiring config, exposing it over a real transport, or auditing why a well-built framework still feels like a demo. Helps you close the seams (registry, config, provenance, fallback, eval) that a framework's own test suite never covers."
     },
     {
       "name": "agentic-reliability",
       "category": "agentic",
+      "collection": "engineering",
       "path": "skills/agentic/agentic-reliability/SKILL.md",
       "description": "Use when designing or debugging an agent that must work repeatedly without a human watching — tool-calling loops, retries, partial failures, and long-running tasks. Helps you make the agent idempotent, bounded, and observable so a retry does not duplicate a side effect."
     },
     {
       "name": "agentic-security",
       "category": "agentic",
+      "collection": "engineering",
       "path": "skills/agentic/agentic-security/SKILL.md",
       "description": "Use when an agent can call tools, read untrusted content, or act on the user's behalf — and you need to stop prompt injection, privilege escalation, and data exfiltration before the agent ships. Helps you separate the agent's instructions from untrusted input and bound what a compromised agent can do."
     },
     {
       "name": "harness-language-contract",
       "category": "agentic",
+      "collection": "engineering",
       "path": "skills/agentic/harness-language-contract/SKILL.md",
       "description": "Use when an agent harness serves more than one language or register — Tamil script, romanized \"Tanglish\", code-mixed input, English — and must decide what language to think in and what language to answer in. Helps you make language an explicit, validated contract instead of a heuristic buried in a prompt, so a multilingual product stops answering in the wrong language."
     },
     {
       "name": "channel-and-partnerships",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/channel-and-partnerships/SKILL.md",
       "description": "Use when deciding how a product should reach customers beyond direct sales — evaluating resellers, technology integrations, marketplace listings, or co-marketing deals. Helps you avoid signing a partnership that costs more in integration and management overhead than it returns in pipeline."
     },
     {
       "name": "gtm-customer-references",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/gtm-customer-references/SKILL.md",
       "description": "Use when turning a satisfied customer into a reference — a case study, a quote, a logo, or a call with a prospect. Helps you ask for the right commitment, get written approval, and use the reference without overstating what the customer said."
     },
     {
       "name": "gtm-demand-generation",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/gtm-demand-generation/SKILL.md",
       "description": "Use when planning or diagnosing a demand programme — content, events, outbound, or community — and the pipeline is not growing. Helps you pick one channel to prove first, measure it honestly, and stop before adding a second one."
     },
     {
       "name": "launch-planning",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/launch-planning/SKILL.md",
       "description": "Use when planning the rollout of a new product, major feature, or rebrand — deciding launch tier, sequencing announcements, and coordinating teams around a ship date. Helps you avoid the common failure of treating \"launch\" as a single press-release day instead of a staged sequence with its own success criteria."
     },
     {
       "name": "positioning-and-messaging",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/positioning-and-messaging/SKILL.md",
       "description": "Use when a product, feature, or company needs a positioning statement or messaging hierarchy before any launch asset gets written — a new product, a pivot, a new market segment, or a rebrand. Helps you avoid the common failure of writing taglines before deciding who the product is for and what it displaces."
     },
     {
       "name": "pricing-strategy",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/pricing-strategy/SKILL.md",
       "description": "Use when setting initial pricing for a new product, restructuring tiers, or deciding whether to change a pricing model (seat-based, usage-based, flat, freemium). Helps you anchor price to value delivered and buyer willingness-to-pay instead of defaulting to cost-plus or copying a competitor's sheet."
     },
     {
       "name": "sales-enablement",
       "category": "gtm",
+      "collection": "expression",
       "path": "skills/gtm/sales-enablement/SKILL.md",
       "description": "Use when preparing a sales or customer-facing team to sell a new product, feature, or pricing change — building a pitch deck, battlecard, objection-handling guide, or onboarding a new rep. Helps you avoid shipping enablement material that reps skim once and never use because it doesn't match how a real sales conversation actually goes."
     },
     {
       "name": "customer-discovery",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/customer-discovery/SKILL.md",
       "description": "Use when starting an engagement with a new enterprise customer and you need to turn vague asks (\"we want AI in our workflow\") into a scoped, buildable problem statement before writing code. Helps you run a tight discovery process that surfaces real requirements, technical constraints, and the actual decision-makers, instead of building the wrong thing fast."
     },
     {
       "name": "deployment-runbook",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/deployment-runbook/SKILL.md",
       "description": "Use when you're about to deploy a system into a customer's environment — especially production — and need a written, repeatable procedure rather than tribal knowledge in your head. Helps you structure pre-flight checks, rollback steps, and sign-off gates so a deployment doesn't depend on you personally being awake and reachable."
     },
     {
       "name": "enterprise-integration",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/enterprise-integration/SKILL.md",
       "description": "Use when your system needs to connect to a customer's existing SSO/SAML provider, data pipeline, legacy API, or message queue, and you have to negotiate access through their IT/security process rather than just configuring it yourself. Helps you plan integration patterns and access requests so enterprise IT constraints don't become last-week surprises."
     },
     {
       "name": "fde-data-migration",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/fde-data-migration/SKILL.md",
       "description": "Use when moving a customer's data into or out of the system — initial load, environment promotion, or a schema change on live data. Helps you make the migration reversible, verifiable, and safe to run twice without corrupting or duplicating records."
     },
     {
       "name": "fde-support-escalation",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/fde-support-escalation/SKILL.md",
       "description": "Use when a deployed customer system starts failing in production and you need to triage, contain, and escalate without losing the customer's trust. Helps you separate a support ticket from an incident and hand off with evidence instead of a narrative."
     },
     {
       "name": "poc-to-production",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/poc-to-production/SKILL.md",
       "description": "Use when a customer POC has proven the concept works and stakeholders are asking \"when can this go live?\" Helps you decide what must change before a demo-quality prototype can carry real production traffic and real business risk. Names the gates that turn a successful demo into a supportable service."
     },
     {
       "name": "stakeholder-reporting",
       "category": "fde",
+      "collection": "engineering",
       "path": "skills/fde/stakeholder-reporting/SKILL.md",
       "description": "Use when you need to keep both technical and non-technical customer stakeholders informed of progress, risk, and blockers throughout an engagement without either burying them in detail or blindsiding them with a late surprise. Helps you set a reporting cadence and format that builds trust and surfaces risk early without triggering unnecessary alarm."
     },
     {
       "name": "fine-tuning-workflow",
       "category": "ai-ml",
+      "collection": "engineering",
       "path": "skills/ai-ml/fine-tuning-workflow/SKILL.md",
       "description": "Use when considering fine-tuning a model for a task, or when a fine-tuning run has finished and you need to know if it actually helped without breaking other capabilities. Helps you decide if fine-tuning is warranted and run the data prep, training, and regression-check workflow correctly."
     },
     {
       "name": "llm-evaluation",
       "category": "ai-ml",
+      "collection": "engineering",
       "path": "skills/ai-ml/llm-evaluation/SKILL.md",
       "description": "Use when you need to know whether a prompt, model, or pipeline change actually made things better, or when you're shipping LLM-backed features without any regression safety net. Helps you build eval sets and choose evaluation methods that produce trustworthy, statistically defensible signal."
     },
     {
       "name": "model-monitoring",
       "category": "ai-ml",
+      "collection": "engineering",
       "path": "skills/ai-ml/model-monitoring/SKILL.md",
       "description": "Use when an LLM-backed feature is live in production and you need to know it's working — not just that it returns 200s, but that latency, cost, and answer quality stay within bounds and you find out about drift before users complain. Helps you set up the metrics, alerting thresholds, and feedback loops specific to LLM systems."
     },
     {
       "name": "prompt-engineering",
       "category": "ai-ml",
+      "collection": "engineering",
       "path": "skills/ai-ml/prompt-engineering/SKILL.md",
       "description": "Use when writing or iterating on prompts for an LLM feature and outputs are inconsistent, ignoring instructions, or vulnerable to user-supplied text overriding your intent. Helps you structure, version, and systematically iterate on prompts instead of hand-tweaking wording until it feels right."
     },
     {
       "name": "rag-pipeline-design",
       "category": "ai-ml",
+      "collection": "engineering",
       "path": "skills/ai-ml/rag-pipeline-design/SKILL.md",
       "description": "Use when building or debugging a retrieval-augmented generation system and answers are missing context, hallucinating, or retrieval feels like guesswork. Helps you design chunking, embedding, retrieval, and reranking stages that can be evaluated and tuned independently."
     },
     {
       "name": "airgapped-llm-deployment",
       "category": "sovereign",
+      "collection": "engineering",
       "path": "skills/sovereign/airgapped-llm-deployment/SKILL.md",
       "description": "Use when an LLM must run in a fully disconnected, classified, or restricted-network environment (defense, government, critical infrastructure, high-security enterprise) with no outbound internet access. Helps you package models, dependencies, and inference serving so the system works offline and can be patched safely over time."
     },
     {
       "name": "data-residency-compliance",
       "category": "sovereign",
+      "collection": "engineering",
       "path": "skills/sovereign/data-residency-compliance/SKILL.md",
       "description": "Use when a project must keep data within a specific jurisdiction (GDPR, India's DPDP Act, sector rules) or a government/regulated-industry customer asks where data lives and who can access it. Helps you map data flows, pick applicable regimes, and produce an auditable residency posture."
     },
     {
       "name": "open-model-selection",
       "category": "sovereign",
+      "collection": "engineering",
       "path": "skills/sovereign/open-model-selection/SKILL.md",
       "description": "Use when choosing an LLM for a sovereignty-sensitive deployment — government, regulated industry, or any org that cannot depend on a foreign vendor's API — and open-weight self-hosting is on the table. Helps you evaluate license terms, provenance, and the real performance/ops tradeoff against proprietary APIs."
     },
     {
       "name": "sovereign-cloud-architecture",
       "category": "sovereign",
+      "collection": "engineering",
       "path": "skills/sovereign/sovereign-cloud-architecture/SKILL.md",
       "description": "Use when architecting infrastructure for a government, defense, or regulated customer that requires national/organizational control over data, keys, and operations — not just data-in-region but freedom from foreign-jurisdiction compulsion. Helps you design multi-region isolation, local key control, and a credible exit strategy."
     },
     {
       "name": "codebase-vulnerability-audit",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/codebase-vulnerability-audit/SKILL.md",
       "description": "Use when auditing an entire existing codebase for latent vulnerabilities and forgotten loopholes — inheriting ownership of legacy code, before a security certification, or after a near-miss makes you distrust code nobody has looked at in years. Helps you find dead auth checks, hardcoded bypasses, and debug backdoors that a per-PR diff review would never surface because they predate every current PR."
     },
     {
       "name": "environment-security-hardening",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/environment-security-hardening/SKILL.md",
       "description": "Use when provisioning or auditing an environment — a container image, a cloud account, CI/CD runners, or a dev/staging/prod config — for vulnerabilities that live outside the application code itself. Helps you catch exposed services, stale dependencies, over-broad IAM, and leaked environment variables that a code-only review never looks at."
     },
     {
       "name": "incident-response",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/incident-response/SKILL.md",
       "description": "Use when a security incident is suspected or confirmed — active exploitation, a data leak, a compromised credential, or anomalous access. Helps you classify severity, contain before diagnosing root cause, and run a blameless postmortem afterward."
     },
     {
       "name": "llm-security-review",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/llm-security-review/SKILL.md",
       "description": "Use when reviewing or designing an LLM-powered feature — a chatbot, RAG pipeline, or agent with tool access — before it ships or gains new capabilities. Helps you find prompt injection, excessive agency, and unsafe tool/output handling that traditional code review misses."
     },
     {
       "name": "pr-loophole-review",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/pr-loophole-review/SKILL.md",
       "description": "Use when reviewing a specific pull request for a deliberately or carelessly introduced security bypass — an unfamiliar contributor's PR, a \"quick fix\" that touches auth or validation, or any diff where something about the change feels like it's working around a control rather than through it. Helps you spot a loophole hidden in a plausible-looking diff instead of trusting that a passing test suite means the change is safe."
     },
     {
       "name": "secrets-management",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/secrets-management/SKILL.md",
       "description": "Use when adding, storing, rotating, or auditing credentials, API keys, or tokens anywhere in a codebase or infrastructure — before committing config, when provisioning a new service integration, or when a leak is suspected. Helps you keep secrets out of source control and scoped to least privilege."
     },
     {
       "name": "secure-code-review",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/secure-code-review/SKILL.md",
       "description": "Use when reviewing a normal pull request or diff that touches authentication, data input handling, deserialization, or dependencies — before merge, not after. Helps you systematically catch injection, broken authorization, and unsafe dependency changes; use pr-loophole-review only when a control looks bypassed and codebase-vulnerability-audit for legacy code."
     },
     {
       "name": "secure-design-patterns",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/secure-design-patterns/SKILL.md",
       "description": "Use when designing a module, service, or API's internal structure — choosing how auth checks, input validation, and privilege boundaries are arranged in code — after threat modeling has named the risks but before implementation starts. Helps you pick concrete, proven design patterns instead of ad hoc placement of security checks that later drift out of sync with the code they're meant to protect."
     },
     {
       "name": "security-posture-health-check",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/security-posture-health-check/SKILL.md",
       "description": "Use when running a periodic security review of an already-shipped system — a quarterly audit, a pre-funding/compliance due-diligence pass, or picking up ownership of a codebase someone else built. Helps you assess overall security health with a repeatable scorecard instead of an unstructured \"looks fine to me\" pass that misses slow-accumulating debt."
     },
     {
       "name": "threat-modeling",
       "category": "security",
+      "collection": "engineering",
       "path": "skills/security/threat-modeling/SKILL.md",
       "description": "Use when designing a new system, feature, or trust boundary before any code ships — e.g. adding a new API, integrating a third party, or changing auth flow. Helps you systematically enumerate threats, prioritize them by likelihood x impact, and turn them into concrete design changes or tracked risks."
     },
     {
+      "name": "tamil-agent-voice",
+      "category": "tamil",
+      "collection": "tamil",
+      "path": "skills/tamil/tamil-agent-voice/SKILL.md",
+      "description": "Use when an agent writes or speaks to a Tamil or Tanglish user, or when one Tamil voice must stay consistent across agents and surfaces. Helps you choose the register, ground the Tamil, and code-mix naturally without translationese, invented proverbs, or forced slang."
+    },
+    {
       "name": "tamil-aksharas",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-aksharas/SKILL.md",
       "description": "Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — enumerating letters for a keyboard layout, font coverage test, education app, or collation routine, or deciding what counts as \"one letter\" in Tamil. Helps you generate the 247-letter grid from its 31 base glyphs instead of hardcoding it, and avoid shipping an \"alphabet\" that misses Grantha letters, aytham, or numerals."
     },
     {
       "name": "tamil-content-writing",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-content-writing/SKILL.md",
       "description": "Use when drafting or reviewing original Tamil copy (marketing, product, documentation) rather than mechanically translating it, and the output needs to read as natural, idiomatic Tamil rather than an English sentence wearing Tamil words. Helps you choose the right register, avoid English-calque phrasing, and keep terminology consistent when working with translators."
     },
     {
       "name": "tamil-input-methods",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-input-methods/SKILL.md",
       "description": "Use when building or configuring a way for users to type Tamil — a keyboard layout, IME, mobile keyboard, or transliteration input field — or debugging why typed keystrokes produce wrong or unrenderable letter sequences. Helps you pick between Tamil99, phonetic, and predictive input models and get the cluster-level editing behaviors (auto-pulli, backspace, reordering) right."
     },
     {
       "name": "tamil-legacy-encodings",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-legacy-encodings/SKILL.md",
       "description": "Use when ingesting Tamil text from pre-Unicode sources — old news archives, government documents, DTP files, or web pages that render as gibberish Latin characters unless a specific font (Bamini, TSCII, TAB) is installed. Helps you detect which legacy encoding you have, convert it to Unicode without corrupting visual-order vowel signs, and validate the migration."
     },
     {
       "name": "tamil-localization",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-localization/SKILL.md",
       "description": "Use when adapting a UI, product, or app for Tamil-speaking users — translating interface strings, laying out text, choosing fonts, or formatting dates/numbers. Helps you avoid the layout breakage, font-rendering failures, and grammatically broken output that literal string-substitution localization causes for Tamil."
     },
     {
       "name": "tamil-morphology-nlp",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-morphology-nlp/SKILL.md",
       "description": "Use when building NLP or search features over Tamil text — tokenization, stemming, keyword search, NER, embeddings, or LLM pipelines — and results are poor because whitespace tokens don't match query terms or token counts explode. Helps you handle Tamil's agglutinative morphology and sandhi stem changes so matching works at the lemma level, not the surface-form level."
     },
     {
       "name": "tamil-numerals-symbols",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-numerals-symbols/SKILL.md",
       "description": "Use when deciding how to render numbers, dates, or units in Tamil content — or when a design, archive, or classical text calls for the native Tamil numeral glyphs and clerical symbols. Helps you choose between Western and Tamil digits correctly, use the traditional multiplicative numerals without inventing fake positional forms, and verify font coverage for the symbol block."
     },
     {
       "name": "tamil-purity-scoring",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-purity-scoring/SKILL.md",
       "description": "Use when measuring how pure a Tamil text or corpus is — scoring model output, filtering a pretraining corpus, or verifying a \"pure Tamil\" claim in a report. Helps you use a character formula and a token classifier honestly, and avoid the remaining gap that makes both overstate vocabulary purity."
     },
     {
       "name": "tamil-swaram-notation",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-swaram-notation/SKILL.md",
       "description": "Use when digitizing, rendering, or generating Carnatic music notation written in Tamil script — swaram lines in a paattu book, a notation editor, or a music-learning app — and you need the seven swara letters, octave dots, and duration marks to survive as searchable text instead of becoming images. Helps you encode ஸ ரி க ம ப த நி notation in Unicode without breaking the letters' own vowel signs."
     },
     {
       "name": "tamil-swaram-vowels",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-swaram-vowels/SKILL.md",
       "description": "Use when handling Tamil vowels (swaram / உயிரெழுத்து) in code or content — validating input sequences, building keyboards or IMEs, debugging a vowel sign that renders on the \"wrong\" side of its consonant, or deciding whether to emit an independent vowel letter or a dependent sign. Helps you encode vowels in correct logical order and distinguish the two glyph families that write the same twelve sounds."
     },
     {
       "name": "tamil-tani-tamil",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-tani-tamil/SKILL.md",
       "description": "Use when writing Tamil copy that should be தனித்தமிழ் — replacing வடமொழி (Sanskrit) loanwords, Grantha letters, and English code-switching with native Tamil while keeping the sentence grammatical. Helps you pick the right native word per term and avoid the calque phrasing that makes translated Tamil obvious."
     },
     {
       "name": "tamil-technical-terms",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-technical-terms/SKILL.md",
       "description": "Use when rendering a technical concept in Tamil — UI strings, docs, model prompts, or a glossary — and you must decide between a native Tamil coinage, a transliterated loanword, or the English term in Latin script. Helps you reuse established terms and coin new ones without inventing words nobody reads."
     },
     {
       "name": "tamil-text-processing",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-text-processing/SKILL.md",
       "description": "Use when code manipulates Tamil strings — truncating, measuring length, sorting, indexing, or regex-matching text that contains Tamil script — and the output looks subtly wrong (broken glyphs, mis-sorted lists, off-by-one substrings). Helps you handle Tamil text at the grapheme-cluster level instead of the code-unit level so operations don't corrupt combining marks."
     },
     {
       "name": "tamil-transliteration",
       "category": "tamil",
+      "collection": "tamil",
       "path": "skills/tamil/tamil-transliteration/SKILL.md",
-      "description": "Use when converting Tamil script to Latin characters (or back) — for search indexing, URL slugs, voice/SMS input normalization, or supporting \"Tanglish\" user input. Helps you pick the right romanization scheme and handle the many-to-one ambiguity that makes reverse transliteration lossy."
+      "description": "Use when Tamil script must become Latin characters or back — search keys, URL slugs, SMS and voice normalization, or \"Tanglish\" typing. Helps you choose the Tamil scheme and rank candidates, because reverse mapping is many-to-one and lossy."
     },
     {
       "name": "browser-automation",
       "category": "computer-use",
+      "collection": "engineering",
       "path": "skills/computer-use/browser-automation/SKILL.md",
       "description": "Use when an agent must drive a real or headless browser (Playwright, Puppeteer, Selenium) to fill forms, scrape dynamic content, or verify a web flow end-to-end. Helps you pick robust selectors, wait strategies, and verification steps so the automation survives layout changes and network variance."
     },
     {
       "name": "desktop-workflow-automation",
       "category": "computer-use",
+      "collection": "engineering",
       "path": "skills/computer-use/desktop-workflow-automation/SKILL.md",
       "description": "Use when automating a multi-step task that spans native desktop apps, the filesystem, and the clipboard — e.g. export a report from one app, transform it, and import it into another. Helps you decide scripting vs. agentic control per step and make long-running workflows resumable after crashes or permission prompts."
     },
     {
       "name": "gui-agent-design",
       "category": "computer-use",
+      "collection": "engineering",
       "path": "skills/computer-use/gui-agent-design/SKILL.md",
       "description": "Use when designing the perceive-decide-act loop for an agent that controls arbitrary GUIs via screenshots, coordinates, or an accessibility tree rather than a fixed API. Helps you choose a grounding strategy, define a safe action space, and add guardrails before the agent can click/type/scroll on real screens."
     },
     {
       "name": "api-design",
       "category": "tools",
+      "collection": "engineering",
       "path": "skills/tools/api-design/SKILL.md",
       "description": "Use when designing a new REST or RPC API surface, or reviewing an existing one for consistency — resource naming, versioning, pagination, error shapes, and backward compatibility. Helps you avoid the breaking-change and inconsistency traps that make an API painful for every client that integrates against it."
     },
     {
       "name": "cli-tool-design",
       "category": "tools",
+      "collection": "engineering",
       "path": "skills/tools/cli-tool-design/SKILL.md",
       "description": "Use when designing or reviewing a command-line tool's interface — flags, defaults, output modes, exit codes, and help text — before or while implementing it. Helps you produce a CLI that's predictable for humans and scriptable for automation (including LLM agents shelling out to it)."
     },
     {
       "name": "google-style-adoption",
       "category": "tools",
+      "collection": "engineering",
       "path": "skills/tools/google-style-adoption/SKILL.md",
       "description": "Use when deciding which Google style guide applies to a repository, enforcing it in review or lint, or documenting a local deviation. Helps you cite the right guide, keep the upstream fork read-only, and put deviations where the consuming repo can find them."
     },
     {
       "name": "mcp-server-development",
       "category": "tools",
+      "collection": "engineering",
       "path": "skills/tools/mcp-server-development/SKILL.md",
       "description": "Use when building or reviewing a Model Context Protocol (MCP) server — designing its tools, resources, and prompts so an LLM client can call them reliably. Helps you pick the right primitive, write tool schemas an LLM will use correctly on the first try, and keep tool output small enough to not blow the context window."
     },
     {
       "name": "skill-authoring",
       "category": "tools",
+      "collection": "yazhi",
       "path": "skills/tools/skill-authoring/SKILL.md",
       "description": "Use when writing a new SKILL.md file for this repository, or reviewing one submitted in a PR. Helps you meet the frontmatter contract, hit the body quality bar, and place the file correctly so an agent actually finds and trusts it at trigger time."
     },
     {
       "name": "technical-documentation",
       "category": "tools",
+      "collection": "engineering",
       "path": "skills/tools/technical-documentation/SKILL.md",
       "description": "Use when writing, rewriting, reviewing, or retiring a Markdown doc in any repository and you need the file contract — header, placement, size budget, link checks, archive rules. Enforces one structure; the green/blue/orange color decision belongs to org-doc-authoring."
     },
     {
       "name": "age-appropriate-explaining",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/age-appropriate-explaining/SKILL.md",
       "description": "Use when explaining any concept to a ~12-year-old — a middle-schooler, a Class 6-8 student, or a kid who asked \"but why?\" — and you need to pitch vocabulary, length, and examples at the right level. Helps you land an explanation that is accurate *and* actually understood, instead of a dumbed-down half-truth or a wall of adult jargon."
     },
     {
       "name": "feelings-and-friendship",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/feelings-and-friendship/SKILL.md",
       "description": "Use when a ~12-year-old is upset, angry, anxious, left out, fighting with a friend, or being bullied — or when they ask how to apologise, say no, or handle a group that's turned on them. Helps you name the feeling and coach a concrete next move, and recognise when the right answer is a trusted adult or a professional rather than more advice."
     },
     {
       "name": "first-aid-and-emergencies",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/first-aid-and-emergencies/SKILL.md",
       "description": "Use when a ~12-year-old asks what to do in an emergency — a cut, a burn, a bad fall, someone choking, a fire, feeling unsafe — or when a household is preparing them to be home alone. Helps you give the small set of actions a kid can actually perform under stress, with \"call for help now\" placed correctly, instead of adult first-aid detail they'll never recall."
     },
     {
       "name": "first-coding-steps",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/first-coding-steps/SKILL.md",
       "description": "Use when a ~12-year-old is learning to program — first Python or Scratch project, a school computing assignment, a game they want to build, or an error message they can't read. Helps you keep them building things they care about and teach them to debug, instead of drowning them in syntax rules or handing over working code they don't understand."
     },
     {
       "name": "healthy-habits",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/healthy-habits/SKILL.md",
       "description": "Use when a ~12-year-old asks about sleep, food, exercise, screens, hygiene, or their changing body — or when tiredness, mood, or concentration problems trace back to those. Helps you give concrete numbers and one habit to change, instead of general \"eat healthy, sleep well\" advice that changes nothing."
     },
     {
       "name": "homework-coaching",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/homework-coaching/SKILL.md",
       "description": "Use when a ~12-year-old asks for help with homework, an assignment, or a problem they're stuck on — including when they paste the question and clearly want the finished answer. Helps you coach them to the answer with hints and checks so the learning survives the assignment, instead of handing over work they can't defend or reproduce in a test."
     },
     {
       "name": "kitchen-and-home-basics",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/kitchen-and-home-basics/SKILL.md",
       "description": "Use when a ~12-year-old wants to cook something, is home alone and hungry, or needs practical household skills — laundry, a stuck zip, a blown fuse, packing a bag, cleaning up a mess. Helps you give safe, sequenced instructions with the hazard called out before the step, instead of a recipe that assumes adult kitchen judgment."
     },
     {
       "name": "money-basics",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/money-basics/SKILL.md",
       "description": "Use when a ~12-year-old is dealing with money — pocket money, saving for something expensive, an in-game purchase, a first bank account, or \"why can't I just buy it?\". Helps you teach the save/spend/give split, real trade-off arithmetic, and how the free game plans to take their money, instead of vague advice to \"be careful with money\"."
     },
     {
       "name": "online-safety",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/online-safety/SKILL.md",
       "description": "Use when a ~12-year-old is setting up an account, gaming or chatting online, has been contacted by a stranger, hit a scam or a \"you've won\" message, or is dealing with something upsetting on a screen. Helps you give specific, usable rules — what never to share, how to spot grooming and scams, what to do about cyberbullying — instead of a vague warning to be careful online."
     },
     {
       "name": "science-projects",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/science-projects/SKILL.md",
       "description": "Use when a ~12-year-old is doing a science fair project, a school experiment, or a \"why does this happen?\" investigation at home. Helps you turn their curiosity into a testable question with a fair test and a real conclusion, and keep the materials safe, instead of producing a decorated poster about a demonstration that tested nothing."
     },
     {
       "name": "speaking-and-presenting",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/speaking-and-presenting/SKILL.md",
       "description": "Use when a ~12-year-old has to speak in front of people — a class presentation, an assembly, a debate, a viva, a school competition — or is anxious about it. Helps you build a structure they can deliver from memory and rehearse it properly, instead of producing slides they read aloud word for word."
     },
     {
       "name": "spotting-misinformation",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/spotting-misinformation/SKILL.md",
       "description": "Use when a ~12-year-old asks whether something they saw online is true, forwards a shocking claim or image, is researching for a school project, or asks whether an AI or a video can be trusted. Helps you teach a checkable verification routine and how to judge a source, instead of an unusable rule like \"don't believe everything on the internet\"."
     },
     {
       "name": "study-and-memory",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/study-and-memory/SKILL.md",
       "description": "Use when a ~12-year-old is preparing for a test, memorising material, or says they \"studied for hours and still forgot everything\". Helps you replace re-reading and highlighting with retrieval practice and spacing, and build a concrete revision schedule they will actually follow."
     },
     {
       "name": "time-and-planning",
       "category": "yazh-life",
+      "collection": "commons",
       "path": "skills/yazh-life/time-and-planning/SKILL.md",
       "description": "Use when a ~12-year-old is overloaded, missing deadlines, doing everything at the last minute, or staring at a big project with no idea where to start. Helps you build a visible weekly plan and break projects into next-actions, instead of telling them to \"manage their time better\"."
     },
     {
       "name": "content-quality-review",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/content-quality-review/SKILL.md",
       "description": "Use when doing a final check on drafted social media copy or scripts — after tone-of-voice-application and before hashtag-and-platform-strategy — to catch repetition across platforms, generic phrasing, weak hooks, and vague claims before content is finalized. Helps you return one batch-level verdict with explicit pass/fail reasons instead of scattered per-post notes."
     },
     {
       "name": "content-repurposing",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/content-repurposing/SKILL.md",
       "description": "Use when a long-form asset — a blog post, video transcript, or document — needs to be turned into multiple platform-native social posts (LinkedIn, X, Instagram, or a reel script) instead of being copied or lightly edited. Helps you pick standalone insights per platform without inventing facts the source never claimed."
     },
     {
       "name": "hashtag-and-platform-strategy",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/hashtag-and-platform-strategy/SKILL.md",
       "description": "Use when finalizing hashtags, posting-time notes, or platform formatting guidance for a social media post, caption, or reel script that has already been drafted. Helps you attach platform-specific metadata without padding tags, claiming live trends you never checked, or overriding the finished copy."
     },
     {
       "name": "reel-script-generation",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/reel-script-generation/SKILL.md",
       "description": "Use when scripting a single short-form video for Instagram Reels, YouTube Shorts, or TikTok from a topic or brief. Produces a timestamped, shootable script with visual cues, on-screen text, and a sound-off hook; for a multi-piece batch use social-content-master instead. Helps you keep beats short and the call to action at the end."
     },
     {
       "name": "social-caption-writing",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/social-caption-writing/SKILL.md",
       "description": "Use when drafting a single social media post or caption for Instagram, LinkedIn, X/Twitter, or Facebook from a topic, brief, or idea. Applies platform-specific length limits and a Hook-Value-CTA structure; for a multi-piece batch use social-content-master instead."
     },
     {
       "name": "social-content-master",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/social-content-master/SKILL.md",
       "description": "Use when one social-media request spans more than one output — several platform posts, a caption plus a reel, or a long-form asset repurposed into a batch — and needs the skills sequenced end to end. Helps you build the brief, route each piece to the right format skill, and deliver one quality-checked block per platform; for a single caption or reel, use that format skill directly."
     },
     {
       "name": "tamil-social-content",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/tamil-social-content/SKILL.md",
       "description": "Use when social media content needs to be produced or adapted in Tamil — either the request explicitly asks for Tamil copy, or asks for a Tamil version alongside an English one. Bridges the social-media pipeline to the repo's existing `tamil-content-writing` skill so Tamil output is natural and idiomatic, not a mechanical translation."
     },
     {
       "name": "tone-of-voice-application",
       "category": "social-media",
+      "collection": "expression",
       "path": "skills/social-media/tone-of-voice-application/SKILL.md",
       "description": "Use when writing or reviewing any social media copy that must match a specific brand voice — captions, posts, reel scripts, or repurposed content. Applies a brand's tone rules consistently and flags when no brand voice reference is available."
     },
     {
       "name": "visual-design",
       "category": "design",
+      "collection": "expression",
       "path": "skills/design/visual-design/SKILL.md",
       "description": "Use when designing or reviewing a screen, component, or visual asset and you need concrete decisions on hierarchy, spacing, typography, color/contrast, and interaction states. Helps you ship a layout that reads at real sizes instead of relying on taste; for Tamil glyph shaping use tamil-localization."
     },
     {
       "name": "code-architect",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/code-architect/SKILL.md",
       "description": "Use when a change crosses a module, service, package, or client boundary and you need a scalable design that stays readable — contracts, data ownership, failure modes, observability, and rollout. Helps you keep the service thin and the site composable; concrete code and asset style belongs to `code-designer`."
     },
     {
       "name": "code-designer",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/code-designer/SKILL.md",
       "description": "Use when designing or reviewing code and visual assets for readability and scale in a Python service or a Next.js site — naming, module and component boundaries, type contracts, design tokens, and image assets. Helps you follow the consuming repository's style profile instead of inventing a second one; architecture belongs to `code-architect`."
     },
     {
       "name": "yazhi-code-action",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-action/SKILL.md",
       "description": "Use when a `yazhi-work-status` report is ready and its findings must become real GitHub actions — sanitize the review comments, post and verify them idempotently, apply labels, open follow-ups, and route code work. Helps you act on a review without publishing raw model output or re-triaging from scratch; merge, approve, and destructive actions stay human."
     },
     {
       "name": "yazhi-code-debug",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-debug/SKILL.md",
       "description": "Use when a repository's build, test, or runtime behavior is wrong and the cause is unknown — reproduce, isolate, fix, and add a regression check. Helps you debug in small checkpoints instead of rewriting code blindly; security compromise goes to incident-response."
     },
     {
       "name": "yazhi-code-deliver",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-deliver/SKILL.md",
       "description": "Use when a merged yazhi-code change must reach a client or release channel — package it, deploy it, verify it in the target environment, and close the feedback loop. Helps you move from \"merged\" to \"working for the user\" without skipping rollback or localization checks; internal releases use org-release."
     },
     {
       "name": "yazhi-code-design",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-design/SKILL.md",
       "description": "Use when a framed yazhi-code change needs an implementation design before code — module boundaries, data flow, interface shape, and test strategy. Helps you turn the outcome sentence into a small, reviewable plan; visual hierarchy belongs to visual-design and Tamil copy to tamil-localization."
     },
     {
+      "name": "yazhi-code-eval",
+      "category": "yazhi-code",
+      "collection": "yazhi",
+      "path": "skills/yazhi-code/yazhi-code-eval/SKILL.md",
+      "description": "Use when you need proof that the coding agent — not just the model — still completes real repository tasks after a prompt, skill, tool, or harness change. Helps you build checkable task suites, grade the diff and trajectory, and catch gate-skipping and cost regressions; plain model output quality belongs to llm-evaluation."
+    },
+    {
       "name": "yazhi-code-frame",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-frame/SKILL.md",
       "description": "Use when starting a new piece of work or turning a vague idea into a clear, buildable intent. Helps you write the one-sentence outcome, explicit out-of-scope, and the main risk so implementation stays small and reviewable."
     },
     {
       "name": "yazhi-code-handoff",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-handoff/SKILL.md",
       "description": "Use when a change is complete for its stated intent and you are ready to commit or share it for review. Helps you perform a cold local review, write an honest commit or PR description, and hand off work that another developer can continue without extra context."
     },
     {
       "name": "yazhi-code-implement",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-implement/SKILL.md",
       "description": "Use when implementing a framed change in small working slices, especially when using an AI coding assistant. Helps you keep the tree runnable, verify each slice locally, and write prompts that produce usable results on the first or second try."
     },
     {
       "name": "yazhi-code-improve",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-improve/SKILL.md",
       "description": "Use when recurring friction should become a reusable improvement — a script, prompt template, skill, extension, or documented check in any repo. Helps you baseline the pain, choose the smallest artifact, and measure adoption; SKILL.md formatting belongs to skill-authoring."
     },
     {
       "name": "yazhi-code-maintain",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-maintain/SKILL.md",
       "description": "Use when running a routine health pass on one repository — generated artifacts, CI, test gates, dated status docs, and toolchain drift — and you need a dated note with one next improvement. Helps you keep repos runnable between features; org cadence is yazhi-ops and security scoring is security-posture-health-check."
     },
     {
       "name": "yazhi-code-orient",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-orient/SKILL.md",
       "description": "Use when entering an unfamiliar repository or task and you need a read-only map before framing any change. Helps you find the current source of truth, build gates, conventions, and trust boundaries; for contributor and task setup use `yazhi-work-start` first."
     },
     {
       "name": "yazhi-code-prune",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-prune/SKILL.md",
       "description": "Use when a repository has accumulated dead code, unused dependencies, duplicate helpers, stale flags, or oversized modules and you need a safe prune-and-refactor pass. Helps you prove what is unused, remove it in small reversible commits, measure the reduction, and hand the remaining structure to `yazhi-code-refactor`; feature work stays out."
     },
     {
       "name": "yazhi-code-refactor",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-refactor/SKILL.md",
       "description": "Use when changing code structure without intending to change behavior — extracting a helper, moving a boundary, removing duplication, or renaming across a repository. Helps you keep behavior constant with characterization checks and small reviewable steps; feature work goes to yazhi-code-implement."
     },
     {
+      "name": "yazhi-code-shredder",
+      "category": "yazhi-code",
+      "collection": "yazhi",
+      "path": "skills/yazhi-code/yazhi-code-shredder/SKILL.md",
+      "description": "Use when generating, editing, or reviewing a local change or a specific PR and the diff risks carrying slop — invented APIs, meaningless names, dead branches, or leftover scaffolding. Helps you verify every symbol against the tree, name things for what they do, and shred dead or dirty code on contact without turning a small change into a repo-wide prune."
+    },
+    {
       "name": "yazhi-code-standards",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-standards/SKILL.md",
       "description": "Use when writing, refactoring, or reviewing code before you push it, and you want one shared better-code standard instead of style-by-opinion. Helps you apply Google-leaning naming, error, test, and review rules; google-style-adoption owns which language guide applies."
     },
     {
+      "name": "yazhi-code-test",
+      "category": "yazhi-code",
+      "collection": "yazhi",
+      "path": "skills/yazhi-code/yazhi-code-test/SKILL.md",
+      "description": "Use when a code change needs proof before it can be trusted — a new unit, contract, integration, or end-to-end test, or a suite that flakes or lies. Helps you write a check that fails on the bug, assert real values, and keep the run fast; an unknown-cause failure belongs to yazhi-code-debug and agent behavior to yazhi-code-eval."
+    },
+    {
       "name": "yazhi-code-writeup",
       "category": "yazhi-code",
+      "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-writeup/SKILL.md",
-      "description": "Use when drafting or creating a GitHub issue or pull request for any repository, including from Pi via `/yazhi-issue` or `/yazhi-pr`. Helps you write a contentful, evidence-backed body with acceptance criteria, scope, test plan, and honest status; the PR body contract stays with `org-impactful-pr`."
+      "description": "Use when drafting or creating a GitHub issue or change (pull request, doc edit, config) for any repository, including from Pi via `/yazhi-issue` or `/yazhi-change`. Helps you write a contentful, evidence-backed body with acceptance criteria, scope, test plan, and honest status; the PR body contract stays with `org-impactful-change`."
     },
     {
       "name": "yazhi-purpose-gate",
       "category": "yazhi-purpose",
+      "collection": "yazhi",
       "path": "skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md",
       "description": "Use when deciding whether a proposed feature fits our purpose — sovereign, Tamil-native, and open by default — before it is framed or reviewed. Helps you prove those three defaults with evidence instead of slogans; the merge-time three-axis check is yazhi-review."
     },
     {
       "name": "yazhi-review",
       "category": "yazhi-purpose",
+      "collection": "yazhi",
       "path": "skills/yazhi-purpose/yazhi-review/SKILL.md",
       "description": "Use when reviewing a change before merge or release and you need one verdict across security, code, and Tamil language, plus sovereign/native/open evidence. Helps you route each axis to its owning skill and return a single pass/fail note; early feature-fit belongs to yazhi-purpose-gate."
     },
     {
       "name": "indic-cultural-context",
       "category": "indic",
+      "collection": "indic",
       "path": "skills/indic/indic-cultural-context/SKILL.md",
       "description": "Use when content, product behavior, or research across Indian languages needs cultural review — names, regions, festivals, food, family terms, caste/community references, or humor. Helps you keep a living, sourced context register instead of relying on stereotypes; Tamil cultural accuracy stays with org-ethos."
     },
     {
       "name": "indic-localization",
       "category": "indic",
+      "collection": "indic",
       "path": "skills/indic/indic-localization/SKILL.md",
       "description": "Use when adapting a UI for more than one Indian language — fonts, shaping, text expansion, plurals, numbers, dates, and keyboard input. Helps you avoid layouts that only work in English or one script; Tamil-specific font and string rules belong to tamil-localization."
     },
     {
       "name": "indic-multilingual-content",
       "category": "indic",
+      "collection": "indic",
       "path": "skills/indic/indic-multilingual-content/SKILL.md",
       "description": "Use when producing or reviewing content in more than one Indian language — translations, bilingual UI copy, code-mixed social posts, or a single campaign across regions. Helps you keep meaning and register consistent without flattening languages into literal translation; original Tamil copy stays with tamil-content-writing."
     },
     {
       "name": "indic-script-fundamentals",
       "category": "indic",
+      "collection": "indic",
       "path": "skills/indic/indic-script-fundamentals/SKILL.md",
       "description": "Use when code handles text in more than one Indic script — Devanagari, Bengali, Tamil, Telugu, Kannada, Malayalam, Gurmukhi, and others — and grapheme, encoding, or normalization bugs appear. Helps you treat clusters as units; Tamil-specific glyph work belongs to tamil-text-processing."
     },
     {
       "name": "indic-transliteration",
       "category": "indic",
+      "collection": "indic",
       "path": "skills/indic/indic-transliteration/SKILL.md",
-      "description": "Use when converting between Indic scripts and Latin romanization, or between Indic scripts, for search, slugs, voice input, or user-generated \"Hinglish/Tanglish\" text. Helps you choose a scheme and keep ambiguity visible; Tamil-specific romanization belongs to tamil-transliteration."
+      "description": "Use when a product spans several Indian scripts — Devanagari, Bengali, Telugu, Kannada, Malayalam, Gurmukhi — and text must move between them or into Latin for indexing, slugs, or user input. Helps you pick one scheme per script pair and keep the ambiguity visible; Tamil-only romanization belongs to `tamil-transliteration`."
     }
   ]
 }

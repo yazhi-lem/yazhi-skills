@@ -22,38 +22,30 @@ Every skill lives at `skills/<category>/<skill-name>/SKILL.md`. The directory na
 1. **Open with 2-3 sentences of framing** — why this matters, not what it is. Skip encyclopedic throat-clearing ("APIs are interfaces that...").
 2. **Include a numbered workflow or checklist** with concrete, sequenced steps — not unordered tips. Steps should be things an agent can execute or check off.
 3. **Include at least one table** where there's tabular information (exit codes, error shapes, primitive selection) — tables compress better than prose for lookups.
-4. **Prefer concrete numeric defaults over vague advice.** "Use a reasonable timeout" is not actionable; "30s default timeout, 3 retries with exponential backoff" is.
+4. **Prefer concrete numeric defaults.** "Use a reasonable timeout" is not actionable; "30s default, 3 retries with exponential backoff" is.
 5. **Include an "Anti-patterns" or "Common failure modes" section** with 3-5 specific, named failures and *why* each one bites — not generic "avoid bad code" filler.
 6. **Cross-reference sibling skills by name in backticks** instead of duplicating them. If two skills would repeat the same guidance, one owns it and the other links to it.
 7. **Target 400-700 words** (the validator allows 350-850) — long enough to be procedural, short enough to read whole at trigger time.
-8. **Date any status-bearing claim and name its owner.** A repo phase, version, or blocker needs a `verified YYYY-MM-DD` date and a source-of-truth pointer. Undated snapshots become fiction silently. Keep the skill portable: no absolute paths, internal repo names, or tracker internals; use `<repo>`, `<workspace>`, `<org>`, and the current tracker's public API (Plane).
+8. **Date any status-bearing claim and name its owner.** A phase, version, or blocker needs `verified YYYY-MM-DD` and a source-of-truth pointer; undated snapshots become fiction silently. Keep it portable: no absolute paths, internal repo names, or tracker internals — use `<repo>`, `<workspace>`, `<org>`, and the tracker's public API.
 
 ## Review checklist for a new skill PR
 
-Run `python3 scripts/build_index.py && python3 scripts/validate_skills.py` first — it mechanises the script-checkable rows, `skills.json`, and the plugin manifest. Review only what it cannot judge; the validator catches stubs.
+Run `python3 scripts/build_index.py && python3 scripts/validate_skills.py` first — it mechanises frontmatter, name/directory match, workflow/table/anti-pattern presence, word bounds, and stray files. Review only what it cannot judge:
 
 | Check | How to verify |
 |---|---|
-| Frontmatter parses | YAML between `---` markers is valid, exactly two keys: `name`, `description` |
-| `name` matches directory | Compare `name:` value to the parent directory's basename, char for char |
 | Description is a real trigger | Starts with "Use when" + a scenario an agent recognizes mid-task, not a topic summary |
-| Body has a workflow/checklist | At least 3 numbered list items of concrete steps present |
-| Body has a table | At least one Markdown table present |
 | Concrete over vague | At least one numeric default or specific example; reject "use good judgment" with nothing to anchor it |
-| Anti-patterns section exists | At least 3 named failure modes, each with a one-clause reason |
-| Cross-references are valid | Any skill name in backticks corresponds to an actual `skills/<category>/<name>/` directory in this repo |
-| Word count sane | Roughly 400-700 words; flag if wildly over (encyclopedic) or under (stub) |
+| Cross-references are valid | Any skill in backticks matches an actual `skills/<category>/<name>/` directory |
 | Status claims are dated | Any phase/version/blocker says when it was verified and cites the owning doc |
-| No stray files | Just `SKILL.md` in the directory — no README/index alongside it |
+| No sibling duplicate | If two skills would repeat the same guidance, one owns it and the other links to it |
 
 ## Common failure modes
 
 - **Description as topic label instead of trigger.** "Covers CLI design" tells an agent nothing about *when* to reach for it — always phrase as "Use when [doing X]."
 - **Name/directory drift.** Renaming the directory without updating `name:`, or vice versa — lookup breaks silently since nothing errors until resolution fails.
-- **Generic essay body.** Platitudes with no numbers, checklist, or table — reads like a blog post, not something an agent can execute.
-- **Duplicating a sibling skill's content** instead of cross-referencing it — two sources of truth that drift apart.
-- **Missing anti-patterns section**, or one filled with vague entries like "don't write bad code" instead of named, specific failures with a reason.
-- **Undated status snapshot.** An undated phase table looks authoritative forever and quietly becomes wrong.
+- **Generic essay body.** Platitudes with no numbers, checklist, or table — a blog post, not something an agent can execute.
+- **Undated status snapshot.** It looks authoritative forever and becomes wrong quietly.
 
 - **Retiring a skill.** Delete the directory, remove its README row and update the count, delete `dist/skills/<name>.skill`, fix inbound references, then run the three build checks.
 

@@ -32,14 +32,15 @@
     "./skills/fde/",
     "./skills/gtm/",
     "./skills/indic/",
-    "./skills/org/",
     "./skills/security/",
     "./skills/social-media/",
     "./skills/sovereign/",
+    "./skills/startup/",
     "./skills/tamil/",
     "./skills/tools/",
     "./skills/yazh-life/",
     "./skills/yazhi-code/",
+    "./skills/yazhi-org/",
     "./skills/yazhi-purpose/"
   ]
 }

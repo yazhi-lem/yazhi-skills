@@ -20,7 +20,7 @@ cd yazhi-skills
 
 ./install.sh --pi            # all skills -> ~/.pi/agent/skills
 ./install.sh --pi-project    # all skills -> ./.pi/skills (this repo only)
-./install.sh --pi -c org     # just the org/ category
+./install.sh --pi -c yazhi-org # just the yazhi-org/ category
 ```
 
 `--pi` symlinks by default; pass `--mode copy` to vendor the files instead.
@@ -59,7 +59,7 @@ the full instructions only when the task matches. You can force a skill:
 ```text
 /skill:yazhi-daily-rhythm
 /skill:yazhi-ops
-/skill:org-impactful-pr
+/skill:org-impactful-change
 ```
 
 `enableSkillCommands` (default on) controls whether skills appear in command
@@ -69,7 +69,7 @@ selectable by the model.
 
 ## Yazhi extension
 
-The repo ships a small [Yazhi extension](../extensions/yazhi/README.md) that queues `/skill:yazhi-work-start`, `/skill:yazhi-purpose-gate`, `/skill:yazhi-review`, and `/skill:yazhi-code-writeup` through `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-pr`. It also confirms dangerous shell commands, blocks writes to protected paths, and warns before switching sessions with uncommitted work.
+The repo ships a small [Yazhi extension](../extensions/yazhi/README.md) that queues `/skill:yazhi-work-start`, `/skill:yazhi-purpose-gate`, `/skill:yazhi-review`, and `/skill:yazhi-code-writeup` through `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-change`. It also confirms dangerous shell commands, blocks writes to protected paths, and warns before switching sessions with uncommitted work.
 
 ```bash
 mkdir -p ~/.pi/agent/extensions
@@ -84,7 +84,7 @@ Five skills carry the contributor session, daily queue, its actions, and the wee
 
 | Skill | When | What it gives you |
 |---|---|---|
-| `yazhi-work-start` | Start of a contributor session | Your Plane member, task, repo, and first move |
+| `yazhi-work-start` | Start of a person-specific session | Your Plane member, role, pillar, decision rights, task, repo, and first move |
 | `yazhi-daily-rhythm` | Start of day, or when a day goes sideways | Four blocks, three boundaries, the recovery path |
 | `yazhi-work-status` | Before the digest, across all repos | Dated PR/issue queue and JSON handoff |
 | `yazhi-code-action` | After the queue is reviewed | Sanitized comments and routed next actions |
@@ -111,7 +111,7 @@ close the day: update status, set tomorrow's first move
 
 ## Issues and PRs in Pi
 
-Use `/yazhi-issue` or `/yazhi-pr` with a short prompt. The command queues
+Use `/yazhi-issue` or `/yazhi-change` with a short prompt. The command queues
 `/skill:yazhi-code-writeup` in the editor with `issue` or `pr` as the mode, so
 you can edit the prompt before submitting. The skill drafts the body to a file,
 shows it for confirmation, and only then runs `gh issue create` or
@@ -119,7 +119,7 @@ shows it for confirmation, and only then runs `gh issue create` or
 
 ```text
 /yazhi-issue login fails on the Tamil keyboard after three seconds
-/yazhi-pr fix the sandhi join in the Rust core
+/yazhi-change fix the sandhi join in the Rust core
 ```
 
 ## Notes and limits

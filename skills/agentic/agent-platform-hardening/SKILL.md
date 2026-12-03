@@ -38,4 +38,4 @@ A framework's tests prove the framework, not the platform: registration, config 
 - **Auditing last week's branch.** Findings that are already fixed cost review time and credibility; always name the commit.
 - **A capability promised by the product and absent from the wire type.** The surface that needed it starts sending a context field nobody reads.
 
-Follow `agentic-reliability` for retries and idempotency, `agentic-security` for prompt injection and tool privilege, `llm-evaluation` for the golden set, `api-design` for the transport contract, and `org-healthy-code` for the reviewable diff.
+See `agentic-reliability` for retries, `agentic-security` for tool privilege, `llm-evaluation` for the golden set, and `api-design` for the transport contract.

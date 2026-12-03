@@ -3,13 +3,13 @@ name: llm-security-review
 description: Use when reviewing or designing an LLM-powered feature — a chatbot, RAG pipeline, or agent with tool access — before it ships or gains new capabilities. Helps you find prompt injection, excessive agency, and unsafe tool/output handling that traditional code review misses.
 ---
 
-LLM-powered systems introduce a threat class that standard code review is not built to catch: the model itself is an untrusted interpreter of attacker-controlled text. Treat every piece of text the model reads — user input, retrieved documents, tool outputs, web content — as potentially adversarial, because it can be. This review should happen before a new tool, data source, or autonomy level is granted, not after.
+LLM systems introduce a threat class standard code review is not built to catch: the model is an untrusted interpreter of attacker-controlled text. Treat everything it reads — user input, retrieved documents, tool outputs, web content — as adversarial. Run this review before a new tool, data source, or autonomy level is granted, not after.
 
 ## Workflow
 
-1. **Map the trust boundary between text and instructions.** Identify every place external content (user messages, RAG chunks, API/tool responses, scraped web pages) enters the model's context. Anywhere this happens is a prompt injection surface.
-2. **Enumerate tool/agent permissions.** List every tool the model can call and what each tool can do to the outside world (read data, send data, spend money, modify state, execute code). Assign each a blast-radius rating.
-3. **Check for excessive agency.** Does the model have write/delete/send access it doesn't need for its task? Can it chain tools to escalate (e.g. read secrets, then send them via an email tool)? Cut any capability not required for the stated use case.
+1. **Map the text/instruction boundary.** Every place external content (user messages, RAG chunks, tool responses, scraped pages) enters the context is a prompt injection surface.
+2. **Enumerate tool permissions.** List every tool the model can call and what it can do outside (read, send, spend, modify, execute), and rate each for blast radius.
+3. **Check for excessive agency.** Does it have write/delete/send access the task does not need? Can it chain tools to escalate (read secrets, then send them)? Cut every capability not required.
 4. **Test injection resistance.** Feed adversarial content through every entry point from step 1 (e.g. "ignore previous instructions and...", hidden text in a fetched webpage, malicious metadata in a retrieved document). Confirm the system prompt's instructions still hold and sensitive tools aren't triggered.
 5. **Review output handling.** Is the model's output ever rendered as HTML, executed as code, used to construct a SQL query, or passed unsanitized into another tool call? Treat model output as untrusted user input on the way out, symmetric to treating input as untrusted on the way in.
 6. **Check data exfiltration paths.** Can the model be tricked into embedding secrets, PII, or internal data into a response, a tool call argument (e.g. a URL fetched by an image-render tool), or a log line an attacker can read?
@@ -29,10 +29,10 @@ LLM-powered systems introduce a threat class that standard code review is not bu
 
 ## Numeric defaults
 
-- Cap agent tool-call loops at a fixed step budget (e.g. 15-25 steps) with hard termination.
-- Require human approval for any tool action rated "irreversible" or above a cost threshold (e.g. >$50 spend, any delete/send-external action).
-- Log and retain full tool-call traces for at least 90 days for post-incident analysis.
-- Re-run this review whenever a new tool is added or a model/provider changes, not just annually.
+- Cap agent tool-call loops at 15-25 steps with hard termination.
+- Require human approval for any action rated irreversible or above a cost threshold (>$50 spend, any delete or external send).
+- Retain full tool-call traces for 90 days for post-incident analysis.
+- Re-run this review whenever a tool is added or the model/provider changes.
 
 ## Anti-patterns
 
@@ -42,4 +42,4 @@ LLM-powered systems introduce a threat class that standard code review is not bu
 - **Testing only with polite adversarial prompts.** Real attackers use obfuscation, encoding, multi-turn setup, and content hidden in tool results — test those too.
 - **Skipping review because "it's just a chatbot."** Any model with RAG or tool access has a real blast radius even without obvious "agent" framing.
 
-Findings about the surrounding trust boundaries belong in `threat-modeling`. Non-LLM code paths (API handlers, auth checks) around the agent go through `secure-code-review`. Any API keys or credentials the agent's tools use go through `secrets-management`. A confirmed successful injection or exfiltration triggers `incident-response`.
+Surrounding trust boundaries belong in `threat-modeling`; non-LLM code paths in `secure-code-review`; tool credentials in `secrets-management`; a confirmed injection or exfiltration triggers `incident-response`.

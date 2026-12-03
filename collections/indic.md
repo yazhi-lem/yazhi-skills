@@ -17,7 +17,7 @@ A deliberately evolving side-collection for multilingual Indic and cross-cultura
 | Multilingual copy and code-mixing | [`indic-multilingual-content`](../skills/indic/indic-multilingual-content/SKILL.md) |
 | Fonts, layout, numbers, input | [`indic-localization`](../skills/indic/indic-localization/SKILL.md) |
 | Region/community context register | [`indic-cultural-context`](../skills/indic/indic-cultural-context/SKILL.md) |
-| Tamil writing and purity | `tamil-content-writing`, `tamil-tani-tamil`, `tamil-purity-scoring` |
+| Tamil writing, voice, and purity | `tamil-agent-voice`, `tamil-content-writing`, `tamil-tani-tamil`, `tamil-purity-scoring` |
 
 ## Evolution rule
 
@@ -27,5 +27,7 @@ This collection is expected to grow. Every new language or cultural entry must h
 2. a source or reviewer note with a date,
 3. an owner in `docs/README.md` or a living register, and
 4. a boundary against an existing Tamil skill so there is one source of truth.
+
+Boundary: Tamil work belongs to the [`tamil`](./tamil.md) collection; `indic/` owns only the cross-script and cross-language seams. A new language earns a collection of its own once it passes 8 skills — until then it lives here.
 
 See [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) for the language-axis verdict before merge.

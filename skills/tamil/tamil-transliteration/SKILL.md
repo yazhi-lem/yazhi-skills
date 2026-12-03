@@ -1,6 +1,6 @@
 ---
 name: tamil-transliteration
-description: Use when converting Tamil script to Latin characters (or back) — for search indexing, URL slugs, voice/SMS input normalization, or supporting "Tanglish" user input. Helps you pick the right romanization scheme and handle the many-to-one ambiguity that makes reverse transliteration lossy.
+description: Use when Tamil script must become Latin characters or back — search keys, URL slugs, SMS and voice normalization, or "Tanglish" typing. Helps you choose the Tamil scheme and rank candidates, because reverse mapping is many-to-one and lossy.
 ---
 
 Transliteration between Tamil (U+0B80–U+0BFF) and Latin is several operations with different goals: a reversible academic scheme (ISO 15919), a phonetic approximation for search, and informal "Tanglish". They disagree, and Latin-to-Tamil is inherently ambiguous — Tamil's consonant and vowel distinctions collapse many Latin spellings onto one word. Lossless reverse mapping needs added context or a dictionary/language model.
@@ -11,9 +11,9 @@ Transliteration between Tamil (U+0B80–U+0BFF) and Latin is several operations 
 2. **Pick a scheme matched to the use case**, not the most "correct" one — see table. Mixing schemes within one product (e.g., ISO 15919 in URLs but ad-hoc phonetics in search) causes inconsistent lookups.
 3. **For Tamil→Latin (forward), map at the cluster level**, not the code point level — a consonant+vowel-sign cluster like மி must map to one syllable unit (`mi`), not to `m` followed by a separate vowel-sign transliteration that could misorder.
 4. **For Latin→Tamil ("Tanglish" input), generate candidate sets, not one answer.** "eppadi" could be எப்படி; "zh" for ழ versus "l" for ள/ழ creates systematic ambiguity — keep a substitution table and rank candidates by frequency/dictionary match.
-5. **Normalize before comparing/searching.** Strip vowel-length distinctions, fold `zh`/`z`/`l` variants, and fold aspirated/unaspirated consonant spellings (`th`/`t`, `dh`/`d`) into a canonical search key so "தமிழ்" typed as "tamil," "thamil," or "thamizh" all resolve to the same record.
-6. **Handle mixed-script and numerals explicitly.** Tamil has its own numeral forms (Tamil digits, U+0BE6–U+0BEF) that are rarely used in modern digital text — most Tamil content uses Western Arabic numerals inline (e.g., "10 நிமிடம்"). Don't assume a string is pure-script; detect and preserve embedded Latin words/brand names/numbers rather than attempting to transliterate them.
-7. **Validate round-trips on a test set of real ambiguous words** before shipping any reverse-transliteration feature — check that common Tanglish spellings for high-frequency words resolve correctly.
+5. **Normalize before comparing or searching.** Fold vowel length, `zh`/`z`/`l` variants, and aspirated/unaspirated spellings (`th`/`t`, `dh`/`d`) into one canonical key so "தமிழ்" typed as "tamil", "thamil", or "thamizh" resolves to the same record.
+6. **Handle mixed script and numerals explicitly.** Tamil digits (U+0BE6–U+0BEF) are rare in modern text — most content uses Western numerals inline ("10 நிமிடம்"). Never assume a string is pure-script; detect and preserve embedded Latin words, brand names, and numbers.
+7. **Validate round-trips on real ambiguous words** before shipping reverse transliteration — confirm the common Tanglish spellings of high-frequency words resolve.
 
 ## Scheme comparison
 
@@ -22,7 +22,7 @@ Transliteration between Tamil (U+0B80–U+0BFF) and Latin is several operations 
 | ISO 15919 | Academic/library standard, diacritics encode exact phonemes | vaṇakkam | Yes, near-lossless |
 | IAST-style / Madras Lexicon | Linguistic scholarship | vaṇakkam (similar) | Yes |
 | Simplified ASCII (search/URL slugs) | No diacritics, ASCII-only | vanakkam | No — loses retroflex vs. dental distinction |
-| Tanglish (user-generated, chat/SMS) | Fast informal typing | vanakkam / vannakam / vanaikkam | No — many spellings per word, ambiguous both ways |
+| Tanglish (user-generated) | Fast informal typing | vanakkam / vannakam | No — many spellings per word, ambiguous both ways |
 
 ## Glyph → ISO 15919 reference
 
@@ -35,7 +35,7 @@ Transliteration between Tamil (U+0B80–U+0BFF) and Latin is several operations 
 | Grantha (loanwords) | ஜ ஶ ஷ ஸ ஹ | j ś ṣ s h |
 | ஆய்தம் | ஃ | ḵ |
 
-Note the three "l"-like and two "n"-like distinctions the simplified/Tanglish schemes collapse: ல l vs ள ḷ vs ழ ḻ, and ந n vs ன ṉ (plus ண ṇ). These rows are exactly where reverse transliteration loses information. The full letter grid these bases generate is in `tamil-aksharas`; vowel-length (kuril/nedil) folding decisions are covered in `tamil-swaram-vowels`.
+The simplified schemes collapse three "l"-like and two "n"-like distinctions — ல l vs ள ḷ vs ழ ḻ, and ந n vs ன ṉ (plus ண ṇ) — which is exactly where reverse transliteration loses information. The full grid is in `tamil-aksharas`; vowel-length folding is in `tamil-swaram-vowels`.
 
 ## Ambiguity example
 
@@ -44,9 +44,7 @@ Note the three "l"-like and two "n"-like distinctions the simplified/Tanglish sc
 ## Anti-patterns / common failure modes
 
 - **Building a single deterministic Latin→Tamil function** and expecting correct round-trips — the mapping is inherently many-to-one; ship candidate ranking or a lookup dictionary instead.
-- **Mapping consonant and vowel-sign code points independently** instead of at the syllable-cluster level, which can produce transliterations with vowels in the wrong order relative to how Tamil script visually (but not logically) reorders some vowel signs before the consonant.
-- **Ignoring retroflex/dental/alveolar distinctions** (ல் vs ள் vs ழ்) by collapsing them all to "l" in forward transliteration when the output needs to be reversible or search-precise — fine for casual display, wrong for anything requiring disambiguation.
-- **Assuming all digits in Tamil text are Tamil numerals** — most real-world Tamil content uses Western Arabic digits; a transliteration pass that "helpfully" converts 10 → Tamil numeral glyphs will look wrong to native readers, who rarely use the Tamil numeral system.
-- **Not normalizing before search matching**, so "தமிழ்" indexed as "tamil" fails to match a user query typed "thamizh" — apply the same folding rules on both index and query sides.
+- **Mapping consonants and vowel signs independently** instead of per cluster — some vowel signs sit visually before the consonant, so independent mapping puts the vowel in the wrong order.
+- **Assuming digits in Tamil text are Tamil numerals** — most real content uses Western digits, so "helpfully" converting 10 → ௰ looks wrong to native readers.
 
-See `tamil-text-processing` for cluster-boundary mechanics needed to transliterate correctly, `tamil-aksharas` for the complete letter inventory behind the mapping tables, and `tamil-localization` for when transliterated slugs/labels appear in UI.
+See `tamil-text-processing` for cluster-boundary mechanics, `tamil-aksharas` for the inventory behind the mapping tables, and `tamil-localization` for transliterated slugs and labels in UI.

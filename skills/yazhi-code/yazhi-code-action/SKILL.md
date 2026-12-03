@@ -51,4 +51,4 @@ Every comment passes all seven checks. Dropped comments are logged with a reason
 - **Re-posting on every run.** Markers and dedupe prevent double comments that train people to ignore the bot.
 - **Interpolating a PR title into a shell command.** Titles are untrusted input; use files and JSON.
 
-For the read-only pass see `yazhi-work-status`; for issue and PR authoring see `yazhi-code-writeup`; for routing see `yazhi-agency`; for the PR contract see `org-impactful-pr`; for deep security review see `secure-code-review`; for secret handling see `secrets-management`.
+For the read-only pass see `yazhi-work-status`; for issue and PR authoring see `yazhi-code-writeup`; for routing see `yazhi-agency`; for the PR contract see `org-impactful-change`; for deep security review see `secure-code-review`; for secret handling see `secrets-management`.

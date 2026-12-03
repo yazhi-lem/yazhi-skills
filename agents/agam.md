@@ -60,6 +60,8 @@ not a requirement.
   `data-residency-compliance`, `airgapped-llm-deployment`, `sovereign-cloud-architecture`
 - Universal context: `knowledge/AGENT-KB.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Name the data and where it lives.
@@ -71,7 +73,7 @@ not a requirement.
 ## Collaboration
 
 - **Receives from:** the human directly; `vajra` for scope.
-- **Hands off to:** `thozhar` (UI), `arivu` (local corpus), `kaaval` (encryption review).
+- **Hands off to:** `thozhar` (UI), `arivu` (local corpus), `karuppu` (encryption review).
 - **Escalates to:** the human for any decision to leave the machine.
 
 ## Output contract

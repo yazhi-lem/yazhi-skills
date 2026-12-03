@@ -1,6 +1,6 @@
 ---
 name: indic-transliteration
-description: Use when converting between Indic scripts and Latin romanization, or between Indic scripts, for search, slugs, voice input, or user-generated "Hinglish/Tanglish" text. Helps you choose a scheme and keep ambiguity visible; Tamil-specific romanization belongs to tamil-transliteration.
+description: Use when a product spans several Indian scripts — Devanagari, Bengali, Telugu, Kannada, Malayalam, Gurmukhi — and text must move between them or into Latin for indexing, slugs, or user input. Helps you pick one scheme per script pair and keep the ambiguity visible; Tamil-only romanization belongs to `tamil-transliteration`.
 ---
 
 # Indic Transliteration

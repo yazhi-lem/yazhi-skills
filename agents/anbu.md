@@ -60,6 +60,8 @@ every document is dated, and onboarding is a runnable checklist.
 - Consults: `knowledge/agency/Consults.md`
 - Memory: `memory/YYYY-MM-DD.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Read the claim in the doc.

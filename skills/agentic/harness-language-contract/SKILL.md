@@ -37,4 +37,4 @@ Mixed input (`இது romba kastam`) is its own class, not "Tamil". It carries
 - **Testing non-ASCII through a shell that mangles it.** A detection "failure" from a mangled query string is a test bug; re-send as proper UTF-8 before touching the detector.
 - **Asserting only the route.** Routing tests go green while the answer is in the wrong script.
 
-Follow `agentic-platform-hardening` for the surrounding result contract, `llm-evaluation` for the case set, `prompt-engineering` for versioning the instructions, and `tamil-text-processing` for handling the returned text.
+Follow `agent-platform-hardening` for the surrounding result contract, `llm-evaluation` for the case set, `prompt-engineering` for versioning the instructions, and `tamil-text-processing` for handling the returned text.

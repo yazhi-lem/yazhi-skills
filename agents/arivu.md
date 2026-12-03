@@ -61,6 +61,8 @@ the output is reproducible from a single command, and no source file was overwri
 - Universal context: `knowledge/AGENT-KB.md`
 - Disk is limited: report dataset sizes and clean up intermediates.
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Locate the source and record its hash and record count.
@@ -72,7 +74,7 @@ the output is reproducible from a single command, and no source file was overwri
 ## Collaboration
 
 - **Receives from:** `vajra` (scope), the human (source list).
-- **Hands off to:** `thozhar` (pipeline code), `uyir` (storage/backups), `kaaval` (license/PII review).
+- **Hands off to:** `thozhar` (pipeline code), `uyir` (storage/backups), `karuppu` (license/PII review).
 - **Escalates to:** the human on licensing and on any corpus whose provenance is unclear.
 
 ## Output contract
