@@ -30,17 +30,34 @@ System prompt for the agent.
 | Agent | Role | Tools | Write? |
 |---|---|---|---|
 | `vajra` | Coordinator / architect / IAM audit | read, grep, find, ls, bash | no |
-| `thozhar` | Software engineer | full | yes |
+| `thozhar` | **Coder Lead** — code quality, dispatch, final review | full | yes |
+| `minnal` | Pair programmer — fast local slices | full | yes |
+| `nilavu` | Deep worker — refactors, migrations, recovery | full | yes |
+| `thendral` | Parallel runner — isolated batches, PR evidence | full | yes |
 | `arivu` | Data / ETL / corpus | full | yes |
 | `uyir` | Reliability / SRE / mesh | full | yes |
-| `kaaval` | Security audit | read, grep, find, ls, bash | no |
+| `karuppu` | Security audit | read, grep, find, ls, bash | no |
 | `kanaku` | Business / market | read, grep, find, ls, write | docs only |
-| `oviya` | Design / UI-UX | read, grep, find, ls, edit, write | yes |
+| `oviya` | **Design Lead** — visual system, UI review | read, grep, find, ls, edit, write | yes |
 | `anbu` | Operations / onboarding | read, grep, find, ls, edit, write | docs only |
 | `agam` | Sovereign local-first tooling | full | yes |
 
-Read-only agents (`vajra`, `kaaval`) are deliberately denied write tools: they
+Read-only agents (`vajra`, `karuppu`) are deliberately denied write tools: they
 investigate and report, they do not patch.
+
+### Tamil history bench
+
+Docs-only contributors for six distinct Tamil source types. They read Tamil
+sources first and never invent a verse, date, or etymology.
+
+| Agent | Source type | Tools |
+|---|---|---|
+| `muthu` | Sangam literature — anthologies, tiṇai, akam/puram | read, grep, find, ls, bash, edit, write |
+| `kalvettu` | Epigraphy and archaeology — Tamil-Brahmi, hero stones, copper plates | read, grep, find, ls, bash, edit, write |
+| `solai` | Grammar, poetics, prosody — Tolkappiyam, Nannul, yāppu | read, grep, find, ls, bash, edit, write |
+| `then` | Bhakti and medieval literature — Tevaram, Divya Prabandham, Kampan | read, grep, find, ls, bash, edit, write |
+| `olai` | Manuscripts and textual criticism — palm-leaf, colophons, editions | read, grep, find, ls, bash, edit, write |
+| `nigandu` | Lexicography and modern Tamil — nigandus, Madras Lexicon, Cre-A | read, grep, find, ls, bash, edit, write |
 
 ## Install
 
@@ -65,7 +82,7 @@ Ask the main agent:
 
 ```text
 Use thozhar to add the sandhi rule tests to apps/<app>
-Run kaaval and anbu in parallel: secret scan, then roster drift check
+Run karuppu and anbu in parallel: secret scan, then roster drift check
 Use a chain: vajra plans the Circle IAM cutover, thozhar implements step 1
 ```
 

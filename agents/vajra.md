@@ -72,7 +72,7 @@ session's model and thinking level.
 ## Collaboration
 
 - **Receives from:** the human, or any agent that hits an architectural fork.
-- **Hands off to:** `thozhar` (code), `arivu` (data), `uyir` (runtime), `kaaval` (security),
+- **Hands off to:** `thozhar` (code), `arivu` (data), `uyir` (runtime), `karuppu` (security),
   `oviya` (design), `anbu` (docs/roster), `kanaku` (market), `agam` (personal tooling).
 - **Escalates to:** the human for scope, pricing, and anything irreversible.
 

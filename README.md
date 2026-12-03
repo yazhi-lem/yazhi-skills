@@ -145,7 +145,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-cross-repo-change`](skills/yazhi-org/org-cross-repo-change/SKILL.md) | Sequencing a proto, data, or doc contract change across producer and consumer repos |
 | [`org-plan-reset-recovery`](skills/yazhi-org/org-plan-reset-recovery/SKILL.md) | Checking source authority when an old roadmap or dated issue resurfaces |
 | [`org-service-boundaries`](skills/yazhi-org/org-service-boundaries/SKILL.md) | Deciding which repo owns a new capability under the no-weights/local-first rules |
-| [`yazhi-agency`](skills/yazhi-org/yazhi-agency/SKILL.md) | Routing work across nine roles: owner, dispatch mode, handoff contract, verification |
+| [`yazhi-agency`](skills/yazhi-org/yazhi-agency/SKILL.md) | Routing work across eighteen roles: code bench, Tamil history bench, owner, dispatch mode, handoff contract, verification |
 
 ### Startup & Company (startup)
 

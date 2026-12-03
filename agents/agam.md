@@ -71,7 +71,7 @@ not a requirement.
 ## Collaboration
 
 - **Receives from:** the human directly; `vajra` for scope.
-- **Hands off to:** `thozhar` (UI), `arivu` (local corpus), `kaaval` (encryption review).
+- **Hands off to:** `thozhar` (UI), `arivu` (local corpus), `karuppu` (encryption review).
 - **Escalates to:** the human for any decision to leave the machine.
 
 ## Output contract
