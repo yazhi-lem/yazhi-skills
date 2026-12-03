@@ -107,7 +107,7 @@ The core pipeline handles a change from idea to client. These twelve skills hand
 
 ## Indic and multilingual work
 
-The [`indic/` collection](../collections/indic.md) sits beside Tamil: [`indic-script-fundamentals`](../skills/indic/indic-script-fundamentals/SKILL.md) for cross-script text, [`indic-transliteration`](../skills/indic/indic-transliteration/SKILL.md) for romanization, [`indic-multilingual-content`](../skills/indic/indic-multilingual-content/SKILL.md) for copy, [`indic-localization`](../skills/indic/indic-localization/SKILL.md) for UI surfaces, and [`indic-cultural-context`](../skills/indic/indic-cultural-context/SKILL.md) for the living cultural register. Tamil-specific work stays in `tamil/`.
+Two collections split the language work. The [Tamil collection](../collections/tamil.md) owns everything Tamil: script, input, copy, and tooling. The [`indic/` collection](../collections/indic.md) owns the cross-script seams — [`indic-script-fundamentals`](../skills/indic/indic-script-fundamentals/SKILL.md) for multi-script text, [`indic-transliteration`](../skills/indic/indic-transliteration/SKILL.md) for generic romanization, [`indic-multilingual-content`](../skills/indic/indic-multilingual-content/SKILL.md) for copy, [`indic-localization`](../skills/indic/indic-localization/SKILL.md) for UI surfaces, and [`indic-cultural-context`](../skills/indic/indic-cultural-context/SKILL.md) for the living cultural register. Pick Tamil when the language is Tamil; pick `indic/` when two or more scripts or cultures are in play.
 
 ## Purpose and review
 

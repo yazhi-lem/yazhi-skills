@@ -7,7 +7,10 @@ Usage:
     python3 scripts/build_index.py --check    # fail if they are out of date
 
 skills.json is what non-Claude tools read: one flat array of every skill with
-its name, category, description, and repo-relative path to the SKILL.md.
+its name, category, collection, description, and repo-relative path to the
+SKILL.md. `collection` comes from collections/membership.json, the
+hand-maintained audience map, so tools can filter by audience instead of
+string-matching descriptions.
 """
 
 from __future__ import annotations
@@ -28,11 +31,23 @@ from lib_skills import (  # noqa: E402
 
 INDEX_PATH = REPO_ROOT / "skills.json"
 MANIFEST_PATH = REPO_ROOT / ".claude-plugin" / "plugin.json"
+MEMBERSHIP_PATH = REPO_ROOT / "collections" / "membership.json"
+
+
+def load_membership() -> dict:
+    """Return (skill -> collection id, ordered collection metadata)."""
+    raw = json.loads(MEMBERSHIP_PATH.read_text(encoding="utf-8"))
+    collections = raw["collections"]
+    membership = {
+        name: cid for cid, entry in collections.items() for name in entry["skills"]
+    }
+    return membership, collections
 
 
 def build_index() -> dict:
     skills = discover()
     cats = categories(skills)
+    membership, collections = load_membership()
     return {
         "name": "yazhi-skills",
         "description": "Curated Agent Skills powering Yazhi.",
@@ -50,10 +65,21 @@ def build_index() -> dict:
             }
             for cat in cats
         ],
+        "collections": [
+            {
+                "id": cid,
+                "title": entry["title"],
+                "map": entry["map"],
+                "audience": entry["audience"],
+                "count": sum(1 for s in skills if membership.get(s.name) == cid),
+            }
+            for cid, entry in collections.items()
+        ],
         "skills": [
             {
                 "name": s.name,
                 "category": s.category,
+                "collection": membership.get(s.name),
                 "path": s.rel_path,
                 "description": s.description,
             }

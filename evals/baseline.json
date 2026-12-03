@@ -1,0 +1,7 @@
+{
+  "note": "Ratchet baseline for scripts/eval_skills.py --check. Metrics may improve, never worsen: when you trim a skill or separate two descriptions, lower the number here in the same commit. Raising a number is a reviewed decision, not a fix.",
+  "verified": "2026-12-03",
+  "over_budget": 25,
+  "words_max": 848,
+  "collisions": 1
+}

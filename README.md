@@ -7,7 +7,7 @@ Each skill lives at `skills/<category>/<skill-name>/SKILL.md` and follows a comm
 
 **Portability:** skills are generic by default. No absolute or local paths, internal repo names, employee names, or tracker internals; use `<repo>`, `<workspace>`, `<org>`, and Plane. `validate_skills.py` fails on violations.
 
-New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [2026-11-27 skills audit](docs/skills-audit-2026-11-27.md) records what is duplicated, inconsistent, or still being consolidated.
+New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [2026-11-27 skills audit](docs/skills-audit-2026-11-27.md) records what is duplicated, inconsistent, or still being consolidated, and the [evaluation plan](docs/skills-evaluation-plan.md) says how each of the 7 collections is scored and gated.
 
 This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) format, so the same files work in Claude Code, Claude Desktop, Pi, and any other tool that reads `SKILL.md`. See [Install](#install) for how to import them; Pi users can jump to [`docs/pi.md`](docs/pi.md).
 
@@ -352,7 +352,10 @@ The five per-repo status snapshots and `yazhi-org-status` were retired on 2026-1
 python3 scripts/build_index.py
 python3 scripts/build_skill_bundle.py --per-skill
 python3 scripts/validate_skills.py
+python3 scripts/eval_skills.py --check
 ```
+
+Add the skill to a collection in [`collections/membership.json`](collections/membership.json) — every skill needs exactly one primary collection. If it is the first of its kind, add a routing case to [`evals/routing-cases.json`](evals/routing-cases.json) too.
 
 Commit the regenerated `skills.json`, `.claude-plugin/plugin.json`, and `dist/` alongside the skill itself — CI fails if any of them is stale.
 
