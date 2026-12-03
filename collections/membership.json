@@ -52,6 +52,7 @@
       "audience": "Developers, reviewers, and forward-deployed engineers",
       "failure_cost": "A missed defect, injection path, or unsafe deployment reaches a user.",
       "skills": [
+        "agent-platform-hardening",
         "agentic-reliability",
         "agentic-security",
         "airgapped-llm-deployment",
@@ -70,6 +71,7 @@
         "fine-tuning-workflow",
         "google-style-adoption",
         "gui-agent-design",
+        "harness-language-contract",
         "incident-response",
         "llm-evaluation",
         "llm-security-review",

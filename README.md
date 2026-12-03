@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 132 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 134 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -71,12 +71,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 132 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 134 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 132 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 134 reference files.
 
-Those 132 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 132 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 134 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 134 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (132 skills)
+## Catalog (134 skills)
 
 ### Agentic (agentic)
 
@@ -112,6 +112,8 @@ Designing agents that run without a human watching: bounded loops, idempotent si
 | --- | --- |
 | [`agentic-reliability`](skills/agentic/agentic-reliability/SKILL.md) | Idempotency, bounded loops, checkpoints, and measurable success conditions |
 | [`agentic-security`](skills/agentic/agentic-security/SKILL.md) | Prompt injection, least privilege, and human confirm for irreversible actions |
+| [`agent-platform-hardening`](skills/agentic/agent-platform-hardening/SKILL.md) | Shared runtime, per-tenant isolation, and capability wire types for a hosted agent |
+| [`harness-language-contract`](skills/agentic/harness-language-contract/SKILL.md) | One vocabulary for a multi-harness agent so behaviour does not fork per host |
 
 ### Go-To-Market (gtm)
 

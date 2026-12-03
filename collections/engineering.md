@@ -16,7 +16,7 @@ For developers, reviewers, and forward-deployed engineers.
 | Refactor without behavior change | [`yazhi-code-refactor`](../skills/yazhi-code/yazhi-code-refactor/SKILL.md) |
 | Prune dead code, deps, and duplication | [`yazhi-code-prune`](../skills/yazhi-code/yazhi-code-prune/SKILL.md) |
 | LLM systems | `prompt-engineering`, `rag-pipeline-design`, `llm-evaluation`, `model-monitoring`, `fine-tuning-workflow` |
-| Agents and GUI control | `agentic-reliability`, `agentic-security`, `browser-automation`, `gui-agent-design`, `desktop-workflow-automation` |
+| Agents and GUI control | `agentic-reliability`, `agentic-security`, `agent-platform-hardening`, `harness-language-contract`, `browser-automation`, `gui-agent-design`, `desktop-workflow-automation` |
 
 ## Review, security, deployment
 

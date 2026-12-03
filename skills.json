@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 132,
+  "count": 134,
   "categories": [
     {
       "id": "yazhi-org",
@@ -23,7 +23,7 @@
       "id": "agentic",
       "title": "Agentic",
       "path": "skills/agentic",
-      "count": 2
+      "count": 4
     },
     {
       "id": "gtm",
@@ -123,7 +123,7 @@
       "title": "Engineering",
       "map": "collections/engineering.md",
       "audience": "Developers, reviewers, and forward-deployed engineers",
-      "count": 36
+      "count": 38
     },
     {
       "id": "expression",
@@ -331,6 +331,13 @@
       "description": "Use when deciding what to build, buy, or partner for and whether an advantage is defensible — data, distribution, brand, code, community, or a licence. Helps you apply the resource-based view and the VRIN test before investing in a moat that is only a feature."
     },
     {
+      "name": "agent-platform-hardening",
+      "category": "agentic",
+      "collection": "engineering",
+      "path": "skills/agentic/agent-platform-hardening/SKILL.md",
+      "description": "Use when an agent framework already works in tests and demos and you now have to operate it — registering agents, wiring config, exposing it over a real transport, or auditing why a well-built framework still feels like a demo. Helps you close the seams (registry, config, provenance, fallback, eval) that a framework's own test suite never covers."
+    },
+    {
       "name": "agentic-reliability",
       "category": "agentic",
       "collection": "engineering",
@@ -343,6 +350,13 @@
       "collection": "engineering",
       "path": "skills/agentic/agentic-security/SKILL.md",
       "description": "Use when an agent can call tools, read untrusted content, or act on the user's behalf — and you need to stop prompt injection, privilege escalation, and data exfiltration before the agent ships. Helps you separate the agent's instructions from untrusted input and bound what a compromised agent can do."
+    },
+    {
+      "name": "harness-language-contract",
+      "category": "agentic",
+      "collection": "engineering",
+      "path": "skills/agentic/harness-language-contract/SKILL.md",
+      "description": "Use when an agent harness serves more than one language or register — Tamil script, romanized \"Tanglish\", code-mixed input, English — and must decide what language to think in and what language to answer in. Helps you make language an explicit, validated contract instead of a heuristic buried in a prompt, so a multilingual product stops answering in the wrong language."
     },
     {
       "name": "channel-and-partnerships",
