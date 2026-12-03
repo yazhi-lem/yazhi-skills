@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 129,
+  "count": 130,
   "categories": [
     {
       "id": "yazhi-org",
@@ -59,7 +59,7 @@
       "id": "tamil",
       "title": "Tamil",
       "path": "skills/tamil",
-      "count": 14
+      "count": 15
     },
     {
       "id": "computer-use",
@@ -464,6 +464,12 @@
       "category": "security",
       "path": "skills/security/threat-modeling/SKILL.md",
       "description": "Use when designing a new system, feature, or trust boundary before any code ships — e.g. adding a new API, integrating a third party, or changing auth flow. Helps you systematically enumerate threats, prioritize them by likelihood x impact, and turn them into concrete design changes or tracked risks."
+    },
+    {
+      "name": "tamil-agent-voice",
+      "category": "tamil",
+      "path": "skills/tamil/tamil-agent-voice/SKILL.md",
+      "description": "Use when an agent writes or speaks to a Tamil or Tanglish user, or when one Tamil voice must stay consistent across agents and surfaces. Helps you choose the register, ground the Tamil, and code-mix naturally without translationese, invented proverbs, or forced slang."
     },
     {
       "name": "tamil-aksharas",

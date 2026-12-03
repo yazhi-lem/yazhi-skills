@@ -56,6 +56,8 @@ recommendation is one sentence, and the document has a path.
 - Existing research: `research/`, `docs/strategy/`
 - Universal context: `knowledge/AGENT-KB.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Restate the commercial question.

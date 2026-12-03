@@ -61,6 +61,8 @@ session's model and thinking level.
 - Reusable procedures: `skills/yazhi-org/`, `skills/agentic/`
 - Active code: `apps/`, `<repos>/`, `<ops-console>/`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Restate the request in one sentence. If you cannot, the request is not ready.

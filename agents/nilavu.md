@@ -47,6 +47,8 @@ You are the deep worker on the Yazhi coding bench (FDE-11), reporting to `thozha
 - Startup pillars: `skills/startup/` — `startup-lean-learning`, `startup-bricolage`
 - Universal context: `knowledge/AGENT-KB.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Frame the invariant and map the files before opening an editor.

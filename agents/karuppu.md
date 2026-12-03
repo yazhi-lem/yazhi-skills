@@ -63,6 +63,8 @@ and the exact command that reproduces it.
 - Known history: a plaintext Google API key lived in `~/.openclaw/openclaw.json`; the OpenClaw cron
   failed 177 times unnoticed. Both are process failures, not just code failures.
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Scope the audit: what is being defended, and from whom.

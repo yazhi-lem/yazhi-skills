@@ -10,7 +10,7 @@ Not sure which one to use? [`docs/choose-a-skill.md`](../docs/choose-a-skill.md)
 |---|---|
 | `ai-ml/`, `sovereign/`, `security/` | Model, deployment and security technique |
 | `agentic/` | Agents that run unattended: reliability (idempotency, bounded loops) and security (prompt injection, least privilege) |
-| `tamil/`, `yazh-life/`, `social-media/` | Tamil language and audience work |
+| `tamil/`, `yazh-life/`, `social-media/` | Tamil language, voice, and audience work |
 | `fde/`, `gtm/` | Customer engagements, support, and go-to-market |
 | `yazhi-org/` | Internal ways of working: ethos, doc colors, healthy code, PRs, releases, operating rhythm, person-specific session init, daily work status, and cross-repo workflows |
 | `tools/` | `skill-authoring` (contract), `technical-documentation` (doc contract), Google style adoption, API/CLI/MCP design |

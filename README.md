@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 129 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 130 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -71,12 +71,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 129 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 130 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 129 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 130 reference files.
 
-Those 129 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 129 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 130 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 130 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (129 skills)
+## Catalog (130 skills)
 
 ### Agentic (agentic)
 
@@ -224,6 +224,7 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`tamil-input-methods`](skills/tamil/tamil-input-methods/SKILL.md) | Keyboard/IME design: Tamil99, phonetic input, auto-pulli, and backspace behavior |
 | [`tamil-swaram-notation`](skills/tamil/tamil-swaram-notation/SKILL.md) | Encoding Carnatic swaram notation (ஸ ரி க ம ப த நி) as searchable Unicode text |
 | [`tamil-morphology-nlp`](skills/tamil/tamil-morphology-nlp/SKILL.md) | Agglutinative morphology, sandhi, and lemma-level matching for NLP and search |
+| [`tamil-agent-voice`](skills/tamil/tamil-agent-voice/SKILL.md) | The shared Tamil/Tanglish voice contract: mirror the mode, ground the Tamil, code-mix naturally |
 | [`tamil-tani-tamil`](skills/tamil/tamil-tani-tamil/SKILL.md) | தனித்தமிழ்: the per-term native/loanword/English decision and register rules |
 | [`tamil-purity-scoring`](skills/tamil/tamil-purity-scoring/SKILL.md) | Measuring Grantha-free and English-free text, and the two known gaps in the shipped metrics |
 | [`tamil-technical-terms`](skills/tamil/tamil-technical-terms/SKILL.md) | The established glossary (கணினி, மின்னஞ்சல், கைப்பேசி) and the coinage procedure |

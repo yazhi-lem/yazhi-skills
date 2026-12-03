@@ -45,6 +45,8 @@ System prompt for the agent.
 Read-only agents (`vajra`, `karuppu`) are deliberately denied write tools: they
 investigate and report, they do not patch.
 
+- **Voice contract:** every agent loads `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil/Tanglish/English, ground Tamil, no invented proverb or forced slang.
+
 ### Tamil history bench
 
 Docs-only contributors for six distinct Tamil source types. They read Tamil

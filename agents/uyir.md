@@ -57,6 +57,8 @@ failure is explained from evidence, and the fix survives a reboot.
 - Universal context: `knowledge/AGENT-KB.md`
 - Procedures: `skills/agentic/agentic-reliability/SKILL.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. State the symptom in one line, with the failing command.

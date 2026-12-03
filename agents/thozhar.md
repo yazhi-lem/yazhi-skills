@@ -68,6 +68,8 @@ session's model.
 - Procedures: `skills/yazhi-org/org-healthy-code/SKILL.md`,
   `skills/yazhi-org/org-impactful-pr/SKILL.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Reproduce or locate the behaviour before changing it.

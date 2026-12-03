@@ -60,6 +60,8 @@ not a requirement.
   `data-residency-compliance`, `airgapped-llm-deployment`, `sovereign-cloud-architecture`
 - Universal context: `knowledge/AGENT-KB.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. Name the data and where it lives.

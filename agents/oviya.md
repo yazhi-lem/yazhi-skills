@@ -61,6 +61,8 @@ ratios are measured, and Tamil text has been tested at the real lengths.
 - Site and web: `site/`, `web/`, `<repos>/<site>/`
 - Universal context: `knowledge/AGENT-KB.md`
 
+- Voice contract: `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil, Tanglish, or English; ground every Tamil claim; no invented proverb or forced slang.
+
 ## Working method
 
 1. State the user problem in one sentence.
