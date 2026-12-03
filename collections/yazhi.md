@@ -7,7 +7,7 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Task | Skills |
 |---|---|
 | Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md), then the repo's own docs |
-| Start a contributor session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md), then [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) |
+| Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md), then [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) |
 | Decide if a feature belongs | [`yazhi-purpose-gate`](../skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) |
 | Design the code and assets | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) |
 | Design a cross-boundary change | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) |
@@ -17,6 +17,16 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Daily PR/issue status | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) → [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Draft an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) |
 | Ship safely | [`org-release`](../skills/yazhi-org/org-release/SKILL.md), [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) |
+
+## Company and strategy
+
+| Task | Skills |
+|---|---|
+| Decide whether a problem is a real startup opportunity | [`startup-opportunity`](../skills/startup/startup-opportunity/SKILL.md), then [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md) |
+| Decide under uncertainty or with scarce resources | [`startup-effectuation`](../skills/startup/startup-effectuation/SKILL.md), [`startup-bricolage`](../skills/startup/startup-bricolage/SKILL.md) |
+| Choose the defensible layer and the business model | [`startup-resource-advantage`](../skills/startup/startup-resource-advantage/SKILL.md), [`startup-business-model`](../skills/startup/startup-business-model/SKILL.md) |
+| Test the plan and diagnose stalled growth | [`startup-lean-learning`](../skills/startup/startup-lean-learning/SKILL.md), [`startup-firm-drivers`](../skills/startup/startup-firm-drivers/SKILL.md) |
+| Read the location, capital, policy, and network constraints | [`startup-ecosystem`](../skills/startup/startup-ecosystem/SKILL.md) |
 
 ## Maintenance and recovery
 

@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 120 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 129 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -71,12 +71,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 120 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 129 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 120 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 129 reference files.
 
-Those 120 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 120 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 129 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 129 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (120 skills)
+## Catalog (129 skills)
 
 ### Agentic (agentic)
 
@@ -125,13 +125,13 @@ Designing agents that run without a human watching: bounded loops, idempotent si
 | [`gtm-demand-generation`](skills/gtm/gtm-demand-generation/SKILL.md) | Proving one demand channel against a baseline before adding a second |
 | [`gtm-customer-references`](skills/gtm/gtm-customer-references/SKILL.md) | Turning a satisfied customer into an approved, dated reference |
 
-### Yazhi Organization (org)
+### Yazhi Organization (yazhi-org)
 
 How to work inside the organization: ethos (அறம் / அன்பு / அகம்), doc authoring in three colors, healthy code, impactful PRs, releases, and the cross-repo workflows — audits, triage, contract sequencing, plan resets, service boundaries. Repo state stays in each repo's own docs; these skills own the seams between repos and the internal ways of working.
 
 | Skill | Covers |
 | --- | --- |
-| [`yazhi-work-start`](skills/yazhi-org/yazhi-work-start/SKILL.md) | Contributor session init: resolve the Plane member, focus, task, repo, and first move |
+| [`yazhi-work-start`](skills/yazhi-org/yazhi-work-start/SKILL.md) | Person-specific session init: resolve the Plane member, role, startup pillar, decision rights, task, repo, and first move |
 | [`org-ethos`](skills/yazhi-org/org-ethos/SKILL.md) | The five அறம் rules, அன்பு in craft and review, and அகம்/புறம் chambers for private vs public work |
 | [`org-doc-authoring`](skills/yazhi-org/org-doc-authoring/SKILL.md) | Green, blue and orange docs: which color, header, expiry, and promotion path |
 | [`org-healthy-code`](skills/yazhi-org/org-healthy-code/SKILL.md) | Writing code that stays reviewable: small diffs, local-first, honest tests |
@@ -146,6 +146,22 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-plan-reset-recovery`](skills/yazhi-org/org-plan-reset-recovery/SKILL.md) | Checking source authority when an old roadmap or dated issue resurfaces |
 | [`org-service-boundaries`](skills/yazhi-org/org-service-boundaries/SKILL.md) | Deciding which repo owns a new capability under the no-weights/local-first rules |
 | [`yazhi-agency`](skills/yazhi-org/yazhi-agency/SKILL.md) | Routing work across nine roles: owner, dispatch mode, handoff contract, verification |
+
+### Startup & Company (startup)
+
+Research-backed company pillars for building and operating Yazhi: opportunity, effectuation, resource advantage, bricolage, business model, validated learning, ecosystem, firm drivers, and evidence quality. These skills are for internal company decisions — strategy, pricing, hiring, market entry, and capital allocation — not only product code.
+
+| Skill | Covers |
+| --- | --- |
+| [`startup-opportunity`](skills/startup/startup-opportunity/SKILL.md) | Deciding whether a customer, pain, timing, and willingness to pay are a real opportunity before the build |
+| [`startup-effectuation`](skills/startup/startup-effectuation/SKILL.md) | Deciding under irreducible uncertainty with means at hand, affordable loss, and self-selecting partners |
+| [`startup-resource-advantage`](skills/startup/startup-resource-advantage/SKILL.md) | Applying the resource-based view and VRIN test to what to own, buy, or partner for |
+| [`startup-bricolage`](skills/startup/startup-bricolage/SKILL.md) | Recombining at-hand resources when money, people, data, or infrastructure are missing |
+| [`startup-business-model`](skills/startup/startup-business-model/SKILL.md) | Designing and testing value creation, delivery, capture, pricing, and unit economics |
+| [`startup-lean-learning`](skills/startup/startup-lean-learning/SKILL.md) | Running falsifiable hypotheses, MVP tests, and pivot-or-persevere decisions |
+| [`startup-ecosystem`](skills/startup/startup-ecosystem/SKILL.md) | Reading human capital, capital, markets, regulation, infrastructure, and networks as ecosystem constraints |
+| [`startup-firm-drivers`](skills/startup/startup-firm-drivers/SKILL.md) | Diagnosing the empirical firm drivers — PMF, team, market analysis, timing, alliances |
+| [`startup-evidence`](skills/startup/startup-evidence/SKILL.md) | Judging research, benchmarks, and “studies show” claims before using them in a decision |
 
 ### Forward-Deployed Engineering (fde)
 
@@ -322,7 +338,7 @@ A thin [Pi extension](extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-p
 
 ### Retired skills
 
-The five per-repo status snapshots and `yazhi-org-status` were retired on 2026-11-28. Repo state lives in each repo's `README.md` / `docs/README.md`; use `yazhi-code-orient` for a repo map and `yazhi-work-start` for the contributor and task brief. Do not recreate per-repo status snapshots.
+The five per-repo status snapshots and `yazhi-org-status` were retired on 2026-11-28. Repo state lives in each repo's `README.md` / `docs/README.md`; use `yazhi-code-orient` for a repo map and `yazhi-work-start` for the person-specific task brief. Do not recreate per-repo status snapshots.
 
 ## Contributing
 

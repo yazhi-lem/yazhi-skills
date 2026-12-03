@@ -1,37 +1,40 @@
 ---
 name: yazhi-work-start
-description: Use when an individual contributor starts a session and needs their identity, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state.
+description: Use when a named contributor starts a session and needs their identity, role, startup pillar, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state.
 ---
 
-Memory costs an hour to re-derive who you are, what you own, and which task is due. This skill is the session init: it resolves the contributor against Plane, picks one task and one repo, and writes a brief the rest of the chain can execute. Plane is the task source of truth; this skill reads it, never writes it.
+Memory costs an hour to re-derive who you are, what you own, and which task is due. This skill is the session init: it resolves the person against Plane, picks one task and one repo, and writes a brief the rest of the chain can execute. Plane is read-only.
 
-## What Plane owns
-
-| Source | Plane object | Used for |
-|---|---|---|
-| Person | Member (email, display name, ID) | Identity |
-| Open work | Issue (state, assignee, target date, priority) | Today's task |
-| Projects | Project (identifier, name, lead) | Repo mapping |
-| Cycles | Cycle (name, start and end) | Weekly focus, if current |
-| Code | GitHub PRs/issues or local repo | Authored PRs and review queue |
-| Freshness | Issue `updated_at` or last webhook | Stale-data warning |
+Plane is the source of truth for the person (member), the task (issue), the project, and the repo mapping; when it is stale, fall back to GitHub and the repo docs.
 
 ## Workflow
 
-1. **Resolve the contributor.** Use an explicit email or member ID first. Otherwise match `git config user.email` and `gh api user --jq .login` against Plane members. If identities disagree, list candidates and ask; never guess.
+1. **Resolve the person, not “the contributor”.** Use an explicit email or member ID. Otherwise match `git config user.email` and `gh api user --jq .login` against Plane members. Read `agents/<name>.md`, then name the person, role, and owned pillar.
 2. **Check tracker freshness.** Read the newest issue `updated_at` or the last webhook time. If it is older than 24h, mark `tracker: stale` and fall back to GitHub and repo docs.
-3. **Pull the person's queue.** Read Plane projects, then their issues; keep state groups `backlog`, `unstarted`, `started`, and `triage`. Overdue is a target date before today. Add open authored PRs, plus repo PRs with no review over 48h old.
-4. **Map to one surface.** Use the task's project to resolve the repo mapping and the checkout path. Run `git status --short`, `git branch --show-current`, and `git rev-parse --short HEAD`. For non-code work, set `repo: none` and name the artifact.
-5. **Choose one task.** Priority: overdue urgent/high issue, then current cycle, then 48h review breach, then recent repo issue. If two tie, show three and ask. No task means `task: none`; do not invent work.
-6. **Write the brief.** Save `docs/reports/work-start/YYYY-MM-DD-<slug>.md` with the fields below, IST date, commit, and `tracker: live|stale`.
-7. **Load only the first context.** Read the repo's `README.md`, `CONTEXT.md` or `docs/README.md`, and the first file named by the task. Run the smallest build/test gate if cheap; no long jobs. Full map: `yazhi-code-orient`.
-8. **Hand off.** Code goes to `yazhi-code-frame` or `yazhi-code-implement`; review goes to `yazhi-work-status` or `yazhi-code-action`; unclear scope: `yazhi-code-frame`. Do not edit code or write to Plane; do those in the normal tools.
+3. **Pull the person's queue, filtered by role.** Read Plane projects, then their issues; keep state groups `backlog`, `unstarted`, `started`, and `triage`. Overdue is a target date before today. Add open authored PRs, plus repo PRs with no review over 48h old.
+4. **Map to one surface.** Use the task's project to resolve the repo and checkout path. Run `git status --short`, `git branch --show-current`, and `git rev-parse --short HEAD`. For non-code work, set `repo: none` and name the artifact.
+5. **Choose one task inside the person's decision rights.** Priority: overdue urgent/high issue, then current cycle, then 48h review breach, then recent repo issue. If two tie, show three and ask. No task means `task: none`; do not invent work.
+6. **Write the brief.** Save `docs/reports/work-start/YYYY-MM-DD-<slug>.md` with the fields below, IST date, and `tracker: live|stale`.
+7. **Load only the first context.** Read the repo's `README.md`, `CONTEXT.md` or `docs/README.md`, and the first file named by the task. Run the smallest build/test gate if cheap. Full map: `yazhi-code-orient`.
+8. **Hand off by pillar.** Company work goes to the matching `startup-*` skill; code to `yazhi-code-frame`; review to `yazhi-work-status`; unclear scope to `yazhi-code-frame`. Do not edit code or write to Plane.
+
+## Individual resolution
+
+| People | Owns | Startup pillars | Decision rights |
+|---|---|---|---|
+| `vajra`, `agam` | Architecture, sovereign tooling | `startup-opportunity`, `startup-resource-advantage`, `startup-bricolage` | Boundary, sequence, local-first infrastructure |
+| `thozhar`, `arivu` | Code, data | `startup-lean-learning`, `startup-bricolage`, `startup-evidence` | Implementation, data contracts, corpus quality |
+| `uyir`, `oviya` | Social, design | `startup-opportunity`, `startup-business-model` | Integration, GTM fit, UX |
+| `kaaval` | Security | `startup-evidence`, `startup-resource-advantage` | Security and trust gates |
+| `kanaku`, `anbu` | Business, operations | `startup-business-model`, `startup-ecosystem`, `startup-firm-drivers` | Pricing, market entry, hiring, cadence |
 
 ## Start brief
 
 | Field | Content |
 |---|---|
-| Person | Member ID, display name, email, focus |
+| Person | Member ID, display name, email, agent file, focus |
+| Role and pillar | One owned pillar from the table and the decision it carries |
+| Decision rights | Can decide / must ask / must not touch |
 | Task | One issue ID, title, source, target date, priority |
 | Why today | Overdue, due, review SLA, or blocker |
 | Surface | Repo, branch, HEAD, clean/dirty; or `none` + artifact |
@@ -52,15 +55,11 @@ curl -fsS -H "X-API-Key: $PLANE_API_TOKEN" \
   "$PLANE_BASE_URL/api/v1/workspaces/$PLANE_WORKSPACE/projects/"
 ```
 
-For each project, read `/projects/<id>/issues/`; useful fields: `id`, `name`, `state` (resolve its group), `assignees`, `target_date`, `priority`, and `updated_at`.
 
 ## Anti-patterns
 
 - **Guessing the person from a name.** Two contributors can share a name; show candidates and ask.
-- **Treating a stale tracker as live.** If Plane has not synced in 24h, say so and use the repo docs.
-- **Opening every repo.** Init picks one surface; cloning every repo is not init.
-- **Starting with code.** Brief and first file come before edits; implementation is `yazhi-code-implement`.
-- **Writing to Plane from the init pass.** Task state changes belong in the normal tracker flow, not a side channel.
-- **Inventing a task when Plane has none.** `task: none` is valid; ask for direction.
+- **Generic contributor brief.** “The contributor” without a named person, pillar, and decision rights is a rumor with a date.
+- **Reading the whole roster.** Read one person's agent file and pillar, not all nine; the roster is a lookup, not a briefing.
 
 For the repo map see `yazhi-code-orient`; for framing see `yazhi-code-frame`; for the cross-repo queue see `yazhi-work-status`; for GitHub actions see `yazhi-code-action`; for routing see `yazhi-agency`.

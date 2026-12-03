@@ -84,7 +84,7 @@ Five skills carry the contributor session, daily queue, its actions, and the wee
 
 | Skill | When | What it gives you |
 |---|---|---|
-| `yazhi-work-start` | Start of a contributor session | Your Plane member, task, repo, and first move |
+| `yazhi-work-start` | Start of a person-specific session | Your Plane member, role, pillar, decision rights, task, repo, and first move |
 | `yazhi-daily-rhythm` | Start of day, or when a day goes sideways | Four blocks, three boundaries, the recovery path |
 | `yazhi-work-status` | Before the digest, across all repos | Dated PR/issue queue and JSON handoff |
 | `yazhi-code-action` | After the queue is reviewed | Sanitized comments and routed next actions |

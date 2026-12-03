@@ -11,6 +11,7 @@ The canonical package layout stays `skills/<category>/<skill-name>/SKILL.md` —
 | Engineering | [`engineering.md`](./engineering.md) | Developers, reviewers, FDE |
 | Expression | [`expression.md`](./expression.md) | Designers, social/content, GTM |
 | Commons | [`commons.md`](./commons.md) | Families, learners, everyday users |
+| Startup and company | [`startup.md`](./startup.md) | Founders, operators, strategy and capital owners |
 | Indic & multicultural | [`indic.md`](./indic.md) | Tamil/Indic product and language work |
 
 Rules for this tree:

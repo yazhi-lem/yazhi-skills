@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 120 skills in this repo.
+Scope: A task-first front door for the 129 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -10,7 +10,7 @@ The full catalog is ordered by category. This page is ordered by **who is asking
 | Task | Start here | Then, only if needed |
 |---|---|---|
 | Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | The repo's `README.md` / `docs/README.md` |
-| Start a contributor session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
+| Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
 | Decide values, privacy, publication chamber | [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) | `org-service-boundaries` |
 | Run the day / week / month / quarter | [`yazhi-daily-rhythm`](../skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) or [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/yazhi-org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
@@ -35,6 +35,24 @@ Rules of thumb: every repo map or status note is dated orientation, not the sour
 | Handle Tamil strings or input | [`tamil-text-processing`](../skills/tamil/tamil-text-processing/SKILL.md) for code; [`tamil-input-methods`](../skills/tamil/tamil-input-methods/SKILL.md) for keyboards; [`tamil-morphology-nlp`](../skills/tamil/tamil-morphology-nlp/SKILL.md) for search/NLP | `tamil-aksharas` / `tamil-swaram-vowels` are reference inventories, not workflows |
 | Deploy to a customer | [`poc-to-production`](../skills/fde/poc-to-production/SKILL.md) → [`deployment-runbook`](../skills/fde/deployment-runbook/SKILL.md) | `fde-support-escalation` / `incident-response` after go-live |
 | Work in a specific repo | Read the repo's `README.md` and `docs/README.md` | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the map |
+
+## Founders and company operators
+
+Use these for internal company decisions — strategy, pricing, hiring, market entry, and capital allocation — not only product code. Start with the narrowest pillar; `yazhi-work-start` names the person and the pillar they own.
+
+| Task | Start here | Then, only if needed |
+|---|---|---|
+| Decide if a problem is a real opportunity | [`startup-opportunity`](../skills/startup/startup-opportunity/SKILL.md) | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md), [`startup-lean-learning`](../skills/startup/startup-lean-learning/SKILL.md) |
+| Decide under uncertainty with a capped downside | [`startup-effectuation`](../skills/startup/startup-effectuation/SKILL.md) | [`startup-bricolage`](../skills/startup/startup-bricolage/SKILL.md) |
+| Choose what to own, buy, or partner for | [`startup-resource-advantage`](../skills/startup/startup-resource-advantage/SKILL.md) | `org-service-boundaries` |
+| Make progress with scarce resources | [`startup-bricolage`](../skills/startup/startup-bricolage/SKILL.md) | [`startup-effectuation`](../skills/startup/startup-effectuation/SKILL.md) |
+| Design pricing, channels, and unit economics | [`startup-business-model`](../skills/startup/startup-business-model/SKILL.md) | [`startup-firm-drivers`](../skills/startup/startup-firm-drivers/SKILL.md) |
+| Test a plan with validated learning | [`startup-lean-learning`](../skills/startup/startup-lean-learning/SKILL.md) | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md) |
+| Read location, capital, policy, and networks | [`startup-ecosystem`](../skills/startup/startup-ecosystem/SKILL.md) | `data-residency-compliance` |
+| Diagnose why growth stalled | [`startup-firm-drivers`](../skills/startup/startup-firm-drivers/SKILL.md) | [`startup-ecosystem`](../skills/startup/startup-ecosystem/SKILL.md) |
+| Judge a study, benchmark, or “studies show” claim | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md) | `technical-documentation` |
+
+Company work enters the pipeline at `startup-opportunity` or `startup-business-model`, then hands to `yazhi-code-frame` when a decision becomes code. Do not load all nine pillars; pick the one that matches the decision.
 
 ## Designers and content people
 
@@ -72,7 +90,7 @@ The core pipeline handles a change from idea to client. These twelve skills hand
 
 | Situation | Skill | What it produces |
 |---|---|---|
-| Start a contributor session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | Person, Plane task, repo, and first move |
+| Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | Person, role, pillar, decision rights, task, repo, and first move |
 | New repo or unfamiliar task | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | Read-only map: truth source, gates, boundary, risks |
 | Cross-boundary or scaling design | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) | Ownership, contracts, data, failure, observability, rollout |
 | Readable code or image/asset design | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) | Names, boundaries, types, tokens, and asset rules |

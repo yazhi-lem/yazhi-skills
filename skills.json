@@ -5,13 +5,19 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 120,
+  "count": 129,
   "categories": [
     {
       "id": "yazhi-org",
       "title": "Yazhi Organization",
       "path": "skills/yazhi-org",
       "count": 15
+    },
+    {
+      "id": "startup",
+      "title": "Startup & Company",
+      "path": "skills/startup",
+      "count": 9
     },
     {
       "id": "agentic",
@@ -187,13 +193,67 @@
       "name": "yazhi-work-start",
       "category": "yazhi-org",
       "path": "skills/yazhi-org/yazhi-work-start/SKILL.md",
-      "description": "Use when an individual contributor starts a session and needs their identity, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state."
+      "description": "Use when a named contributor starts a session and needs their identity, role, startup pillar, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state."
     },
     {
       "name": "yazhi-work-status",
       "category": "yazhi-org",
       "path": "skills/yazhi-org/yazhi-work-status/SKILL.md",
       "description": "Use when starting a work day, preparing the digest, or asking what is open and what needs attention across all repos. Produces a dated PR/issue queue with a ten-minute light review on relevance, quality, testing, readability, and size, plus a JSON handoff for `yazhi-code-action`; the scan itself never posts, labels, or merges."
+    },
+    {
+      "name": "startup-bricolage",
+      "category": "startup",
+      "path": "skills/startup/startup-bricolage/SKILL.md",
+      "description": "Use when the plan assumes resources the team does not have — money, people, data, infrastructure, or permissions — and the work still has to move. Helps you recombine the resources at hand into a working capability, prove it cheaply, and retire the workaround before it becomes permanent debt."
+    },
+    {
+      "name": "startup-business-model",
+      "category": "startup",
+      "path": "skills/startup/startup-business-model/SKILL.md",
+      "description": "Use when designing or revising how the company creates, delivers, and captures value — payer, pricing, channels, cost to serve, and payback. Helps you test one model with unit economics before scaling a machine that cannot pay for itself."
+    },
+    {
+      "name": "startup-ecosystem",
+      "category": "startup",
+      "path": "skills/startup/startup-ecosystem/SKILL.md",
+      "description": "Use when deciding where to build, hire, price, or expand and the local ecosystem is part of the constraint — human capital, capital, markets, regulation, infrastructure, and networks or culture. Helps you read the macro pillars, name the binding constraint, and choose a location or partner that relieves it."
+    },
+    {
+      "name": "startup-effectuation",
+      "category": "startup",
+      "path": "skills/startup/startup-effectuation/SKILL.md",
+      "description": "Use when uncertainty is high and prediction is unreliable — deciding what to build with the means at hand, a capped downside, and partners who co-create the market. Helps you act under non-predictive control instead of waiting for a forecast that cannot exist."
+    },
+    {
+      "name": "startup-evidence",
+      "category": "startup",
+      "path": "skills/startup/startup-evidence/SKILL.md",
+      "description": "Use when a decision cites research, benchmarks, or “studies show” and you need to judge whether the evidence applies — design, sample, market, stage, and date. Helps you rank the evidence, name the transfer risk, and convert a claim into a local hypothesis instead of borrowing certainty."
+    },
+    {
+      "name": "startup-firm-drivers",
+      "category": "startup",
+      "path": "skills/startup/startup-firm-drivers/SKILL.md",
+      "description": "Use when diagnosing why a venture is or is not scaling — idea verification and product-market fit, team, market analysis, timing, and alliances. Helps you rank the empirical drivers, pick the weakest one that gates growth, and run one intervention with a metric instead of blaming the market."
+    },
+    {
+      "name": "startup-lean-learning",
+      "category": "startup",
+      "path": "skills/startup/startup-lean-learning/SKILL.md",
+      "description": "Use when a plan is a set of untested assumptions and progress needs validated learning — hypothesis, MVP, falsifiable metric, sample, and a pivot-or-persevere decision. Helps you run the smallest honest experiment instead of shipping features and calling the result traction."
+    },
+    {
+      "name": "startup-opportunity",
+      "category": "startup",
+      "path": "skills/startup/startup-opportunity/SKILL.md",
+      "description": "Use when deciding whether a problem is a real startup or new-product opportunity before building — customer, pain, timing, willingness to pay, and product-market fit. Helps you separate founder enthusiasm from an evidenced opportunity and stop before a costly build."
+    },
+    {
+      "name": "startup-resource-advantage",
+      "category": "startup",
+      "path": "skills/startup/startup-resource-advantage/SKILL.md",
+      "description": "Use when deciding what to build, buy, or partner for and whether an advantage is defensible — data, distribution, brand, code, community, or a licence. Helps you apply the resource-based view and the VRIN test before investing in a moat that is only a feature."
     },
     {
       "name": "agentic-reliability",
