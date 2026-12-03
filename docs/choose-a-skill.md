@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 129 skills in this repo.
+Scope: A task-first front door for the 130 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -61,6 +61,7 @@ There is no dedicated visual-design skill yet — the nearest reliable guidance 
 | Task | Start here | Notes |
 |---|---|---|
 | Tamil UI copy, fonts, layout, dates/numbers | [`tamil-localization`](../skills/tamil/tamil-localization/SKILL.md) | Font shaping and layout breakage live here |
+| Make an agent speak grounded Tamil/Tanglish | [`tamil-agent-voice`](../skills/tamil/tamil-agent-voice/SKILL.md) | [`tamil-tani-tamil`](../skills/tamil/tamil-tani-tamil/SKILL.md), [`tamil-content-writing`](../skills/tamil/tamil-content-writing/SKILL.md) |
 | Natural Tamil copy / register | [`tamil-content-writing`](../skills/tamil/tamil-content-writing/SKILL.md), [`tamil-tani-tamil`](../skills/tamil/tamil-tani-tamil/SKILL.md), [`tamil-technical-terms`](../skills/tamil/tamil-technical-terms/SKILL.md) | One writing decision per string; do not load all three |
 | Brand voice | [`tone-of-voice-application`](../skills/social-media/tone-of-voice-application/SKILL.md) + [`../brand-voice-reference.md`](../brand-voice-reference.md) | The reference overrides the skill's default voice |
 | Social assets | [`social-content-master`](../skills/social-media/social-content-master/SKILL.md) only for multi-piece batches | Single caption → `social-caption-writing`; single reel → `reel-script-generation`; Tamil → `tamil-social-content` |
