@@ -3,7 +3,7 @@ name: yazhi-ops
 description: Use when setting or running the operating cadence — the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system; for the hour-by-hour day itself use yazhi-daily-rhythm.
 ---
 
-The team runs on a cadence, not a backlog. The cadence is four loops — daily, weekly, monthly, quarterly — each with one owner, one artefact, and one gate. The task tracker (Plane) and GitHub are the read models, so a number means the same thing on the console and in the chat digest. When work slips, the question is never "who is slow" but "which loop was skipped". This skill owns the loops; `yazhi-daily-rhythm` owns the engineer's day inside them.
+The team runs on a cadence, not a backlog: four loops — daily, weekly, monthly, quarterly — each with one owner, one artefact, and one gate. The tracker (Plane) and GitHub are the read models, so a number means the same thing on the console and in the digest. When work slips, the question is never "who is slow" but "which loop was skipped". This skill owns the loops; `yazhi-daily-rhythm` owns the day inside them.
 
 ## The four loops
 
@@ -16,19 +16,17 @@ The team runs on a cadence, not a backlog. The cadence is four loops — daily, 
 
 ## Daily loop
 
-1. **Read the digest, not the backlog.** The digest has four blocks: status, overdue, what lands this week, and PRs with a warning marker. Read those four; everything else is optional.
-2. **Clear the ageing PRs first.** Anything over 24h gets a review or a comment today; the 48h limit is a hard gate, not a target.
-3. **Check your own overdue items.** Overdue means a due date passed — not "I have not started". A moved due date is honest; a silent one is not.
-4. **Protect one deep block.** No meetings, no digest, no chat in the deep block; the daily loop is 30 minutes, the deep block is the rest.
-5. **Close the day by updating status, not by reporting.** Move the Plane issue to its real state and leave a one-line note on what changed. A status update is a fact; a standup sentence is a story.
+1. **Read the digest, not the backlog.** Four blocks: status, overdue, what lands this week, and PRs with a warning marker. Everything else is optional.
+2. **Clear the ageing PRs first.** Anything over 24h gets a review or a comment today; 48h is a hard gate, not a target.
+3. **Protect one deep block.** No meetings, no digest, no chat in it; the daily loop is 30 minutes, the deep block is the rest. `yazhi-daily-rhythm` owns the hour-by-hour shape.
+4. **Close by updating status, not by reporting.** Move the Plane issue to its real state and leave a one-line note on what changed. A status update is a fact; a standup sentence is a story.
 
 ## Weekly loop
 
-1. **Write the week brief as three headlines and three questions** — not a task list. Headlines say what lands; questions say what is still unknown. A week with no questions is a week with no learning.
+1. **Write the week brief as three headlines and three questions**, not a task list. Headlines say what lands; questions say what is unknown. A week with no questions is a week with no learning.
 2. **Assign one owner per headline.** Shared ownership is no ownership; the brief names a person, not a team.
-3. **Review the 48h gate.** Count PRs older than 48h; a non-zero count is the week's first fix, before any new work.
-4. **Check the Tamil review queue.** Every user-visible Tamil string needs a native reviewer; the queue is a gate, not a backlog.
-5. **Re-derive the dates from the repos, not from memory.** Read `docs/README.md` and `CONTEXT.md`; a date that only exists in a chat message is not a date.
+3. **Review the 48h gate and the Tamil review queue.** Count PRs older than 48h — a non-zero count is the week's first fix — and confirm every user-visible Tamil string has a native reviewer.
+4. **Re-derive the dates from the repos, not from memory.** Read `docs/README.md` and `CONTEXT.md`; a date that only exists in a chat message is not a date.
 
 ## Monthly and quarterly
 
@@ -49,11 +47,8 @@ The team runs on a cadence, not a backlog. The cadence is four loops — daily, 
 
 ## Anti-patterns
 
-- **Running the digest as a status report.** The digest is a triage input; reading it aloud in a meeting wastes the one block that should be spent on work.
 - **Skipping the 48h gate "just this week".** The gate is the only thing that stops review debt compounding; one skipped week becomes a month of rubber-stamps.
-- **Weekly briefs as task lists.** A list of tasks hides the questions; the questions are what the week is for.
-- **Monthly gates run from memory.** Read the repo's `docs/README.md` and `CONTEXT.md`; a gate checked against a stale snapshot is not checked.
 - **Quarterly reset without a retirement note.** The old plan resurfaces in an issue and someone acts on it (`org-plan-reset-recovery`).
 - **No duty rotation.** One person always reads the digest, so the cadence dies when they are away.
 
-For the engineer's hour-by-hour day see `yazhi-daily-rhythm`; for the PR contract see `org-impactful-pr`; for the gates see `org-ethos` and `org-release`; for the repo state read `docs/README.md` and `CONTEXT.md`.
+For the hour-by-hour day see `yazhi-daily-rhythm`; for the change contract `org-impactful-change`; for the gates `org-ethos` and `org-release`.

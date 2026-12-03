@@ -3,7 +3,7 @@ name: gui-agent-design
 description: Use when designing the perceive-decide-act loop for an agent that controls arbitrary GUIs via screenshots, coordinates, or an accessibility tree rather than a fixed API. Helps you choose a grounding strategy, define a safe action space, and add guardrails before the agent can click/type/scroll on real screens.
 ---
 
-GUI agents differ from scripted browser automation in one key way: the target UI is not known in advance, so the agent must ground a natural-language goal ("close the dialog") into a concrete coordinate or element reference at runtime. Every loop iteration therefore carries real uncertainty about what is on screen, so the design must budget for misgrounding and irreversible mistakes.
+GUI agents differ from scripted browser automation in one way: the target UI is not known in advance, so the agent must ground a natural-language goal ("close the dialog") into a concrete coordinate or element reference at runtime. Every loop iteration therefore carries real uncertainty about what is on screen, so the design must budget for misgrounding and irreversible mistakes.
 
 ## Workflow
 
@@ -11,7 +11,7 @@ GUI agents differ from scripted browser automation in one key way: the target UI
 2. **Ground the instruction**: map the requested action to a specific element or (x, y) point. Require a confidence/consistency check — e.g. ask the model to output both a bounding box and a short justification, and reject grounding results below a set confidence threshold (default: re-prompt or take a fresh screenshot if the model expresses uncertainty or if two independent grounding attempts disagree by >20px).
 3. **Classify the action's risk tier** before executing (see table) and apply the matching guardrail.
 4. **Act**: execute a single atomic action (one click, one keystroke sequence, one scroll). Never batch multiple destructive actions on one perception — re-observe between steps.
-5. **Verify**: re-screenshot after every action and diff against the expected post-state (element appeared/disappeared, focus moved, text changed). Cap consecutive no-progress verifications at 3 before halting and escalating to the user.
+5. **Verify**: re-screenshot after every action and diff against the expected post-state (element appeared/disappeared, focus moved, text changed). Cap consecutive no-progress verifications at 3, then escalate to the user.
 6. **Escalate on ambiguity**: if the same screen state persists after 2 corrective attempts, or the target element cannot be found after 3 grounding attempts, stop and ask for clarification rather than guessing.
 
 ## Action space design options
@@ -43,7 +43,7 @@ GUI agents differ from scripted browser automation in one key way: the target UI
 
 ## Anti-patterns
 
-- **Acting on a stale screenshot** — perception and action must be tightly paired; a screenshot taken 5 actions ago no longer reflects reality.
+- **Acting on a stale screenshot** — perception and action must be paired; a screenshot taken 5 actions ago no longer reflects reality.
 - **Coordinate-only grounding with no accessibility-tree fallback** — small UI scaling or theme changes silently break every click.
 - **No confirmation step before destructive actions** — a misgrounded click on "Delete" instead of "Duplicate" is unrecoverable without one.
 - **Retrying the identical action on failure without re-perceiving** — if a click didn't work, the screen state changed or grounding was wrong; re-screenshot before retrying, don't repeat blindly.

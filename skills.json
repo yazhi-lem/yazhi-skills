@@ -678,7 +678,7 @@
       "category": "tamil",
       "collection": "tamil",
       "path": "skills/tamil/tamil-transliteration/SKILL.md",
-      "description": "Use when converting Tamil script to Latin characters (or back) — for search indexing, URL slugs, voice/SMS input normalization, or supporting \"Tanglish\" user input. Helps you pick the right romanization scheme and handle the many-to-one ambiguity that makes reverse transliteration lossy."
+      "description": "Use when Tamil script must become Latin characters or back — search keys, URL slugs, SMS and voice normalization, or \"Tanglish\" typing. Helps you choose the Tamil scheme and rank candidates, because reverse mapping is many-to-one and lossy."
     },
     {
       "name": "browser-automation",
@@ -1084,7 +1084,7 @@
       "category": "indic",
       "collection": "indic",
       "path": "skills/indic/indic-transliteration/SKILL.md",
-      "description": "Use when converting between Indic scripts and Latin romanization, or between Indic scripts, for search, slugs, voice input, or user-generated \"Hinglish/Tanglish\" text. Helps you choose a scheme and keep ambiguity visible; Tamil-specific romanization belongs to tamil-transliteration."
+      "description": "Use when a product spans several Indian scripts — Devanagari, Bengali, Telugu, Kannada, Malayalam, Gurmukhi — and text must move between them or into Latin for indexing, slugs, or user input. Helps you pick one scheme per script pair and keep the ambiguity visible; Tamil-only romanization belongs to `tamil-transliteration`."
     }
   ]
 }

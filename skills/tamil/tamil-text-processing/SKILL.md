@@ -33,8 +33,6 @@ Every cluster maps to one native letter class: உயிர் vowels are 1 code
 
 - **Truncating by code unit/point count** (`str.slice(0, 20)`, `str[:20]`): can cut a vowel sign or pulli off its base consonant, leaving an orphaned combining mark that renders as a floating dot or broken glyph, or that fails to round-trip when re-parsed.
 - **Using `.length` as a proxy for "how many letters"** for UI constraints like input-field character limits — a 10-character Tamil word can report a code-unit length of 14+, causing premature truncation warnings or silently over-tight limits.
-- **Default/locale-naive sort** (`Array.prototype.sort()`, Python's plain `sorted()`) on Tamil strings — sorts by code point, which does not match Tamil traditional alphabetical order (vowels, then consonants in a fixed sequence, with compound letters ordered by base consonant, not by the code point of the vowel sign attached). Always pass an `Intl.Collator('ta')` or ICU collator.
 - **Regex `.` or `[^x]` assumed to match "one Tamil letter"** — it matches one code point and can split a cluster mid-match, corrupting replacements done with matched groups.
-- **Reversing a string by code point** (`str.split('').reverse().join('')`) — breaks every multi-code-point cluster into disconnected, unrenderable fragments.
 
 See `tamil-transliteration` for romanization, `tamil-localization` for how length limits meet UI space, and `tamil-content-writing` for the copy itself.

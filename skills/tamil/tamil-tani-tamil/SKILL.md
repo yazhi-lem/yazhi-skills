@@ -10,7 +10,6 @@ description: Use when writing Tamil copy that should be தனித்தமி
 | Pattern | Common borrowing | தனித்தமிழ் form | Note |
 |---|---|---|---|
 | Sanskrit abstract noun | தர்மம் | அறம் | The flagship case — a native term often displaces a Sanskrit abstract noun |
-| Sanskrit abstract noun | சந்தோஷம் | மகிழ்ச்சி | Both are understood; மகிழ்ச்சி is the native register |
 | Sanskrit abstract noun | பிரச்சனை | சிக்கல் | பிரச்சனை is colloquial; சிக்கல் reads as edited Tamil |
 | Sanskrit abstract noun | யுத்தம் | போர் | Same for சமாதானம் → அமைதி |
 | Sanskrit abstract noun | சுதந்திரம் | விடுதலை | விடுதலை is the modern political register |
@@ -22,7 +21,6 @@ description: Use when writing Tamil copy that should be தனித்தமி
 
 1. **Sanskrit sandhi breaks Tamil sandhi.** வடமொழி compounds follow Sanskrit rules (e.g. ராஜ + ரிஷி → ராஜரிஷி), so a borrowed word often refuses the வல்லினம் doubling and புணர்ச்சி that native Tamil requires. If you swap a Sanskrit noun into a Tamil sentence, re-check the புணர்ச்சி at the join instead of assuming the original sentence still parses.
 2. **The -ம் / -த்துவம் / -தை suffixes carry Sanskrit grammar.** Words like மவுனம், தைரியம், சுதந்திரம் are Sanskrit stems wearing Tamil endings. Replacing the noun often means rebuilding the sentence, not swapping one word.
-3. **Grantha letters are the tell.** ஜ ஶ ஷ ஸ ஹ and க்ஷ do not occur in native Tamil words. Any of them in a "pure" sentence means a loan is still present — find it before claiming the text is தனித்தமிழ்.
 4. **Register decides whether the loan is wrong.** கூட்டம் is native and everyday; ஹாஸ்பிடல் is a loan that speech keeps. Writing ஹாஸ்பிடல் in a product UI is a defect; writing it in dialogue is not.
 
 ## Workflow
@@ -41,7 +39,7 @@ description: Use when writing Tamil copy that should be தனித்தமி
 - **Swapping the noun and leaving the Sanskrit sentence shape.** The commonest failure: pure vocabulary inside a translated clause structure, which native readers still clock as translation.
 - **Missing the Grantha letter.** ஜ, ஷ, ஸ, ஹ, ஶ, க்ஷ in a supposedly pure line means the claim is false — scan before asserting.
 - **Translating brand and product names.** யாழி stays யாழி; renaming it breaks search, docs, and the store listing.
-- **Treating தனித்தமிழ் as anti-Sanskrit politics.** The goal is clearer Tamil for the reader, not a purity score; a sentence that reads worse after the swap should be reverted.
-- **Asserting purity without a measurement.** "Pure Tamil" is a claim; `tamil-purity-scoring` turns it into a number, and the two shipped measures both overstate it.
+- **Treating தனித்தமிழ் as anti-Sanskrit politics.** The goal is clearer Tamil for the reader; a sentence that reads worse after the swap should be reverted.
+- **Asserting purity without measurement.** "Pure Tamil" is a claim; `tamil-purity-scoring` turns it into a number.
 
 For the word list see `tamil-technical-terms`; for the numbers see `tamil-purity-scoring`; for register and general copy quality see `tamil-content-writing`; for the values gate see `org-ethos`.

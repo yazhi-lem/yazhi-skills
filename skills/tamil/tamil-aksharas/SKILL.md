@@ -3,7 +3,7 @@ name: tamil-aksharas
 description: Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — enumerating letters for a keyboard layout, font coverage test, education app, or collation routine, or deciding what counts as "one letter" in Tamil. Helps you generate the 247-letter grid from its 31 base glyphs instead of hardcoding it, and avoid shipping an "alphabet" that misses Grantha letters, aytham, or numerals.
 ---
 
-The traditional Tamil syllabary (அரிச்சுவடி) is a closed inventory of **247 letters**, each treated by a native reader as one unit — an akshara — regardless of code-point count. Enumerating "the Tamil alphabet" from the Unicode block fails both ways: it lists dependent signs and pulli as letters, and misses the 216 compound letters that exist only as consonant+sign sequences. Generate the inventory from its structure; never hardcode the grid.
+The Tamil syllabary (அரிச்சுவடி) is a closed inventory of **247 letters**, each treated by a reader as one unit — an akshara — regardless of code points. Enumerating "the Tamil alphabet" from the Unicode block fails both ways: it lists dependent signs and pulli as letters, and misses the 216 compound letters that exist only as consonant+sign sequences. Generate the inventory from its structure; never hardcode.
 
 ## The 247-letter inventory
 
@@ -32,7 +32,7 @@ Traditional order (வரிசை): க ங ச ஞ ட ண த ந ப ம ய
 3. **Count aksharas as grapheme clusters, never code points.** க் and கா are 2 code points but 1 akshara each; use a segmenter per `tamil-text-processing`.
 4. **Collate in varisai order:** all uyir first (அ→ஔ), then aytham, then consonant rows in traditional order with each row's 13 forms ordered by vowel — `Intl.Collator('ta')`/ICU already implement this; don't sort by code point.
 5. **Include numerals and symbols in font-coverage checks:** digits ௦–௯ (U+0BE6–U+0BEF), ௰ 10, ௱ 100, ௲ 1000 (U+0BF0–U+0BF2) — rare in modern text (see `tamil-transliteration`) but expected of a complete font.
-6. **Round-trip test the generated grid:** render all 247 (+ Grantha rows), confirm no tofu, no stranded signs, and that NFC normalization leaves every akshara unchanged.
+6. **Round-trip test the generated grid:** render all 247 (+ Grantha rows), confirm no tofu or stranded signs, and that NFC normalization leaves every akshara unchanged.
 
 ## Anti-patterns / common failure modes
 
