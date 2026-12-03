@@ -9,7 +9,7 @@ Standard uptime monitoring tells you nothing about whether an LLM system's answe
 
 1. **Instrument the basics per call**: latency (time-to-first-token and total), input/output token counts, cost, model/prompt version, and a request ID that ties back to logs. Without prompt/model version tagging, you can't attribute a quality change to a specific rollout.
 2. **Track cost at the granularity you can act on** — per feature, per user tier, per prompt version — not just a single account-wide dollar figure. A single verbose prompt change can silently 3x spend.
-3. **Set latency SLOs per interaction type**: e.g., p95 time-to-first-token under 1-2s for chat, and a hard timeout (10-30s typical) with graceful degradation for batch/agentic calls. Alert on p95/p99, not just averages — averages hide the tail that users actually feel.
+3. **Set latency SLOs per interaction type**: p95 time-to-first-token under 1-2s for chat, a hard timeout with graceful degradation for batch calls. Alert on p95/p99 — averages hide the tail users feel.
 4. **Sample production outputs for quality monitoring.** Continuously score a random 1-5% sample (or 100% for low-volume systems) with the same automated/LLM-judge methodology from `llm-evaluation`, and track the score as a time series, not a one-off audit.
 5. **Watch for output-quality drift**, not just absolute score drops: rising refusal rate, shrinking/lengthening output length, format-validation failure rate, and increasing rate of "I don't know" or hedging language are all early signals before user complaints show up.
 6. **Build hallucination-detection signals appropriate to the system**: for RAG, track citation/groundedness (does the answer's claims map back to retrieved context?); for general generation, spot-check factual claims against a reference set or use a groundedness-focused LLM judge. No single signal is definitive — combine 2-3.
@@ -24,8 +24,8 @@ Standard uptime monitoring tells you nothing about whether an LLM system's answe
 | p95/p99 latency | Slow provider, prompt bloat, retrieval slowness | p95 < 1-2s (chat), SLO-specific for batch |
 | Cost per request/feature | Prompt bloat, runaway token usage, retries | Alert at >150% of 7-day rolling average |
 | Refusal / hedge rate | Prompt regression, model swap side effects | Alert on >2x baseline week-over-week |
-| Output-format validity rate | Silent breakage in structured-output tasks | Alert if <98% valid (schema-critical paths) |
-| Sampled quality score | General quality drift | Alert on >10 point drop vs. trailing baseline |
+| Output-format validity | Silent breakage in structured-output tasks | Alert if <98% valid |
+| Sampled quality score | General quality drift | Alert on >10 point drop vs. baseline |
 | Groundedness/citation rate (RAG) | Hallucination against retrieved context | Alert if <90% of claims traceable to context |
 | User feedback / flag rate | Real-world dissatisfaction | Alert on sustained rate increase, not single spikes |
 
@@ -40,7 +40,6 @@ Standard uptime monitoring tells you nothing about whether an LLM system's answe
 ## Anti-patterns
 
 - **Monitoring only HTTP status codes and uptime.** A 200 response with a hallucinated or malformed answer looks identical to a good one at the infra layer.
-- **Alerting on averages instead of percentiles.** Average latency can look fine while a meaningful slice of users hit multi-second stalls.
 - **No prompt/model version tags on logs.** When quality shifts, you need to know which version caused it — untagged logs make root-causing a rollout regression nearly impossible.
-- **Treating the quality sample as a one-time audit.** Quality drift is gradual; without a continuous time series you'll only notice after it's been bad for weeks.
+- **Treating the quality sample as a one-time audit.** Drift is gradual; without a time series you notice weeks late.
 - **Collecting feedback but never routing it anywhere.** Flagged bad outputs that don't feed back into the eval set (`llm-evaluation`) or prompt iteration (`prompt-engineering`) are wasted signal.

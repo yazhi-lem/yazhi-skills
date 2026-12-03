@@ -3,7 +3,7 @@ name: pr-loophole-review
 description: Use when reviewing a specific pull request for a deliberately or carelessly introduced security bypass — an unfamiliar contributor's PR, a "quick fix" that touches auth or validation, or any diff where something about the change feels like it's working around a control rather than through it. Helps you spot a loophole hidden in a plausible-looking diff instead of trusting that a passing test suite means the change is safe.
 ---
 
-`secure-code-review` checks a diff against known vulnerability classes (injection, broken authz, unsafe deserialization). This skill is narrower and adversarial: it assumes a change may *look* like a reasonable fix while weakening an existing control — a recurring category in supply-chain incidents and deadline-driven fixes.
+`secure-code-review` checks a diff against known vulnerability classes. This skill is narrower and adversarial: it assumes a change may *look* like a reasonable fix while weakening an existing control — a recurring category in supply-chain incidents.
 
 ## Loophole shapes to check for
 
@@ -22,16 +22,15 @@ description: Use when reviewing a specific pull request for a deliberately or ca
 2. **Treat any change to an existing `if`/`try`/early-return around a security check as high-scrutiny**, even when the stated purpose is unrelated. Be most skeptical of a first-time contributor touching auth, validation, or CI where the stated purpose (a typo fix, a "cleanup") does not match the diff's security-relevant scope — the strongest signal in real supply-chain post-mortems.
 3. **Check whether the change makes a control conditional that used to be unconditional** — a new flag, environment check, or debug mode that can skip validation/auth is the single most common loophole shape; confirm the condition can never evaluate true in production.
 4. **Verify exception handling fails closed, not open.** A `try/except` added around a permission check that returns `True` (or otherwise proceeds) on any exception converts every future bug in that check into an authorization bypass.
-5. **Diff the actual comparison logic character by character** when a PR touches a token, password, or signature check — `==` vs. a substring/prefix match, or a timing-unsafe comparison replacing a timing-safe one, are both easy to miss in a quick skim.
+5. **Diff the comparison logic character by character** when a token, password, or signature check changes — `==` vs. a prefix match, or a timing-unsafe replacement, is easy to skim past.
 6. **For a dependency change, check what changed in the dependency**, not the lockfile version number — a bumped transitive package can bring new maintainers, install scripts, or network calls a version-only review never sees.
 7. **Ask the author to explain the security-relevant part in their own words.** A legitimate change has a specific answer; an evasive one, or a quiet withdrawal, has told you something. When in doubt, ask for that part to be split out of the bundled refactor.
 
 ## Anti-patterns
 
-- **Approving because the test suite passes** — tests validate the behavior someone thought to write a test for; a loophole is specifically the behavior nobody wrote a test to forbid.
-- **Reviewing a large PR only at the diff-stat summary level** — a security-relevant three-line change hidden inside a 400-line "refactor" PR is a well-known technique for getting a loophole past a reviewer skimming for the stated purpose.
+- **Reviewing a large PR at the diff-stat level** — a three-line security change hidden in a 400-line "refactor" is a known way past a reviewer skimming for the stated purpose.
 - **Trusting a version bump in a lockfile without checking what changed** — the actual risk lives in the dependency's new code, not in the version string.
-- **Treating "it's just a debug flag" as automatically low-risk** — the question is never whether the flag is *labeled* safe, it's whether it's reachable in production and what it disables when set.
+- **Treating "it's just a debug flag" as low-risk** — the question is whether it is reachable in production and what it disables.
 - **Skipping scrutiny for external contributors** out of politeness — the bar is the diff's security-relevant scope, not avoiding an awkward question.
 
 See `secure-code-review` for the broader per-PR checklist, `codebase-vulnerability-audit` for this class after merge, and `secure-design-patterns` for the chokepoint and fail-safe defaults that make a loophole harder to introduce.

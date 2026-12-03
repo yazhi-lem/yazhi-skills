@@ -39,6 +39,8 @@ Sizes are read from `python3 scripts/eval_skills.py`; do not hand-maintain them 
 |---|---|---|---|
 | Skill in exactly one collection | — | any violation | Double counting makes every other number meaningless. |
 | Collection size | < 3 | < 3 | A one-skill collection is a category, not an audience path. |
+| Package category size | — | < 3 unless declared a seam | A one-skill category is either a seam with a reason or an accident. |
+| Backticked skill-like token resolves | — | any miss | A renamed skill must not leave a dead cross-reference behind. |
 | Body words | > 700 | > 850 | Context budget; 700 is the `skill-authoring` target. |
 | Description pair Jaccard | ≥ 0.30 | ≥ 0.45 | Two descriptions that share vocabulary will fire on one sentence. |
 | Collection map present | — | missing | A collection with no map has no human entry point. |

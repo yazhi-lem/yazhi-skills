@@ -42,6 +42,17 @@ DESC_FAIL_JACCARD = 0.45
 MIN_COLLECTION_SIZE = 3
 MIN_ROUTING_CASES = 3
 MAX_DESCRIPTION_CHARS = 1024
+MIN_CATEGORY_SIZE = 3
+
+# Package categories allowed to stay below MIN_CATEGORY_SIZE, each with the
+# reason. A category is a loader path, not an audience; merging two of these
+# would rename directories, break bundles, and blur an identity the collection
+# layer already routes correctly. Add a category here only with a reason.
+SEAM_CATEGORIES = {
+    "design": "one discipline, routed under the expression collection",
+    "agentic": "the two halves of one job — building and securing an unattended agent",
+    "yazhi-purpose": "the two decision gates: feature fit before build, verdict before merge",
+}
 
 STOPWORDS = set(
     "use when and or the a an of to for in on with that this it as is are be "
@@ -180,10 +191,23 @@ def score(skills, membership: dict, routing: list[dict]) -> dict:
             }
         )
 
+    categories = []
+    for cat in sorted({s.category for s in skills}):
+        members = [s for s in skills if s.category == cat]
+        categories.append(
+            {
+                "id": cat,
+                "count": len(members),
+                "seam": SEAM_CATEGORIES.get(cat),
+                "words_max": max(m.word_count for m in members),
+            }
+        )
+
     all_words = [s.word_count for s in skills]
     return {
         "count": len(skills),
         "collections": collections,
+        "categories": categories,
         "pairs": pairs,
         "totals": {
             "words": sum(all_words),
@@ -223,6 +247,13 @@ def render_markdown(report: dict) -> str:
         f"{t['collisions']} description pairs ≥ {DESC_WARN_JACCARD:.2f}",
         "",
     ]
+    thin = [c for c in report["categories"] if c["count"] < MIN_CATEGORY_SIZE]
+    if thin:
+        lines += ["", "## Package categories below the floor", ""]
+        for c in thin:
+            reason = c["seam"] or "NOT JUSTIFIED — merge it or add a seam reason"
+            lines.append(f"- `{c['id']}` ({c['count']}): {reason}")
+        lines.append("")
     if report["pairs"]:
         lines += ["## Description collisions", "", "| Jaccard | A | B |", "|---:|---|---|"]
         for p in report["pairs"]:
@@ -246,6 +277,12 @@ def check_baseline(report: dict, baseline: dict) -> list[str]:
             f"description collision {t['max_jaccard']:.2f} exceeds hard limit "
             f"{DESC_FAIL_JACCARD:.2f}"
         )
+    for cat in report["categories"]:
+        if cat["count"] < MIN_CATEGORY_SIZE and not cat["seam"]:
+            failures.append(
+                f"category '{cat['id']}' has {cat['count']} skills (min "
+                f"{MIN_CATEGORY_SIZE}); merge it or record it in SEAM_CATEGORIES"
+            )
     for c in report["collections"]:
         if c["count"] < MIN_COLLECTION_SIZE:
             failures.append(

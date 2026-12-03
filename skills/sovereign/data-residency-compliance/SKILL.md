@@ -3,7 +3,7 @@ name: data-residency-compliance
 description: Use when a project must keep data within a specific jurisdiction (GDPR, India's DPDP Act, sector rules) or a government/regulated-industry customer asks where data lives and who can access it. Helps you map data flows, pick applicable regimes, and produce an auditable residency posture.
 ---
 
-Regulators and enterprise customers increasingly require proof — not just promises — that personal or sensitive data never leaves an approved jurisdiction, that access is logged, and that foreign subpoenas cannot reach it via a subprocessor. Getting this wrong blocks deals, triggers fines (GDPR: up to 4% global revenue; DPDP Act: up to INR 250 crore), and forces expensive re-architecture after the fact. Treat residency as a design constraint from day one, not a compliance checkbox added later.
+Regulators and enterprise customers increasingly require proof — not just promises — that personal or sensitive data never leaves an approved jurisdiction, that access is logged, and that foreign subpoenas cannot reach it via a subprocessor. Getting this wrong blocks deals, triggers fines (GDPR: up to 4% global revenue; DPDP Act: up to INR 250 crore), and forces expensive re-architecture. Treat residency as a design constraint from day one, not a compliance checkbox added later.
 
 ## Workflow
 
