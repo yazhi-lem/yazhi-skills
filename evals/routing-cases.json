@@ -36,7 +36,19 @@
       "collection": "yazhi",
       "prompt": "Write the PR body for this branch with scope, evidence and test plan",
       "expect": "yazhi-code-writeup",
-      "alternates": ["org-impactful-pr"]
+      "alternates": ["org-impactful-change"]
+    },
+    {
+      "collection": "yazhi",
+      "prompt": "Write the failing check for this parser fix and prove it fails before I touch the code",
+      "expect": "yazhi-code-test",
+      "alternates": ["yazhi-code-implement"]
+    },
+    {
+      "collection": "yazhi",
+      "prompt": "We changed the agent harness - show me whether the coding agent still finishes the same repo tasks at the same cost",
+      "expect": "yazhi-code-eval",
+      "alternates": ["llm-evaluation"]
     },
     {
       "collection": "engineering",

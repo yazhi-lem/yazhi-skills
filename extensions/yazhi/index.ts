@@ -23,7 +23,7 @@ const SKILL_COMMANDS: Record<string, SkillCommand> = {
   "yazhi-purpose": { skill: "yazhi-purpose-gate" },
   "yazhi-review": { skill: "yazhi-review" },
   "yazhi-issue": { skill: "yazhi-code-writeup", mode: "issue" },
-  "yazhi-pr": { skill: "yazhi-code-writeup", mode: "pr" },
+  "yazhi-change": { skill: "yazhi-code-writeup", mode: "change" },
 };
 
 const DANGEROUS_BASH = [

@@ -35,4 +35,4 @@ A refactor earns its place only when the code becomes easier to change and behav
 - **Changing localized text during a rename.** Code-point or register changes are content work, not structural work; use the language skill separately.
 - **Skipping downstream consumers.** A renamed public symbol without a contract check breaks another repo while this one stays green.
 
-Map to: `yazhi-code-standards` (style authority), `yazhi-code-implement` (behavior changes), `yazhi-code-debug` (newly found bugs), `org-impactful-pr` (honest description).
+Map to: `yazhi-code-standards` (style authority), `yazhi-code-implement` (behavior changes), `yazhi-code-debug` (newly found bugs), `org-impactful-change` (honest description).

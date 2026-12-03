@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 130 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 132 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -71,12 +71,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 130 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 132 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 130 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 132 reference files.
 
-Those 130 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 130 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 132 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 132 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (130 skills)
+## Catalog (132 skills)
 
 ### Agentic (agentic)
 
@@ -135,7 +135,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-ethos`](skills/yazhi-org/org-ethos/SKILL.md) | The five அறம் rules, அன்பு in craft and review, and அகம்/புறம் chambers for private vs public work |
 | [`org-doc-authoring`](skills/yazhi-org/org-doc-authoring/SKILL.md) | Green, blue and orange docs: which color, header, expiry, and promotion path |
 | [`org-healthy-code`](skills/yazhi-org/org-healthy-code/SKILL.md) | Writing code that stays reviewable: small diffs, local-first, honest tests |
-| [`org-impactful-pr`](skills/yazhi-org/org-impactful-pr/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
+| [`org-impactful-change`](skills/yazhi-org/org-impactful-change/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
 | [`org-release`](skills/yazhi-org/org-release/SKILL.md) | Releasing under எண்ணித் துணிக: runbook, rollback, safety and data-residency gates |
 | [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the escalation ladder |
 | [`yazhi-daily-rhythm`](skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
@@ -292,7 +292,7 @@ Visual decisions made explicit: hierarchy, spacing, type, contrast, states, and 
 
 ### Yazhi Code (yazhi-code)
 
-Idea-to-client pipeline plus a support loop for any repository: orient → frame → design → implement → handoff → deliver; `standards` is the shared checklist, `shredder` owns no-slop and on-contact cleanup of local changes and PR diffs, and `debug` / `refactor` / `prune` / `maintain` / `writeup` / `action` / `improve`, plus `code-designer` and `code-architect`, feed the next frame. A contributor session starts with `yazhi-work-start`, and daily cross-repo triage with `yazhi-work-status`.
+Idea-to-client pipeline plus a support loop for any repository: orient → frame → design → implement → test → handoff → deliver; `standards` is the shared checklist, `shredder` owns no-slop and on-contact cleanup of local changes and PR diffs, `eval` owns agentic evals of the coding loop itself, and `debug` / `refactor` / `prune` / `maintain` / `writeup` / `action` / `improve`, plus `code-designer` and `code-architect`, feed the next frame. A contributor session starts with `yazhi-work-start`, and daily cross-repo triage with `yazhi-work-status`.
 
 | Skill | Covers |
 | --- | --- |
@@ -304,9 +304,11 @@ Idea-to-client pipeline plus a support loop for any repository: orient → frame
 | [`yazhi-code-standards`](skills/yazhi-code/yazhi-code-standards/SKILL.md) | Google-leaning better-code checklist for writing, review, and the pre-push gate |
 | [`yazhi-code-shredder`](skills/yazhi-code/yazhi-code-shredder/SKILL.md) | No-slop generation for local changes and PR diffs: verify symbols, reject porul illa names, and shred dead or dirty code on contact |
 | [`yazhi-code-implement`](skills/yazhi-code/yazhi-code-implement/SKILL.md) | Implementing a framed change in small working slices with tight AI prompts |
+| [`yazhi-code-test`](skills/yazhi-code/yazhi-code-test/SKILL.md) | Proving code behavior with the cheapest test rung, assertions that can fail, and flake control |
 | [`yazhi-code-debug`](skills/yazhi-code/yazhi-code-debug/SKILL.md) | Reproduce, isolate, instrument, fix, and regression-check ordinary code failures in checkpoints |
 | [`yazhi-code-refactor`](skills/yazhi-code/yazhi-code-refactor/SKILL.md) | Behavior-preserving structural changes with characterization checks and boring diffs |
 | [`yazhi-code-prune`](skills/yazhi-code/yazhi-code-prune/SKILL.md) | Proving dead code, unused dependencies, duplication, and oversized modules before a safe reduction |
+| [`yazhi-code-eval`](skills/yazhi-code/yazhi-code-eval/SKILL.md) | Agentic evals: checkable task suites, blind trajectory and diff grading, gate hard fails, and cost ratchets |
 | [`yazhi-code-handoff`](skills/yazhi-code/yazhi-code-handoff/SKILL.md) | Cold local review, named checks, and an honest commit or PR description |
 | [`yazhi-code-deliver`](skills/yazhi-code/yazhi-code-deliver/SKILL.md) | Moving merged code to a working client with environment proof and rollback |
 | [`yazhi-code-maintain`](skills/yazhi-code/yazhi-code-maintain/SKILL.md) | Dated single-repo health pass over gates, generated artifacts, docs dates, and toolchain drift |
@@ -335,7 +337,7 @@ An evolving side-collection for multilingual Indic and cross-cultural work, besi
 | [`indic-localization`](skills/indic/indic-localization/SKILL.md) | Fonts, shaping, expansion, plurals, numbers, and input across Indic locales |
 | [`indic-cultural-context`](skills/indic/indic-cultural-context/SKILL.md) | Living, sourced register for region/community context and cultural review |
 
-A thin [Pi extension](extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-pr`, plus conservative safety gates.
+A thin [Pi extension](extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-change`, plus conservative safety gates.
 
 ### Retired skills
 

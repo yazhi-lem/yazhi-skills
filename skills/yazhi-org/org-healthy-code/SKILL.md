@@ -33,4 +33,4 @@ The review gate is a second human within 48 hours, and it only works if the diff
 - **Assuming a test file is collected without checking the pattern.** A repo with a narrower test-discovery pattern will silently skip a correctly-written test; read the config before debugging a green suite that proves nothing.
 - **Training on a GPU-only config on a CPU box.** The nano CPU config and the default configs are not interchangeable; the run fails hours in or produces garbage.
 
-Follow `org-ethos` for the அறம் gates; `org-impactful-pr` for the PR that carries this code; `org-cross-repo-change` for contract changes; `org-service-boundaries` for where a capability belongs; `llm-security-review` for model-facing risk.
+Follow `org-ethos` for the அறம் gates; `org-impactful-change` for the PR that carries this code; `org-cross-repo-change` for contract changes; `org-service-boundaries` for where a capability belongs; `llm-security-review` for model-facing risk.

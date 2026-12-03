@@ -38,4 +38,4 @@ The rules are not a values statement pinned to a wall; they are gates. They are 
 - **Calling a plan "done".** The most common honesty breach; a plan marked done stops getting reviewed while the work continues.
 - **Deferring the child gate to "after launch".** Counsel sign-off and a documented red-team are preconditions; a launch without them is a launch we cannot defend.
 
-For doc-level application see `org-doc-authoring`; for code-level see `org-healthy-code`; for PR-level see `org-impactful-pr`; for release gates see `org-release`; for model-facing risk see `llm-security-review`.
+For doc-level application see `org-doc-authoring`; for code-level see `org-healthy-code`; for PR-level see `org-impactful-change`; for release gates see `org-release`; for model-facing risk see `llm-security-review`.

@@ -11,7 +11,9 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Decide if a feature belongs | [`yazhi-purpose-gate`](../skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) |
 | Design the code and assets | [`code-designer`](../skills/yazhi-code/code-designer/SKILL.md) |
 | Design a cross-boundary change | [`code-architect`](../skills/yazhi-code/code-architect/SKILL.md) |
-| Run a change from idea to client | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) → [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) → `frame` → `design` → `implement` → `handoff` → `deliver` |
+| Run a change from idea to client | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) → [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) → `frame` → `design` → `implement` → `test` → `handoff` → `deliver` |
+| Prove code behavior with tests | [`yazhi-code-test`](../skills/yazhi-code/yazhi-code-test/SKILL.md) |
+| Prove the coding agent still works after a change | [`yazhi-code-eval`](../skills/yazhi-code/yazhi-code-eval/SKILL.md) |
 | Final verdict before merge | [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) |
 | Run the organization cadence | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md), [`yazhi-daily-rhythm`](../skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) |
 | Daily PR/issue status | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) → [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |

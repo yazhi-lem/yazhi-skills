@@ -62,4 +62,4 @@ Useful patterns:
 - **Shipping model-shaped slop.** Unverified calls, meaningless names, and unused scaffolding pass a glance and fail later.
 - **Committing code you do not understand.** Violates the ownership rule and makes later review slower.
 
-Map to: `yazhi-code-frame` (the outcome), `yazhi-code-design` (the plan), `yazhi-code-standards` (craft rules), `yazhi-code-shredder` (no-slop pass), `yazhi-code-handoff` (local proof and PR), `org-healthy-code` (small diffs, honest tests, local-first), `agentic-reliability` (bounded steps), `org-impactful-pr`.
+Map to: `yazhi-code-frame` (the outcome), `yazhi-code-design` (the plan), `yazhi-code-standards` (craft rules), `yazhi-code-shredder` (no-slop pass), `yazhi-code-handoff` (local proof and PR), `org-healthy-code` (small diffs, honest tests, local-first), `agentic-reliability` (bounded steps), `org-impactful-change`.

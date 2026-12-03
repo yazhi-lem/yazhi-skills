@@ -31,7 +31,7 @@ Do not mass-delete skills. Narrow the triggers, name one owner per topic, and ad
 
 ### No audience front door
 
-The README catalog is grouped by implementation category (`agentic`, `fde`, `gtm`, `repos`, …). A developer looking for "review this PR" has to read 13 category blurbs and guess between `org-impactful-pr`, `secure-code-review`, `pr-loophole-review`, `org-healthy-code`, and `codebase-vulnerability-audit`. A designer has no category at all; Tamil design guidance is scattered through `tamil-localization`, `tamil-content-writing`, `tamil-numerals-symbols`, and `tone-of-voice-application`. A non-technical adult has no route except fourteen child-focused life skills.
+The README catalog is grouped by implementation category (`agentic`, `fde`, `gtm`, `repos`, …). A developer looking for "review this PR" has to read 13 category blurbs and guess between `org-impactful-change`, `secure-code-review`, `pr-loophole-review`, `org-healthy-code`, and `codebase-vulnerability-audit`. A designer has no category at all; Tamil design guidance is scattered through `tamil-localization`, `tamil-content-writing`, `tamil-numerals-symbols`, and `tone-of-voice-application`. A non-technical adult has no route except fourteen child-focused life skills.
 
 Added [`docs/choose-a-skill.md`](./choose-a-skill.md) as a task/audience front door. Next step: link it prominently from the README and `skills/README.md`, and add `audience`/`task` tags to `skills.json` so tools can filter without string-matching descriptions.
 

@@ -43,4 +43,4 @@ Regulators and enterprise customers increasingly require proof — not just prom
 - **Skipping backups and DR sites in the inventory** — a compliant primary region with an out-of-region backup still violates residency.
 - **One-time compliance review** — new features and vendors drift out of compliance silently; without periodic re-audit (step 8) you find out during a customer's security questionnaire or a breach, not before.
 
-Cross-reference `sovereign-cloud-architecture` for infrastructure-level isolation and `secrets-management` for key-control patterns that keep encryption keys out of foreign-jurisdiction reach.
+See `sovereign-cloud-architecture` for infrastructure isolation and `secrets-management` for key control that keeps keys out of foreign-jurisdiction reach.

@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 130,
+  "count": 132,
   "categories": [
     {
       "id": "yazhi-org",
@@ -95,7 +95,7 @@
       "id": "yazhi-code",
       "title": "Yazhi Code",
       "path": "skills/yazhi-code",
-      "count": 17
+      "count": 19
     },
     {
       "id": "yazhi-purpose",
@@ -116,7 +116,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 35
+      "count": 37
     },
     {
       "id": "engineering",
@@ -191,11 +191,11 @@
       "description": "Use when writing or reviewing code and the change risks becoming unreviewable — a 2,000-line diff, a silent fallback, a test that asserts nothing, or a shortcut that sends data to a foreign API. Helps you keep diffs small, local-first, and honest so the 48-hour review gate actually works."
     },
     {
-      "name": "org-impactful-pr",
+      "name": "org-impactful-change",
       "category": "yazhi-org",
       "collection": "yazhi",
-      "path": "skills/yazhi-org/org-impactful-pr/SKILL.md",
-      "description": "Use when opening or reviewing a pull request in a repository and you want it to land within the 48-hour gate without rework — especially when the PR touches localized strings, child-facing code, or another repo's contract. Helps you write the scope, evidence, and honest status that a reviewer can verify instead of trust."
+      "path": "skills/yazhi-org/org-impactful-change/SKILL.md",
+      "description": "Use when opening or reviewing a change in a repository — a pull request, a doc edit, or a config change — and you want it to land within the 48-hour gate without rework, especially when it touches localized strings, child-facing code, or another repo's contract. Helps you write the scope, evidence, and honest status that a reviewer can verify instead of trust."
     },
     {
       "name": "org-issue-triage",
@@ -947,6 +947,13 @@
       "description": "Use when a framed yazhi-code change needs an implementation design before code — module boundaries, data flow, interface shape, and test strategy. Helps you turn the outcome sentence into a small, reviewable plan; visual hierarchy belongs to visual-design and Tamil copy to tamil-localization."
     },
     {
+      "name": "yazhi-code-eval",
+      "category": "yazhi-code",
+      "collection": "yazhi",
+      "path": "skills/yazhi-code/yazhi-code-eval/SKILL.md",
+      "description": "Use when you need proof that the coding agent — not just the model — still completes real repository tasks after a prompt, skill, tool, or harness change. Helps you build checkable task suites, grade the diff and trajectory, and catch gate-skipping and cost regressions; plain model output quality belongs to llm-evaluation."
+    },
+    {
       "name": "yazhi-code-frame",
       "category": "yazhi-code",
       "collection": "yazhi",
@@ -1017,11 +1024,18 @@
       "description": "Use when writing, refactoring, or reviewing code before you push it, and you want one shared better-code standard instead of style-by-opinion. Helps you apply Google-leaning naming, error, test, and review rules; google-style-adoption owns which language guide applies."
     },
     {
+      "name": "yazhi-code-test",
+      "category": "yazhi-code",
+      "collection": "yazhi",
+      "path": "skills/yazhi-code/yazhi-code-test/SKILL.md",
+      "description": "Use when a code change needs proof before it can be trusted — a new unit, contract, integration, or end-to-end test, or a suite that flakes or lies. Helps you write a check that fails on the bug, assert real values, and keep the run fast; an unknown-cause failure belongs to yazhi-code-debug and agent behavior to yazhi-code-eval."
+    },
+    {
       "name": "yazhi-code-writeup",
       "category": "yazhi-code",
       "collection": "yazhi",
       "path": "skills/yazhi-code/yazhi-code-writeup/SKILL.md",
-      "description": "Use when drafting or creating a GitHub issue or pull request for any repository, including from Pi via `/yazhi-issue` or `/yazhi-pr`. Helps you write a contentful, evidence-backed body with acceptance criteria, scope, test plan, and honest status; the PR body contract stays with `org-impactful-pr`."
+      "description": "Use when drafting or creating a GitHub issue or change (pull request, doc edit, config) for any repository, including from Pi via `/yazhi-issue` or `/yazhi-change`. Helps you write a contentful, evidence-backed body with acceptance criteria, scope, test plan, and honest status; the PR body contract stays with `org-impactful-change`."
     },
     {
       "name": "yazhi-purpose-gate",
