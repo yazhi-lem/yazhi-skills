@@ -22,7 +22,7 @@ The review gate is a second human within 48 hours, and it only works if the diff
 4. **Write the failing test first, then make it pass.** A test that asserts nothing, or asserts only that no exception was raised, is worse than no test — it certifies the bug. For long jobs, run the repo's smallest sanity gate before the full run.
 5. **Fail loudly and specifically.** Raise a typed error with the offending value; a swallowed exception in an ingestion pipeline looks like success and loses data.
 6. **Check the boundary you are touching.** If the change crosses a repo contract, read `org-cross-repo-change` first; if it adds a capability, confirm the owner with `org-service-boundaries`.
-7. **Leave the code easier to change than you found it** — delete the dead branch you had to read around, but do not bundle unrelated refactors into the same PR; that is what makes a small diff look large.
+7. **Leave the code easier to change than you found it** — run the `yazhi-code-shredder` pass on the file you touched, but do not bundle unrelated refactors into the same PR; that is what makes a small diff look large.
 
 ## Anti-patterns
 

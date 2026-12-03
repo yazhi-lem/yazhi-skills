@@ -27,6 +27,7 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Triage issues/PRs | [`org-issue-triage`](../skills/org/org-issue-triage/SKILL.md) |
 | Sequence cross-repo change | [`org-cross-repo-change`](../skills/org/org-cross-repo-change/SKILL.md), [`org-service-boundaries`](../skills/org/org-service-boundaries/SKILL.md) |
 | Repo health pass | [`yazhi-code-maintain`](../skills/yazhi-code/yazhi-code-maintain/SKILL.md) |
+| Shred slop and dead code in a local change or PR diff | [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) |
 | Prune dead code and dependencies | [`yazhi-code-prune`](../skills/yazhi-code/yazhi-code-prune/SKILL.md) |
 | Turn friction into tooling | [`yazhi-code-improve`](../skills/yazhi-code/yazhi-code-improve/SKILL.md) |
 

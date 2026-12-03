@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 119 skills in this repo.
+Scope: A task-first front door for the 120 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -60,11 +60,11 @@ Use one stage at a time; each stage hands a short artifact to the next. Do not j
 |---|---|---|
 | 1. Frame | [`yazhi-code-frame`](../skills/yazhi-code/yazhi-code-frame/SKILL.md) | Outcome, out-of-scope, main risk |
 | 2. Design | [`yazhi-code-design`](../skills/yazhi-code/yazhi-code-design/SKILL.md) | Boundary, interface, data flow, proof |
-| 3. Implement | [`yazhi-code-implement`](../skills/yazhi-code/yazhi-code-implement/SKILL.md) | Small runnable slices |
+| 3. Implement and shred | [`yazhi-code-implement`](../skills/yazhi-code/yazhi-code-implement/SKILL.md) + [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) | Small runnable local slices with verified symbols and no dead code |
 | 4. Handoff | [`yazhi-code-handoff`](../skills/yazhi-code/yazhi-code-handoff/SKILL.md) | Cold-read diff, named checks, honest PR |
 | 5. Deliver | [`yazhi-code-deliver`](../skills/yazhi-code/yazhi-code-deliver/SKILL.md) | Client-environment proof, rollback, feedback loop |
 
-Stages 3 and 4 both consult [`yazhi-code-standards`](../skills/yazhi-code/yazhi-code-standards/SKILL.md) — the shared Google-leaning code/write/review/push checklist. Harness-specific patterns live in [`pi-harness-lessons.md`](./pi-harness-lessons.md). For visual decisions inside stage 2, use [`visual-design`](../skills/design/visual-design/SKILL.md); for Tamil glyph/layout details use `tamil-localization`.
+Stages 3 and 4 both consult [`yazhi-code-standards`](../skills/yazhi-code/yazhi-code-standards/SKILL.md) — the shared Google-leaning code/write/review/push checklist — and stage 3 runs the [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) no-slop pass before moving on. Harness-specific patterns live in [`pi-harness-lessons.md`](./pi-harness-lessons.md). For visual decisions inside stage 2, use [`visual-design`](../skills/design/visual-design/SKILL.md); for Tamil glyph/layout details use `tamil-localization`.
 
 ## Code support loop
 
@@ -80,6 +80,7 @@ The core pipeline handles a change from idea to client. These twelve skills hand
 | Turn review findings into GitHub actions | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) | Sanitized, idempotent comments and routed next actions |
 | Build/test/runtime failure with unknown cause | [`yazhi-code-debug`](../skills/yazhi-code/yazhi-code-debug/SKILL.md) | Repro, root cause, regression check, recovery note |
 | Structure change, behavior must stay the same | [`yazhi-code-refactor`](../skills/yazhi-code/yazhi-code-refactor/SKILL.md) | Characterization checks and small mechanical steps |
+| Slop in a local change or PR diff, or dead code met while editing | [`yazhi-code-shredder`](../skills/yazhi-code/yazhi-code-shredder/SKILL.md) | Grounded symbols, meaningful names, on-contact removal |
 | Dead code, unused deps, duplication | [`yazhi-code-prune`](../skills/yazhi-code/yazhi-code-prune/SKILL.md) | Evidence-backed reduction with measurements |
 | Draft or create an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | Contentful body, acceptance criteria, and a confirmed `gh` create |
 | Routine repo health between features | [`yazhi-code-maintain`](../skills/yazhi-code/yazhi-code-maintain/SKILL.md) | Dated health note with exactly one next improvement |

@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 119,
+  "count": 120,
   "categories": [
     {
       "id": "org",
@@ -89,7 +89,7 @@
       "id": "yazhi-code",
       "title": "Yazhi Code",
       "path": "skills/yazhi-code",
-      "count": 16
+      "count": 17
     },
     {
       "id": "yazhi-purpose",
@@ -764,6 +764,12 @@
       "category": "yazhi-code",
       "path": "skills/yazhi-code/yazhi-code-refactor/SKILL.md",
       "description": "Use when changing code structure without intending to change behavior — extracting a helper, moving a boundary, removing duplication, or renaming across a repository. Helps you keep behavior constant with characterization checks and small reviewable steps; feature work goes to yazhi-code-implement."
+    },
+    {
+      "name": "yazhi-code-shredder",
+      "category": "yazhi-code",
+      "path": "skills/yazhi-code/yazhi-code-shredder/SKILL.md",
+      "description": "Use when generating, editing, or reviewing a local change or a specific PR and the diff risks carrying slop — invented APIs, meaningless names, dead branches, or leftover scaffolding. Helps you verify every symbol against the tree, name things for what they do, and shred dead or dirty code on contact without turning a small change into a repo-wide prune."
     },
     {
       "name": "yazhi-code-standards",
