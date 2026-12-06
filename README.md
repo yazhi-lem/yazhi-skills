@@ -80,7 +80,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (86 skills)
+## Catalog (88 skills)
 
 ### Go-To-Market (gtm)
 
@@ -197,6 +197,8 @@ One skill per public yazhi-lem repository — its own layer map, workflow, next 
 | [`cli-tool-design`](skills/tools/cli-tool-design/SKILL.md) | Flags, defaults, output modes, exit codes, and help text for CLIs |
 | [`api-design`](skills/tools/api-design/SKILL.md) | Resource naming, versioning, pagination, and backward compatibility |
 | [`skill-authoring`](skills/tools/skill-authoring/SKILL.md) | The frontmatter contract and quality bar for SKILL.md files in this repo |
+| [`apex-operator`](skills/tools/apex-operator/SKILL.md) | Operating the Yazhi stack: repo health, forge mirror, gitlink reconcile, daily maintenance |
+| [`upstream-monitor`](skills/tools/upstream-monitor/SKILL.md) | Tracking upstream OSS momentum and turning it into sourced brain notes |
 
 ### Yazh Life Skills (yazh-life)
 

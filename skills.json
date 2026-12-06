@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 86,
+  "count": 88,
   "categories": [
     {
       "id": "org",
@@ -65,7 +65,7 @@
       "id": "tools",
       "title": "Tools",
       "path": "skills/tools",
-      "count": 4
+      "count": 6
     },
     {
       "id": "yazh-life",
@@ -442,6 +442,12 @@
       "description": "Use when designing the perceive-decide-act loop for an agent that controls arbitrary GUIs via screenshots, coordinates, or an accessibility tree rather than a fixed API. Helps you choose a grounding strategy, define a safe action space, and add guardrails before the agent can click/type/scroll on real screens."
     },
     {
+      "name": "apex-operator",
+      "category": "tools",
+      "path": "skills/tools/apex-operator/SKILL.md",
+      "description": "Use when you need to inspect or maintain the health of the whole Yazhi workspace — every repo's branch/dirty/ahead-behind state, the sovereign forge, brain availability, root-repo gitlink drift, and the daily scan. Apex is the local operator/monitor at ~/Yazhi/apex; prefer it over ad-hoc git commands across repos."
+    },
+    {
       "name": "api-design",
       "category": "tools",
       "path": "skills/tools/api-design/SKILL.md",
@@ -464,6 +470,12 @@
       "category": "tools",
       "path": "skills/tools/skill-authoring/SKILL.md",
       "description": "Use when writing a new SKILL.md file for this repository, or reviewing one submitted in a PR. Helps you meet the frontmatter contract, hit the body quality bar, and place the file correctly so an agent actually finds and trusts it at trigger time."
+    },
+    {
+      "name": "upstream-monitor",
+      "category": "tools",
+      "path": "skills/tools/upstream-monitor/SKILL.md",
+      "description": "Use when you want to know what changed in the projects Yazhi depends on (llama.cpp, transformers, JAX/Flax, tokenizers, ONNX, agents, Rust text) and to turn that momentum into durable, sourced notes in the Yazhi Brain. The tool lives at ~/Yazhi/repos/monitor."
     },
     {
       "name": "age-appropriate-explaining",
