@@ -1,8 +1,8 @@
 # Yazhi Pi Agents
 
 The Yazhi roster as **Pi subagent definitions** — one markdown file per agent, with
-YAML frontmatter. These are the runtime form of the roles described in
-[`AGENTS.md`](../../../../AGENTS.md) and the briefs in `knowledge/`.
+YAML frontmatter. These are the runtime form of the roster table in
+[`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md), one file per role.
 
 This directory is the single source of truth for the roster. Do not copy these files
 by hand; install them as symlinks.
