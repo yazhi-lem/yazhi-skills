@@ -47,4 +47,4 @@ The JSON carries `run_id`; each item carries `key` (`repo#number`), `kind` (`pr`
 - **Marking an unread axis as pass.** `not-reviewed` is honest; a guessed pass becomes a false approval in the action step.
 - **Posting from the scan.** Once the scan writes to GitHub it is no longer read-only or re-runnable; `yazhi-code-action` owns writes.
 
-See `yazhi-work-start` for a single contributor's session init, `yazhi-daily-rhythm` for the day, `org-impactful-change` for the PR contract, `org-issue-triage` for close/keep, `org-healthy-code` for size and tests, and `secure-code-review` for a deep pass.
+See `yazhi-work-start` for a single contributor's session init, `yazhi-ops` for the day, `org-impactful-change` for the PR contract, `org-issue-triage` for close/keep, `org-healthy-code` for size and tests, and `secure-code-review` for a deep pass.

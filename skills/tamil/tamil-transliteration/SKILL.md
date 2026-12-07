@@ -35,7 +35,7 @@ Transliteration between Tamil (U+0B80–U+0BFF) and Latin is several operations 
 | Grantha (loanwords) | ஜ ஶ ஷ ஸ ஹ | j ś ṣ s h |
 | ஆய்தம் | ஃ | ḵ |
 
-The simplified schemes collapse three "l"-like and two "n"-like distinctions — ல l vs ள ḷ vs ழ ḻ, and ந n vs ன ṉ (plus ண ṇ) — which is exactly where reverse transliteration loses information. The full grid is in `tamil-aksharas`; vowel-length folding is in `tamil-swaram-vowels`.
+The simplified schemes collapse three "l"-like and two "n"-like distinctions — ல l vs ள ḷ vs ழ ḻ, and ந n vs ன ṉ (plus ண ṇ) — which is exactly where reverse transliteration loses information. The full grid is in `tamil-aksharas`; vowel-length folding is in `tamil-aksharas`.
 
 ## Ambiguity example
 

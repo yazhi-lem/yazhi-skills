@@ -27,7 +27,7 @@ Tamil script is encoded in Unicode block U+0B80–U+0BFF, but a single "letter" 
 
 ## What to expect per letter
 
-Every cluster maps to one native letter class: உயிர் vowels are 1 code point, மெய் pure consonants are 2 (consonant + pulli U+0BCD), உயிர்மெய் compounds are 1 (inherent a) or 2 (consonant + vowel sign), and ஆய்தம் (ஃ) is 1. The 247-letter inventory is in `tamil-aksharas`; the left-side and split vowel signs that make visual order differ from logical order are in `tamil-swaram-vowels`.
+Every cluster maps to one native letter class: உயிர் vowels are 1 code point, மெய் pure consonants are 2 (consonant + pulli U+0BCD), உயிர்மெய் compounds are 1 (inherent a) or 2 (consonant + vowel sign), and ஆய்தம் (ஃ) is 1. The 247-letter inventory is in `tamil-aksharas`; the left-side and split vowel signs that make visual order differ from logical order are in `tamil-aksharas`.
 
 ## Anti-patterns / common failure modes
 

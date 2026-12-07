@@ -39,7 +39,7 @@ Test all five geometries with the specific font file — a font can pass four an
 | Two-part split sign | ொ ோ ௌ | கொ (one code point, two pieces) | only one half renders, or halves misplaced |
 | Pulli and conjuncts | ், க்ஷ, ஸ்ரீ | க், க்ஷ, ஸ்ரீ | dot missing/floating; conjunct renders as separate letters |
 
-The complete sign inventory with code points is in `tamil-swaram-vowels`; the full 247-letter grid for coverage testing is in `tamil-aksharas`.
+The complete sign inventory with code points is in `tamil-aksharas`; the full 247-letter grid for coverage testing is in `tamil-aksharas`.
 
 ## Anti-patterns / common failure modes
 
@@ -47,4 +47,4 @@ The complete sign inventory with code points is in `tamil-swaram-vowels`; the fu
 - **Shipping without verifying font Tamil-glyph coverage** — many "supports all languages" fonts silently fall back to tofu boxes or unshaped/reordered glyphs for Tamil conjuncts; check the specific font file, don't trust the family name.
 - **Truncating localized strings with code-unit-based ellipsis logic** — inherits every pitfall from `tamil-text-processing`; a truncated label can end mid-conjunct and render broken.
 
-See `tamil-text-processing` for truncation and sorting, `tamil-transliteration` for romanized fallbacks, `tamil-content-writing` for idiomatic copy, and `tamil-swaram-vowels`/`tamil-aksharas` for the glyph inventories.
+See `tamil-text-processing` for truncation and sorting, `tamil-transliteration` for romanized fallbacks, `tamil-content-writing` for idiomatic copy, and `tamil-aksharas`/`tamil-aksharas` for the glyph inventories.
