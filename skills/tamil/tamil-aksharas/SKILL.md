@@ -1,45 +1,64 @@
 ---
 name: tamil-aksharas
-description: Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — enumerating letters for a keyboard layout, font coverage test, education app, or collation routine, or deciding what counts as "one letter" in Tamil. Helps you generate the 247-letter grid from its 31 base glyphs instead of hardcoding it, and avoid shipping an "alphabet" that misses Grantha letters, aytham, or numerals.
+description: Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — the 247-letter grid, the twelve vowels and their dependent signs, a keyboard layout, font coverage test, education app, or collation routine — or when deciding what counts as "one letter" in Tamil. Helps you generate the grid from its base glyphs instead of hardcoding it, encode vowels in logical order, and avoid shipping an "alphabet" that misses Grantha letters, aytham, or numerals.
 ---
 
-The Tamil syllabary (அரிச்சுவடி) is a closed inventory of **247 letters**, each treated by a reader as one unit — an akshara — regardless of code points. Enumerating "the Tamil alphabet" from the Unicode block fails both ways: it lists dependent signs and pulli as letters, and misses the 216 compound letters that exist only as consonant+sign sequences. Generate the inventory from its structure; never hardcode.
+The Tamil syllabary (அரிச்சுவடி) is a closed inventory of **247 letters**, each one akshara to a native reader whatever the code-point count. Enumerating "the alphabet" from the Unicode block fails both ways: it lists signs as letters and cannot contain the 216 compounds, which exist only as sequences.
 
 ## The 247-letter inventory
 
-| Class | Native name | Count | Members | Composition in Unicode |
-|---|---|---|---|---|
-| Vowels | உயிர் (uyir, "life") | 12 | அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ | 1 code point each (U+0B85–U+0B94) |
-| Pure consonants | மெய் (mei, "body") | 18 | க் ங் ச் ஞ் ட் ண் த் ந் ப் ம் ய் ர் ல் வ் ழ் ள் ற் ன் | base consonant + pulli ் (2 code points) |
-| Compound letters | உயிர்மெய் (uyirmei, "life+body") | 216 | 18 consonants × 12 vowels (க கா கி … ), see grid rule | base alone (inherent a) or base + vowel sign (1–2 code points) |
-| Special | ஆய்தம் (aytham) | 1 | ஃ | U+0B83 |
-| **Total** | | **247** | | |
+| Class | Native name | Count | Composition |
+|---|---|---|---|
+| Vowels | உயிர் (uyir) | 12 | அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ — 1 code point each (U+0B85–U+0B94) |
+| Pure consonants | மெய் (mei) | 18 | 18 bases + pulli ் (க் ங் ச் … ன்) |
+| Compounds | உயிர்மெய் (uyirmei) | 216 | 18 × 12 (க கா கி …) — base alone, or base + sign |
+| Special | ஆய்தம் (aytham) | 1 | ஃ (U+0B83) |
+| **Total** | | **247** | |
 
 ## The 18 consonants by native class
 
-Traditional order (வரிசை): க ங ச ஞ ட ண த ந ப ம ய ர ல வ ழ ள ற ன (U+0B95–U+0BB9, non-contiguous).
+Traditional order (வரிசை): க ங ச ஞ ட ண த ந ப ம ய ர ல வ ழ ள ற ன.
 
-| Class | Meaning | Members | ISO 15919 |
-|---|---|---|---|
-| வல்லினம் (vallinam) | hard/stop | க ச ட த ப ற | k c ṭ t p ṟ |
-| மெல்லினம் (mellinam) | soft/nasal | ங ஞ ண ந ம ன | ṅ ñ ṇ n m ṉ |
-| இடையினம் (idaiyinam) | medium/approximant | ய ர ல வ ழ ள | y r l v ḻ ḷ |
+| Class | Meaning | Members |
+|---|---|---|
+| வல்லினம் (vallinam) | hard/stop | க ச ட த ப ற |
+| மெல்லினம் (mellinam) | soft/nasal | ங ஞ ண ந ம ன |
+| இடையினம் (idaiyinam) | medium/approximant | ய ர ல வ ழ ள |
+
+## The twelve vowels and their signs
+
+A vowel has **two glyph families**: an independent letter word-initially, a dependent sign after a consonant — /i/ is இ in இலை but ி in மி. Most vowel bugs come from confusing them, or from assuming memory order matches screen order: ெ ே ை render *left* of the consonant they follow; ொ ோ ௌ split around it.
+
+| Sound | Letter | Sign on க | Code point | Placement |
+|---|---|---|---|---|
+| a | அ | க (inherent) | — | — |
+| ā | ஆ | கா | U+0BBE | right |
+| i | இ | கி | U+0BBF | right |
+| ī | ஈ | கீ | U+0BC0 | right |
+| u | உ | கு | U+0BC1 | below/ligated |
+| ū | ஊ | கூ | U+0BC2 | below/ligated |
+| e | எ | கெ | U+0BC6 | **left** |
+| ē | ஏ | கே | U+0BC7 | **left** |
+| ai | ஐ | கை | U+0BC8 | **left** |
+| o | ஒ | கொ | U+0BCA | **split** |
+| ō | ஓ | கோ | U+0BCB | **split** |
+| au | ஔ | கௌ | U+0BCC | **split** |
+
+Pulli ் (U+0BCD) removes the inherent vowel. Kuril/nedil is phonemic — கடி "bite" vs காடி "vinegar" — so folding must decide whether to preserve it (`tamil-transliteration`).
 
 ## Workflow
 
-1. **Generate uyirmei rows, don't enumerate them.** For each consonant C: the mei is C + ் ; the a-row akshara is C alone; the other 11 are C + the matching vowel sign (`tamil-swaram-vowels` has the sign table). Worked row for க: க் க கா கி கீ கு கூ கெ கே கை கொ கோ கௌ. 18 × 13 + 12 + 1 = 247.
-2. **Decide up front whether "complete" includes Grantha.** Modern Tamil borrows six Grantha letters for loanwords: ஜ (U+0B9C), ஶ (U+0BB6), ஷ (U+0BB7), ஸ (U+0BB8), ஹ (U+0BB9), and the conjunct க்ஷ (க+்+ஷ); ஸ்ரீ (ஸ+்+ர+ீ) is a fixed ligature. Each Grantha consonant takes the full 13-form row too. Keyboards, fonts, and school apps that omit them can't type ஜூன் (June) or ஸ்ரீ.
-3. **Count aksharas as grapheme clusters, never code points.** க் and கா are 2 code points but 1 akshara each; use a segmenter per `tamil-text-processing`.
-4. **Collate in varisai order:** all uyir first (அ→ஔ), then aytham, then consonant rows in traditional order with each row's 13 forms ordered by vowel — `Intl.Collator('ta')`/ICU already implement this; don't sort by code point.
-5. **Include numerals and symbols in font-coverage checks:** digits ௦–௯ (U+0BE6–U+0BEF), ௰ 10, ௱ 100, ௲ 1000 (U+0BF0–U+0BF2) — rare in modern text (see `tamil-transliteration`) but expected of a complete font.
-6. **Round-trip test the generated grid:** render all 247 (+ Grantha rows), confirm no tofu or stranded signs, and that NFC normalization leaves every akshara unchanged.
+1. **Generate the uyirmei rows.** Per consonant: mei = C + ், the a-row is C alone, the other 11 are C + the sign above. க: க் க கா கி கீ கு கூ கெ கே கை கொ கோ கௌ — 18 × 13 + 12 + 1 = 247.
+2. **Decide whether "complete" includes Grantha.** ஜ ஶ ஷ ஸ ஹ and க்ஷ each take the full 13-form row; ஸ்ரீ is a ligature. Omit them and ஜூன் is untypeable.
+3. **Encode logical order.** Consonant first, sign second, even for left-side signs: கெ is க + ெ in memory; the shaper reorders. Never pre-reorder or hand-decompose a split sign — NFC-normalise.
+4. **Count aksharas as grapheme clusters, never code points** (`tamil-text-processing`): க் and கா are 2 code points, 1 akshara.
+5. **Collate in varisai order** — uyir, aytham, then consonant rows by vowel; `Intl.Collator('ta')`/ICU already do this. Never sort by code point.
+6. **Round-trip test** all 247 + Grantha rows for tofu, stranded signs and NFC stability; include ௦–௯, ௰ ௱ ௲.
 
-## Anti-patterns / common failure modes
+## Anti-patterns
 
-- **Enumerating the Unicode block as "the alphabet"** — U+0B80–U+0BFF contains signs, marks, and symbols that are not letters, and cannot contain the 216 uyirmei, which exist only as sequences.
-- **Hardcoding the 216-cell grid** — typo-prone and unverifiable; generate from 18 bases × 12 vowel forms and spot-check one row.
-- **Counting code points as letters** — reports வணக்கம் as 7 letters instead of 5; every length/limit decision inherits this bug.
-- **Omitting Grantha letters and aytham** from keyboards or coverage tests — real modern text (loanwords, names, ஸ்ரீ) becomes untypeable or unrenderable.
-- **Sorting the grid by code point** — puts mei forms and vowel rows in an order no Tamil reader recognizes; use Tamil collation.
+- **Enumerating the Unicode block as "the alphabet"** — it holds signs that are not letters, and no compounds.
+- **Counting code points as letters** — reports வணக்கம் as 7 letters instead of 5.
+- **An independent vowel after a consonant** (க + இ meaning கி) — the classic IME bug; breaks search.
 
-For the vowel signs that generate the grid columns, see `tamil-swaram-vowels`; for cluster-safe counting and slicing, `tamil-text-processing`; for romanizing the inventory, `tamil-transliteration`.
+Slicing: `tamil-text-processing`. Shaping: `tamil-localization`. Romanisation: `tamil-transliteration`. Input: `tamil-input-methods`.

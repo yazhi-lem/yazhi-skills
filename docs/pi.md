@@ -57,7 +57,7 @@ Pi advertises every skill's name and description in the system prompt and loads
 the full instructions only when the task matches. You can force a skill:
 
 ```text
-/skill:yazhi-daily-rhythm
+/skill:yazhi-ops
 /skill:yazhi-ops
 /skill:org-impactful-change
 ```
@@ -85,7 +85,7 @@ Five skills carry the contributor session, daily queue, its actions, and the wee
 | Skill | When | What it gives you |
 |---|---|---|
 | `yazhi-work-start` | Start of a person-specific session | Your Plane member, role, pillar, decision rights, task, repo, and first move |
-| `yazhi-daily-rhythm` | Start of day, or when a day goes sideways | Four blocks, three boundaries, the recovery path |
+| `yazhi-ops` | Start of day, or when a day goes sideways | Four blocks, three boundaries, the recovery path |
 | `yazhi-work-status` | Before the digest, across all repos | Dated PR/issue queue and JSON handoff |
 | `yazhi-code-action` | After the queue is reviewed | Sanitized comments and routed next actions |
 | `yazhi-ops` | Weekly review, monthly gate, or when work slips | The four loops and the escalation ladder |
@@ -98,14 +98,14 @@ confirm your person, task, repo, and first move
 /skill:yazhi-work-status
 read the queue and approve the action plan
 /skill:yazhi-code-action
-/skill:yazhi-daily-rhythm
+/skill:yazhi-ops
 set today's one outcome
 ```
 
 Then work the deep block, and at the end of the day:
 
 ```text
-/skill:yazhi-daily-rhythm
+/skill:yazhi-ops
 close the day: update status, set tomorrow's first move
 ```
 

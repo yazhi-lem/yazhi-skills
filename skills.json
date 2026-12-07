@@ -5,13 +5,13 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 134,
+  "count": 132,
   "categories": [
     {
       "id": "yazhi-org",
       "title": "Yazhi Organization",
       "path": "skills/yazhi-org",
-      "count": 15
+      "count": 14
     },
     {
       "id": "startup",
@@ -59,7 +59,7 @@
       "id": "tamil",
       "title": "Tamil",
       "path": "skills/tamil",
-      "count": 15
+      "count": 14
     },
     {
       "id": "computer-use",
@@ -116,7 +116,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 37
+      "count": 36
     },
     {
       "id": "engineering",
@@ -151,7 +151,7 @@
       "title": "Tamil",
       "map": "collections/tamil.md",
       "audience": "Anyone producing Tamil text, fonts, keyboards, or language tooling",
-      "count": 15
+      "count": 14
     },
     {
       "id": "commons",
@@ -240,18 +240,11 @@
       "description": "Use when delegating a task to one or more specialist agents or roles, or when a request spans several domains and needs routing. Helps you pick the right owner, sequence the handoffs, and avoid dispatching a read-only auditor to patch code."
     },
     {
-      "name": "yazhi-daily-rhythm",
-      "category": "yazhi-org",
-      "collection": "yazhi",
-      "path": "skills/yazhi-org/yazhi-daily-rhythm/SKILL.md",
-      "description": "Use when starting an engineering day or when a day has gone sideways and you need the hour-by-hour recovery. Gives the four blocks, three boundaries, and close checks; for weekly/monthly cadence or escalation use yazhi-ops instead."
-    },
-    {
       "name": "yazhi-ops",
       "category": "yazhi-org",
       "collection": "yazhi",
       "path": "skills/yazhi-org/yazhi-ops/SKILL.md",
-      "description": "Use when setting or running the operating cadence — the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system; for the hour-by-hour day itself use yazhi-daily-rhythm."
+      "description": "Use when setting or running the operating cadence — the engineering day, the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system: four loops, one day, and the recovery path when a block is lost."
     },
     {
       "name": "yazhi-work-start",
@@ -601,7 +594,7 @@
       "category": "tamil",
       "collection": "tamil",
       "path": "skills/tamil/tamil-aksharas/SKILL.md",
-      "description": "Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — enumerating letters for a keyboard layout, font coverage test, education app, or collation routine, or deciding what counts as \"one letter\" in Tamil. Helps you generate the 247-letter grid from its 31 base glyphs instead of hardcoding it, and avoid shipping an \"alphabet\" that misses Grantha letters, aytham, or numerals."
+      "description": "Use when you need the complete Tamil letter inventory (aksharas / அட்சரம், natively எழுத்து) — the 247-letter grid, the twelve vowels and their dependent signs, a keyboard layout, font coverage test, education app, or collation routine — or when deciding what counts as \"one letter\" in Tamil. Helps you generate the grid from its base glyphs instead of hardcoding it, encode vowels in logical order, and avoid shipping an \"alphabet\" that misses Grantha letters, aytham, or numerals."
     },
     {
       "name": "tamil-content-writing",
@@ -658,13 +651,6 @@
       "collection": "tamil",
       "path": "skills/tamil/tamil-swaram-notation/SKILL.md",
       "description": "Use when digitizing, rendering, or generating Carnatic music notation written in Tamil script — swaram lines in a paattu book, a notation editor, or a music-learning app — and you need the seven swara letters, octave dots, and duration marks to survive as searchable text instead of becoming images. Helps you encode ஸ ரி க ம ப த நி notation in Unicode without breaking the letters' own vowel signs."
-    },
-    {
-      "name": "tamil-swaram-vowels",
-      "category": "tamil",
-      "collection": "tamil",
-      "path": "skills/tamil/tamil-swaram-vowels/SKILL.md",
-      "description": "Use when handling Tamil vowels (swaram / உயிரெழுத்து) in code or content — validating input sequences, building keyboards or IMEs, debugging a vowel sign that renders on the \"wrong\" side of its consonant, or deciding whether to emit an independent vowel letter or a dependent sign. Helps you encode vowels in correct logical order and distinguish the two glyph families that write the same twelve sounds."
     },
     {
       "name": "tamil-tani-tamil",

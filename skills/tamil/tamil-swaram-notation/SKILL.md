@@ -36,4 +36,4 @@ Example line (Mayamalavagowla arohanam): `ஸ ரி க ம ப த நி ஸ�
 - **Mixing ஸ and ச for sa within one corpus** — text search for a phrase fails on half the documents; pick one and record the convention.
 - **Letting smart-quote/punctuation normalizers touch notation lines** — `,` and `;` are durations; a "typography cleanup" pass that converts or strips them corrupts rhythm.
 
-For the Grantha letters used here see `tamil-aksharas`; for why the vowel-sign structure of ரி and நி matters when attaching marks see `tamil-swaram-vowels`; for font verification see `tamil-localization`.
+For the Grantha letters used here see `tamil-aksharas`; for why the vowel-sign structure of ரி and நி matters when attaching marks see `tamil-aksharas`; for font verification see `tamil-localization`.

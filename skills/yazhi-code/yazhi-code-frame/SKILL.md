@@ -22,7 +22,7 @@ A clear frame is the fastest way to avoid rework. This skill turns an idea into 
 4. **Check related skills before designing.**  
    - If the change touches shared contracts or multiple repos, read `org-cross-repo-change`.  
    - If it adds a new capability, confirm ownership with `org-service-boundaries`.  
-   - If the work is large enough to affect the day, note it in `yazhi-daily-rhythm`.  
+   - If the work is large enough to affect the day, note it in `yazhi-ops`.  
    - Once the frame is stable, pass it to `yazhi-code-design` for the smallest technical plan.
 
 5. **Stop when the frame is shareable.**  
@@ -53,4 +53,4 @@ Related skills checked: <names or “none”>
 - **Listing every possible risk.** Only the ones that change the approach matter at this stage.
 - **Skipping the related-skill check.** A cross-repo change framed in isolation creates contract drift that `org-impactful-change` cannot fix later.
 
-Map to: `yazhi-code-design` (turns the frame into a plan), `yazhi-code-implement`, `yazhi-code-handoff`, `yazhi-code-deliver` (reaches the client), `org-healthy-code` (keeps the diff small), `org-impactful-change`, `yazhi-daily-rhythm`, `org-cross-repo-change`, `org-service-boundaries`.
+Map to: `yazhi-code-design` (turns the frame into a plan), `yazhi-code-implement`, `yazhi-code-handoff`, `yazhi-code-deliver` (reaches the client), `org-healthy-code` (keeps the diff small), `org-impactful-change`, `yazhi-ops`, `org-cross-repo-change`, `org-service-boundaries`.

@@ -12,7 +12,7 @@ The full catalog is ordered by category. This page is ordered by **who is asking
 | Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | The repo's `README.md` / `docs/README.md` |
 | Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
 | Decide values, privacy, publication chamber | [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) | `org-service-boundaries` |
-| Run the day / week / month / quarter | [`yazhi-daily-rhythm`](../skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) or [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
+| Run the day / week / month / quarter | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) or [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/yazhi-org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
 | Open or review a PR | [`org-impactful-change`](../skills/yazhi-org/org-impactful-change/SKILL.md) | `org-healthy-code`, `secure-code-review` |
 | Draft a contentful issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | `org-impactful-change` for the PR contract, `yazhi-code-handoff` for the change |
@@ -32,7 +32,7 @@ Rules of thumb: every repo map or status note is dated orientation, not the sour
 | Design a trust boundary | [`threat-modeling`](../skills/security/threat-modeling/SKILL.md) | `secure-design-patterns` for the code shape; `llm-security-review` for LLM/agent features |
 | Build an unattended agent | [`agentic-reliability`](../skills/agentic/agentic-reliability/SKILL.md) + [`agentic-security`](../skills/agentic/agentic-security/SKILL.md) | `gui-agent-design` only for screenshot/coordinate control |
 | Build LLM features | [`prompt-engineering`](../skills/ai-ml/prompt-engineering/SKILL.md), [`rag-pipeline-design`](../skills/ai-ml/rag-pipeline-design/SKILL.md), [`llm-evaluation`](../skills/ai-ml/llm-evaluation/SKILL.md), [`model-monitoring`](../skills/ai-ml/model-monitoring/SKILL.md) | Pick the stage you are in; `fine-tuning-workflow` is for training decisions |
-| Handle Tamil strings or input | [`tamil-text-processing`](../skills/tamil/tamil-text-processing/SKILL.md) for code; [`tamil-input-methods`](../skills/tamil/tamil-input-methods/SKILL.md) for keyboards; [`tamil-morphology-nlp`](../skills/tamil/tamil-morphology-nlp/SKILL.md) for search/NLP | `tamil-aksharas` / `tamil-swaram-vowels` are reference inventories, not workflows |
+| Handle Tamil strings or input | [`tamil-text-processing`](../skills/tamil/tamil-text-processing/SKILL.md) for code; [`tamil-input-methods`](../skills/tamil/tamil-input-methods/SKILL.md) for keyboards; [`tamil-morphology-nlp`](../skills/tamil/tamil-morphology-nlp/SKILL.md) for search/NLP | `tamil-aksharas` / `tamil-aksharas` are reference inventories, not workflows |
 | Deploy to a customer | [`poc-to-production`](../skills/fde/poc-to-production/SKILL.md) → [`deployment-runbook`](../skills/fde/deployment-runbook/SKILL.md) | `fde-support-escalation` / `incident-response` after go-live |
 | Work in a specific repo | Read the repo's `README.md` and `docs/README.md` | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the map |
 
@@ -127,7 +127,7 @@ In Pi, the [Yazhi extension](../extensions/yazhi/README.md) adds `/yazhi-start`,
 - **Security:** `secure-code-review` for any PR diff; `pr-loophole-review` for a suspected bypass; `codebase-vulnerability-audit` for legacy code; `security-posture-health-check` for recurring scorecards.
 - **Docs:** `technical-documentation` owns headers, placement, size, and archives; `org-doc-authoring` owns only green/blue/orange and promotion.
 - **Status:** every repo map is dated orientation; read the repo's `README.md` / `docs/README.md` first.
-- **Tamil:** reference inventories (`tamil-aksharas`, `tamil-swaram-vowels`, `tamil-numerals-symbols`) answer "what glyphs exist"; processing/writing skills answer "what should I do with them".
+- **Tamil:** reference inventories (`tamil-aksharas`, `tamil-aksharas`, `tamil-numerals-symbols`) answer "what glyphs exist"; processing/writing skills answer "what should I do with them".
 - **Issues and PRs:** `yazhi-code-writeup` owns the draft and the create step; `org-impactful-change` owns the PR body contract; `org-issue-triage` owns close/keep decisions.
 - **Session start:** `yazhi-work-start` resolves the person, Plane task, and repo; `yazhi-code-orient` maps the repo once the task is chosen.
 

@@ -8,7 +8,7 @@ Typing Tamil is not "one key per letter": 247+ letters must be produced from ~30
 ## Workflow
 
 1. **Pick the input model for the audience.** Tamil99 for users who already type Tamil (government standard, one consonant + one vowel key per akshara); phonetic/Tanglish for the large population that thinks in romanized spelling (`tamil-transliteration` owns the ambiguity handling); predictive/hybrid for mobile, layered on either.
-2. **Emit logical-order Unicode, always.** Keystrokes may arrive in any UX order, but the buffer must end up consonant → sign (see `tamil-swaram-vowels`); never insert pre-shaped visual-order sequences.
+2. **Emit logical-order Unicode, always.** Keystrokes may arrive in any UX order, but the buffer must end up consonant → sign (see `tamil-aksharas`); never insert pre-shaped visual-order sequences.
 3. **Implement vowel-key context sensitivity.** The same vowel key produces the independent letter (இ) at a word/syllable start and the dependent sign (ி) after a consonant. This one rule is the core of Tamil99: க key then இ key yields கி, not கஇ.
 4. **Implement auto-pulli correctly (Tamil99 rule).** Two consonant keys in a row insert ் between them automatically — typing க க yields க்க (the first becomes mei). Provide the documented escape for genuine consonant-consonant-without-pulli sequences, and *don't* apply auto-pulli in phonetic mode, where "ka" already resolves the vowel.
 5. **Decide backspace granularity deliberately and consistently:** delete one code point (lets users fix a wrong vowel sign without retyping the consonant — the common convention) or one whole grapheme cluster (simpler mental model, matches selection behavior). Mixing the two across text fields in one product is the bug users report most.
@@ -34,4 +34,4 @@ Typing Tamil is not "one key per letter": 247+ letters must be produced from ~30
 - **Committing invalid intermediate states to the text field** instead of holding them in a composition buffer — autocomplete, spell-check, and undo all record the garbage states.
 - **Testing only with கா-style right-side vowels** — left-side (கெ) and split (கொ) signs exercise the reordering logic where composition bugs actually live.
 
-For the sign inventory and ordering rules see `tamil-swaram-vowels`; for the full letter grid a layout must reach see `tamil-aksharas`; for Tanglish→Tamil candidate ranking see `tamil-transliteration`.
+For the sign inventory and ordering rules see `tamil-aksharas`; for the full letter grid a layout must reach see `tamil-aksharas`; for Tanglish→Tamil candidate ranking see `tamil-transliteration`.

@@ -7,7 +7,7 @@ For anyone producing or processing Tamil text, fonts, keyboards, or language too
 | Task | Skills |
 |---|---|
 | The complete letter inventory (247 aksharas) | [`tamil-aksharas`](../skills/tamil/tamil-aksharas/SKILL.md) |
-| Vowels and dependent signs in code | [`tamil-swaram-vowels`](../skills/tamil/tamil-swaram-vowels/SKILL.md) |
+| Vowels and dependent signs in code | [`tamil-aksharas`](../skills/tamil/tamil-aksharas/SKILL.md) |
 | Truncate, sort, index, or regex-match Tamil strings | [`tamil-text-processing`](../skills/tamil/tamil-text-processing/SKILL.md) |
 | Tamil ↔ Latin romanization | [`tamil-transliteration`](../skills/tamil/tamil-transliteration/SKILL.md) |
 | Convert Bamini/TSCII/TAB legacy text | [`tamil-legacy-encodings`](../skills/tamil/tamil-legacy-encodings/SKILL.md) |

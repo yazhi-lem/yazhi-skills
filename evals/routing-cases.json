@@ -30,7 +30,7 @@
       "collection": "yazhi",
       "prompt": "It's Monday - what is this week's review and release cadence?",
       "expect": "yazhi-ops",
-      "alternates": ["yazhi-daily-rhythm"]
+      "alternates": ["yazhi-ops"]
     },
     {
       "collection": "yazhi",
@@ -180,7 +180,7 @@
       "collection": "tamil",
       "prompt": "Truncating a Tamil string cuts a vowel sign in half",
       "expect": "tamil-text-processing",
-      "alternates": ["tamil-swaram-vowels"]
+      "alternates": ["tamil-aksharas"]
     },
     {
       "collection": "tamil",
@@ -204,7 +204,7 @@
       "collection": "tamil",
       "prompt": "Encode swaram notation for a paattu book",
       "expect": "tamil-swaram-notation",
-      "alternates": ["tamil-swaram-vowels"]
+      "alternates": ["tamil-aksharas"]
     },
     {
       "collection": "tamil",

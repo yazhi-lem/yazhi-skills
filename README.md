@@ -45,7 +45,7 @@ Or add the checkout to `~/.pi/agent/settings.json` (or `.pi/settings.json`):
 { "skills": ["<path-to-yazhi-skills>/skills"] }
 ```
 
-Pi advertises each skill's name and description at startup and loads the body only when the task matches; force one with `/skill:yazhi-daily-rhythm`. Restart `pi` or run `/reload` after installing. Full details in [`docs/pi.md`](docs/pi.md).
+Pi advertises each skill's name and description at startup and loads the body only when the task matches; force one with `/skill:yazhi-ops`. Restart `pi` or run `/reload` after installing. Full details in [`docs/pi.md`](docs/pi.md).
 
 ### Any tool that reads a skills directory
 
@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (134 skills)
+## Catalog (132 skills)
 
 ### Agentic (agentic)
 
@@ -140,7 +140,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-impactful-change`](skills/yazhi-org/org-impactful-change/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
 | [`org-release`](skills/yazhi-org/org-release/SKILL.md) | Releasing under எண்ணித் துணிக: runbook, rollback, safety and data-residency gates |
 | [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the escalation ladder |
-| [`yazhi-daily-rhythm`](skills/yazhi-org/yazhi-daily-rhythm/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
+| [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
 | [`yazhi-work-status`](skills/yazhi-org/yazhi-work-status/SKILL.md) | Daily read-only queue across all repos: light PR/issue review on relevance, quality, testing, readability, and size |
 | [`org-repo-audit`](skills/yazhi-org/org-repo-audit/SKILL.md) | Report-only audits of stale, duplicate, or unhealthy docs and task artifacts across repos |
 | [`org-issue-triage`](skills/yazhi-org/org-issue-triage/SKILL.md) | Validating open issues and PRs after a strategy reset without discarding contributor work |
@@ -219,7 +219,7 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`tamil-transliteration`](skills/tamil/tamil-transliteration/SKILL.md) | Converting between Tamil script and Latin/"Tanglish" romanization |
 | [`tamil-localization`](skills/tamil/tamil-localization/SKILL.md) | Adapting UI text, layout, fonts, and formatting for Tamil-speaking users |
 | [`tamil-content-writing`](skills/tamil/tamil-content-writing/SKILL.md) | Writing natural, idiomatic Tamil copy instead of literal translation |
-| [`tamil-swaram-vowels`](skills/tamil/tamil-swaram-vowels/SKILL.md) | The 12 vowels (swaram/உயிரெழுத்து): independent glyphs, dependent signs, and encoding order |
+| [`tamil-aksharas`](skills/tamil/tamil-aksharas/SKILL.md) | The 12 vowels (swaram/உயிரெழுத்து): independent glyphs, dependent signs, and encoding order |
 | [`tamil-aksharas`](skills/tamil/tamil-aksharas/SKILL.md) | The full 247-letter inventory: uyir, mei, uyirmei, aytham, Grantha, and numerals |
 | [`tamil-numerals-symbols`](skills/tamil/tamil-numerals-symbols/SKILL.md) | Native numerals (௦–௲) and clerical symbols: when to use them and how they compose |
 | [`tamil-legacy-encodings`](skills/tamil/tamil-legacy-encodings/SKILL.md) | Detecting and migrating TSCII/TAB/Bamini-era text to Unicode without corruption |
@@ -343,6 +343,14 @@ A thin [Pi extension](extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-p
 
 ### Retired skills
 
+| Retired | Folded into | Why |
+|---|---|---|
+| five per-repo status snapshots, `yazhi-org-status` | `yazhi-code-orient`, `yazhi-work-start` | 2026-11-28: repo state lives in each repo's `README.md` / `docs/README.md` |
+| `yazhi-daily-rhythm` | `yazhi-ops` | the day was the only part of the cadence in a second file; a skipped block and a skipped loop are the same question |
+| `tamil-swaram-vowels` | `tamil-aksharas` | the vowel signs are the columns of the letter grid; split, each file pointed at the other for the half that mattered |
+| `styleguide-status` | `tools/google-style-adoption` | the stable rule already lives there; the sync date lives in the style guide |
+
+Do not recreate a retired skill: add its content to the owner and a row here.
 The five per-repo status snapshots and `yazhi-org-status` were retired on 2026-11-28. Repo state lives in each repo's `README.md` / `docs/README.md`; use `yazhi-code-orient` for a repo map and `yazhi-work-start` for the person-specific task brief. Do not recreate per-repo status snapshots.
 
 ## Contributing
