@@ -17,6 +17,7 @@ Documentation index for the yazhi-skills repository.
 | [`../evals/`](../evals/) | Routing golden set, ratchet baseline, and generated scorecard |
 | [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) | Hard review: duplicate triggers, stale facts, consistency debt, consolidation plan |
 | [`pi.md`](./pi.md) | Installing and invoking the skills in the Pi coding agent |
+| [`../.codex-plugin/`](../.codex-plugin/) | Codex, Cursor and `.agents` manifests — one skills tree, one manifest per host |
 | [`../extensions/yazhi/README.md`](../extensions/yazhi/README.md) | Yazhi Pi extension: `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, `/yazhi-change`, and safety gates |
 | [`pi-harness-lessons.md`](./pi-harness-lessons.md) | What the Pi harness does and how `yazhi-code` adopts its skill/session/checkpoint patterns |
 | [`../brand-voice-reference.md`](../brand-voice-reference.md) | Brand tone-of-voice reference |

@@ -49,6 +49,8 @@ Pi advertises each skill's name and description at startup and loads the body on
 
 ### Any tool that reads a skills directory
 
+One `skills/` tree, a manifest per host: `.claude-plugin/` (Claude Code), `.codex-plugin/`, `.cursor-plugin/` and `.agents/plugins/` all point at the same directory and carry the same version, so a host that reads any of those formats finds the catalog without a second copy.
+
 `install.sh` flattens the category tree into one directory of `<skill-name>/SKILL.md`, which is what Claude Desktop, `~/.claude/skills`, `~/.pi/agent/skills`, and most third-party agents expect:
 
 ```bash

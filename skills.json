@@ -529,7 +529,7 @@
       "category": "ai-ml",
       "collection": "engineering",
       "path": "skills/ai-ml/prompt-engineering/SKILL.md",
-      "description": "Use when writing or iterating on prompts for an LLM feature and outputs are inconsistent, ignoring instructions, or vulnerable to user-supplied text overriding your intent. Helps you structure, version, and systematically iterate on prompts instead of hand-tweaking wording until it feels right."
+      "description": "Use when writing or revising a system prompt for a Yazhi product surface — a bubble, an agent, a router, a kid-facing reply — and outputs are inconsistent, ignore the instruction, switch language, or cost more context than the tier can pay. Helps you bind each prompt to the four harness seams that already own language, result shape, evidence and drift, and to the budget the tier actually has."
     },
     {
       "name": "rag-pipeline-design",

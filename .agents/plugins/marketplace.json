@@ -1,0 +1,20 @@
+{
+  "name": "yazhi-skills",
+  "interface": {
+    "displayName": "Yazhi Skills"
+  },
+  "plugins": [
+    {
+      "name": "yazhi-skills",
+      "source": {
+        "source": "url",
+        "url": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
