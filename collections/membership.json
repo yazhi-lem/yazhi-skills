@@ -63,6 +63,7 @@
         "customer-discovery",
         "data-residency-compliance",
         "deployment-runbook",
+        "yazhi-local-stack",
         "desktop-workflow-automation",
         "enterprise-integration",
         "environment-security-hardening",
@@ -91,6 +92,7 @@
         "technical-documentation",
         "threat-modeling",
         "yazhi-git",
+        "yazhi-repo-sweep",
         "yazhi-git-commit",
         "yazhi-git-pr"
       ]
