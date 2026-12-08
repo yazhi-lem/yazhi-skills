@@ -1,0 +1,25 @@
+{
+  "name": "yazhi-skills",
+  "displayName": "Yazhi Skills",
+  "description": "143 curated Agent Skills: the yazhi-code engineering pipeline, visual design, security, sovereign and airgapped AI, Tamil language and script, and life skills for a 12-year-old.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yazhi-lem",
+    "url": "https://github.com/yazhi-lem"
+  },
+  "homepage": "https://github.com/yazhi-lem/yazhi-skills#readme",
+  "repository": "https://github.com/yazhi-lem/yazhi-skills",
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "skills",
+    "tamil",
+    "indic",
+    "sovereign-ai",
+    "security",
+    "design",
+    "yazhi-code",
+    "life-skills",
+    "airgapped"
+  ],
+  "skills": "./skills/"
+}
