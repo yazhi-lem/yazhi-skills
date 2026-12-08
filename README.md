@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (136 skills)
+## Catalog (141 skills)
 
 ### Agentic (agentic)
 
@@ -248,6 +248,18 @@ Safe branch, commit and review workflow for agents: isolated worktrees, conventi
 | [`yazhi-git`](skills/git/yazhi-git/SKILL.md) | Branch/worktree isolation, rebasing, conflict resolution, merge cleanup |
 | [`yazhi-git-commit`](skills/git/yazhi-git-commit/SKILL.md) | Staging only the intended change, conventional commits, secret checks |
 | [`yazhi-git-pr`](skills/git/yazhi-git-pr/SKILL.md) | PR body and evidence, review loop, BLOCK closure, clean merge checklist |
+
+### Yazhi Growth (yazhi-growth)
+
+How Yazhi wins and keeps Indian users without abandoning sovereign, Tamil-native, local-first defaults.
+
+| Skill | Covers |
+| --- | --- |
+| [`yazhi-growth-india-entry`](skills/yazhi-growth/yazhi-growth-india-entry/SKILL.md) | Choosing the first district, institution or segment to enter |
+| [`yazhi-growth-adoption`](skills/yazhi-growth/yazhi-growth-adoption/SKILL.md) | First run to habit on a low-end shared Android with metered data |
+| [`yazhi-growth-possession`](skills/yazhi-growth/yazhi-growth-possession/SKILL.md) | Community custodianship, local networks, data locality and a real exit |
+| [`yazhi-growth-reach-loops`](skills/yazhi-growth/yazhi-growth-reach-loops/SKILL.md) | WhatsApp/offline referral, local creators and honest loop measurement |
+| [`yazhi-growth-market-share`](skills/yazhi-growth/yazhi-growth-market-share/SKILL.md) | Durable share vs vanity installs, incumbents, churn, pricing evidence |
 
 ### Tools (tools)
 

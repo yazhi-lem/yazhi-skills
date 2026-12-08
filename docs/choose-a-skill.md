@@ -53,6 +53,11 @@ Use these for internal company decisions — strategy, pricing, hiring, market e
 | Judge a study, benchmark, or “studies show” claim | [`startup-evidence`](../skills/startup/startup-evidence/SKILL.md) | `technical-documentation` |
 
 Company work enters the pipeline at `startup-opportunity` or `startup-business-model`, then hands to `yazhi-code-frame` when a decision becomes code. Do not load all nine pillars; pick the one that matches the decision.
+| Choose the first Indian beachhead | [`yazhi-growth-india-entry`](../skills/yazhi-growth/yazhi-growth-india-entry/SKILL.md) | `startup-opportunity`, `startup-business-model` |
+| Turn a first run into a habit | [`yazhi-growth-adoption`](../skills/yazhi-growth/yazhi-growth-adoption/SKILL.md) | [`yazhi-growth-possession`](../skills/yazhi-growth/yazhi-growth-possession/SKILL.md) |
+| Make users and communities own it | [`yazhi-growth-possession`](../skills/yazhi-growth/yazhi-growth-possession/SKILL.md) | `data-residency-compliance`, `org-ethos` |
+| Design a word-of-mouth or WhatsApp loop | [`yazhi-growth-reach-loops`](../skills/yazhi-growth/yazhi-growth-reach-loops/SKILL.md) | [`yazhi-growth-market-share`](../skills/yazhi-growth/yazhi-growth-market-share/SKILL.md) |
+| Read or defend share honestly | [`yazhi-growth-market-share`](../skills/yazhi-growth/yazhi-growth-market-share/SKILL.md) | `pricing-strategy`, `startup-business-model` |
 
 ## Designers and content people
 

@@ -192,6 +192,19 @@
         "study-and-memory",
         "time-and-planning"
       ]
+    },
+    "growth": {
+      "title": "Yazhi Growth",
+      "map": "collections/growth.md",
+      "audience": "Founders, growth leads, and market owners working in India",
+      "failure_cost": "Growth that trades away sovereignty, language quality or user ownership.",
+      "skills": [
+        "yazhi-growth-india-entry",
+        "yazhi-growth-adoption",
+        "yazhi-growth-possession",
+        "yazhi-growth-reach-loops",
+        "yazhi-growth-market-share"
+      ]
     }
   }
 }

@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 136,
+  "count": 141,
   "categories": [
     {
       "id": "yazhi-org",
@@ -110,6 +110,12 @@
       "count": 3
     },
     {
+      "id": "yazhi-growth",
+      "title": "Yazhi Growth",
+      "path": "skills/yazhi-growth",
+      "count": 5
+    },
+    {
       "id": "indic",
       "title": "Indic & Multicultural",
       "path": "skills/indic",
@@ -165,6 +171,13 @@
       "map": "collections/commons.md",
       "audience": "Families, learners, and everyday users, often children",
       "count": 14
+    },
+    {
+      "id": "growth",
+      "title": "Yazhi Growth",
+      "map": "collections/growth.md",
+      "audience": "Founders, growth leads, and market owners working in India",
+      "count": 5
     }
   ],
   "skills": [
@@ -1084,6 +1097,41 @@
       "collection": "yazhi",
       "path": "skills/yazhi-purpose/yazhi-review/SKILL.md",
       "description": "Use when reviewing a change before merge or release and you need one verdict across security, code, and Tamil language, plus sovereign/native/open evidence. Helps you route each axis to its owning skill and return a single pass/fail note, then publish it as a PR comment per `yazhi-pr-comment`; early feature-fit belongs to yazhi-purpose-gate."
+    },
+    {
+      "name": "yazhi-growth-adoption",
+      "category": "yazhi-growth",
+      "collection": "growth",
+      "path": "skills/yazhi-growth/yazhi-growth-adoption/SKILL.md",
+      "description": "Use when turning a first run into a habit on a low-end shared Android phone with metered data and a vernacular first-run. Reduces time-to-value instead of adding features; retention economics stay with startup-business-model."
+    },
+    {
+      "name": "yazhi-growth-india-entry",
+      "category": "yazhi-growth",
+      "collection": "growth",
+      "path": "skills/yazhi-growth/yazhi-growth-india-entry/SKILL.md",
+      "description": "Use when choosing the first Indian segment, district, school or institution to enter. Picks a beachhead that fits the product's language readiness, price-to-wallet and sovereign defaults; the market sizing and business-model theory stay with startup-opportunity and startup-business-model."
+    },
+    {
+      "name": "yazhi-growth-market-share",
+      "category": "yazhi-growth",
+      "collection": "growth",
+      "path": "skills/yazhi-growth/yazhi-growth-market-share/SKILL.md",
+      "description": "Use when reading or defending share in a price-sensitive Indian market. Separates durable share from vanity installs, compares incumbents honestly and measures churn on shared devices; pricing mechanics stay with pricing-strategy."
+    },
+    {
+      "name": "yazhi-growth-possession",
+      "category": "yazhi-growth",
+      "collection": "growth",
+      "path": "skills/yazhi-growth/yazhi-growth-possession/SKILL.md",
+      "description": "Use when users should treat the product as theirs — through community custodianship, local networks, data locality and a real exit. Turns trust into ownership; data-residency-compliance and org-ethos own the legal and ethical boundaries."
+    },
+    {
+      "name": "yazhi-growth-reach-loops",
+      "category": "yazhi-growth",
+      "collection": "growth",
+      "path": "skills/yazhi-growth/yazhi-growth-reach-loops/SKILL.md",
+      "description": "Use when word-of-mouth, WhatsApp or offline referral is the growth channel. Designs honest loops through local creators and institutions; channel economics stay with gtm-demand-generation and channel-and-partnerships."
     },
     {
       "name": "indic-cultural-context",

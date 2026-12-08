@@ -34,6 +34,7 @@ CATEGORY_TITLES: Dict[str, str] = {
     "design": "Design",
     "yazhi-code": "Yazhi Code",
     "yazhi-purpose": "Yazhi Purpose",
+    "yazhi-growth": "Yazhi Growth",
     "indic": "Indic & Multicultural",
 }
 
