@@ -12,6 +12,7 @@ Documentation index for the yazhi-skills repository.
 | [`../collections/README.md`](../collections/README.md) | Human-facing split of the catalog by audience/domain |
 | [`skill-efficiency.md`](./skill-efficiency.md) | Conciseness, routing, and status-claim rules for skills |
 | [`skills-evaluation-plan.md`](./skills-evaluation-plan.md) | The four evaluation tiers, per-collection rubrics, gates, and cadence |
+| [`skills-certification.md`](./skills-certification.md) | Certification levels, evidence, registry shape and expiry rules |
 | [`skills-organization-plan.md`](./skills-organization-plan.md) | The six-phase programme: budget, triggers, balance, behavior, outcome |
 | [`../evals/`](../evals/) | Routing golden set, ratchet baseline, and generated scorecard |
 | [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) | Hard review: duplicate triggers, stale facts, consistency debt, consolidation plan |

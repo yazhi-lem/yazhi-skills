@@ -1,0 +1,57 @@
+{
+  "note": "Human-maintained. One entry per skill above draft. Hash the raw SKILL.md; a change invalidates the claim.",
+  "skills": [
+    {
+      "name": "yazhi-pr-comment",
+      "path": "skills/yazhi-purpose/yazhi-pr-comment/SKILL.md",
+      "level": "verified",
+      "content_sha256": "e965c23290d2ace3f2bc0d2992b75d2a48bf8964be345da689b77f409ecebb62",
+      "certified_at": "2026-12-09",
+      "expires_at": "2027-06-07",
+      "reviewer": "valav-lem",
+      "evidence": [
+        "skills/yazhi-purpose/yazhi-pr-comment/SKILL.md",
+        "docs/skills-evaluation-plan.md"
+      ]
+    },
+    {
+      "name": "secure-code-review",
+      "path": "skills/security/secure-code-review/SKILL.md",
+      "level": "verified",
+      "content_sha256": "66b963a8f69e760829e4c54bc33500f0c7d81f23f1b7391aad2c9114aafd80c0",
+      "certified_at": "2026-12-09",
+      "expires_at": "2027-06-07",
+      "reviewer": "valav-lem",
+      "evidence": [
+        "skills/security/secure-code-review/SKILL.md",
+        "docs/skills-evaluation-plan.md"
+      ]
+    },
+    {
+      "name": "org-release",
+      "path": "skills/yazhi-org/org-release/SKILL.md",
+      "level": "verified",
+      "content_sha256": "3456420c90c43ca26c65a8553808118691d77debd2e4923d5681a9ddd6b543d9",
+      "certified_at": "2026-12-09",
+      "expires_at": "2027-06-07",
+      "reviewer": "valav-lem",
+      "evidence": [
+        "skills/yazhi-org/org-release/SKILL.md",
+        "docs/skills-evaluation-plan.md"
+      ]
+    },
+    {
+      "name": "yazhi-review",
+      "path": "skills/yazhi-purpose/yazhi-review/SKILL.md",
+      "level": "verified",
+      "content_sha256": "0a505dec6f13234151f59fd82a951bbf9a27fdbfddd3988dfacb39c7de30846a",
+      "certified_at": "2026-12-09",
+      "expires_at": "2027-06-07",
+      "reviewer": "valav-lem",
+      "evidence": [
+        "skills/yazhi-purpose/yazhi-review/SKILL.md",
+        "docs/skills-evaluation-plan.md"
+      ]
+    }
+  ]
+}
