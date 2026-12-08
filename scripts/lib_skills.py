@@ -17,6 +17,7 @@ SKILLS_ROOT = REPO_ROOT / "skills"
 # Category id -> human-readable title used in README headings and skills.json.
 CATEGORY_TITLES: Dict[str, str] = {
     "yazhi-org": "Yazhi Organization",
+    "git": "Git",
     "startup": "Startup & Company",
     "agentic": "Agentic",
     "repos": "Repositories",
