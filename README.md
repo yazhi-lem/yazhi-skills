@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (132 skills)
+## Catalog (133 skills)
 
 ### Agentic (agentic)
 
@@ -326,6 +326,7 @@ Purpose fit and the merge-time verdict: sovereign defaults, Tamil-native craft, 
 | --- | --- |
 | [`yazhi-purpose-gate`](skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) | Proving a proposed feature is sovereign, Tamil-native, and open by default before framing |
 | [`yazhi-review`](skills/yazhi-purpose/yazhi-review/SKILL.md) | One pre-merge verdict across security, code, and language with purpose evidence |
+| [`yazhi-pr-comment`](skills/yazhi-purpose/yazhi-pr-comment/SKILL.md) | Turning a verdict into the PR comment: what a green board misses, and the Tanglish shape |
 
 ### Indic & Multicultural (indic)
 
