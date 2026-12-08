@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (141 skills)
+## Catalog (143 skills)
 
 ### Agentic (agentic)
 
@@ -148,6 +148,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-plan-reset-recovery`](skills/yazhi-org/org-plan-reset-recovery/SKILL.md) | Checking source authority when an old roadmap or dated issue resurfaces |
 | [`org-service-boundaries`](skills/yazhi-org/org-service-boundaries/SKILL.md) | Deciding which repo owns a new capability under the no-weights/local-first rules |
 | [`yazhi-agency`](skills/yazhi-org/yazhi-agency/SKILL.md) | Routing work across eighteen roles: code bench, Tamil history bench, owner, dispatch mode, handoff contract, verification |
+| [`yazhi-local-stack`](skills/yazhi-org/yazhi-local-stack/SKILL.md) | What this box is hosting: unit, state, last log line, and the one command that restarts it |
 
 ### Startup & Company (startup)
 
@@ -248,6 +249,7 @@ Safe branch, commit and review workflow for agents: isolated worktrees, conventi
 | [`yazhi-git`](skills/git/yazhi-git/SKILL.md) | Branch/worktree isolation, rebasing, conflict resolution, merge cleanup |
 | [`yazhi-git-commit`](skills/git/yazhi-git-commit/SKILL.md) | Staging only the intended change, conventional commits, secret checks |
 | [`yazhi-git-pr`](skills/git/yazhi-git-pr/SKILL.md) | PR body and evidence, review loop, BLOCK closure, clean merge checklist |
+| [`yazhi-repo-sweep`](skills/git/yazhi-repo-sweep/SKILL.md) | Cross-repo delta sweep: dirty trees, unpushed commits, merged branches, stale worktrees |
 
 ### Yazhi Growth (yazhi-growth)
 
