@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 132,
+  "count": 133,
   "categories": [
     {
       "id": "yazhi-org",
@@ -101,7 +101,7 @@
       "id": "yazhi-purpose",
       "title": "Yazhi Purpose",
       "path": "skills/yazhi-purpose",
-      "count": 2
+      "count": 3
     },
     {
       "id": "indic",
@@ -116,7 +116,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 36
+      "count": 37
     },
     {
       "id": "engineering",
@@ -1038,6 +1038,13 @@
       "description": "Use when drafting or creating a GitHub issue or change (pull request, doc edit, config) for any repository, including from Pi via `/yazhi-issue` or `/yazhi-change`. Helps you write a contentful, evidence-backed body with acceptance criteria, scope, test plan, and honest status; the PR body contract stays with `org-impactful-change`."
     },
     {
+      "name": "yazhi-pr-comment",
+      "category": "yazhi-purpose",
+      "collection": "yazhi",
+      "path": "skills/yazhi-purpose/yazhi-pr-comment/SKILL.md",
+      "description": "Use when a review verdict has to become a comment on a pull request — after `yazhi-review` has run, or when a stack of PRs is waiting and you need to know what a green board is not proving. Helps you check the gates CI silently skips and publish one short Tanglish comment the author can act on, instead of an essay nobody finishes."
+    },
+    {
       "name": "yazhi-purpose-gate",
       "category": "yazhi-purpose",
       "collection": "yazhi",
@@ -1049,7 +1056,7 @@
       "category": "yazhi-purpose",
       "collection": "yazhi",
       "path": "skills/yazhi-purpose/yazhi-review/SKILL.md",
-      "description": "Use when reviewing a change before merge or release and you need one verdict across security, code, and Tamil language, plus sovereign/native/open evidence. Helps you route each axis to its owning skill and return a single pass/fail note; early feature-fit belongs to yazhi-purpose-gate."
+      "description": "Use when reviewing a change before merge or release and you need one verdict across security, code, and Tamil language, plus sovereign/native/open evidence. Helps you route each axis to its owning skill and return a single pass/fail note, then publish it as a PR comment per `yazhi-pr-comment`; early feature-fit belongs to yazhi-purpose-gate."
     },
     {
       "name": "indic-cultural-context",
