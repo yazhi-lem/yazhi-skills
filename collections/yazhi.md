@@ -15,6 +15,7 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Prove code behavior with tests | [`yazhi-code-test`](../skills/yazhi-code/yazhi-code-test/SKILL.md) |
 | Prove the coding agent still works after a change | [`yazhi-code-eval`](../skills/yazhi-code/yazhi-code-eval/SKILL.md) |
 | Final verdict before merge | [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) |
+| Put the verdict on the pull request | [`yazhi-pr-comment`](../skills/yazhi-purpose/yazhi-pr-comment/SKILL.md) |
 | Run the organization cadence | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) |
 | Daily PR/issue status | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) → [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Draft an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) |

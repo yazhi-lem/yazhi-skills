@@ -116,7 +116,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 36
+      "count": 37
     },
     {
       "id": "engineering",
@@ -1040,7 +1040,7 @@
     {
       "name": "yazhi-pr-comment",
       "category": "yazhi-purpose",
-      "collection": null,
+      "collection": "yazhi",
       "path": "skills/yazhi-purpose/yazhi-pr-comment/SKILL.md",
       "description": "Use when a review verdict has to become a comment on a pull request — after `yazhi-review` has run, or when a stack of PRs is waiting and you need to know what a green board is not proving. Helps you check the gates CI silently skips and publish one short Tanglish comment the author can act on, instead of an essay nobody finishes."
     },
