@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "name": "yazhi-skills",
+  "displayName": "Yazhi Skills",
+  "version": "1.0.0",
+  "description": "143 curated Agent Skills: the engineering pipeline, visual design, security, sovereign and airgapped AI, Tamil language and script, and life skills for a 12-year-old.",
+  "compat": {
+    "source": "native",
+    "manifestDir": ".muse-plugin"
+  },
+  "capabilities": {
+    "skills": [
+      {
+        "id": "org-cross-repo-change"
+      },
+      {
+        "id": "org-doc-authoring"
+      },
+      {
+        "id": "org-ethos"
+      },
+      {
+        "id": "org-healthy-code"
+      },
+      {
+        "id": "org-impactful-change"
+      },
+      {
+        "id": "org-issue-triage"
+      },
+      {
+        "id": "org-plan-reset-recovery"
+      },
+      {
+        "id": "org-release"
+      },
+      {
+        "id": "org-repo-audit"
+      },
+      {
+        "id": "org-service-boundaries"
+      },
+      {
+        "id": "yazhi-agency"
+      },
+      {
+        "id": "yazhi-local-stack"
+      },
+      {
+        "id": "yazhi-ops"
+      },
+      {
+        "id": "yazhi-work-start"
+      },
+      {
+        "id": "yazhi-work-status"
+      },
+      {
+        "id": "yazhi-git"
+      },
+      {
+        "id": "yazhi-git-commit"
+      },
+      {
+        "id": "yazhi-git-pr"
+      },
+      {
+        "id": "yazhi-repo-sweep"
+      },
+      {
+        "id": "startup-bricolage"
+      },
+      {
+        "id": "startup-business-model"
+      },
+      {
+        "id": "startup-ecosystem"
+      },
+      {
+        "id": "startup-effectuation"
+      },
+      {
+        "id": "startup-evidence"
+      },
+      {
+        "id": "startup-firm-drivers"
+      },
+      {
+        "id": "startup-lean-learning"
+      },
+      {
+        "id": "startup-opportunity"
+      },
+      {
+        "id": "startup-resource-advantage"
+      },
+      {
+        "id": "agent-platform-hardening"
+      },
+      {
+        "id": "agentic-reliability"
+      },
+      {
+        "id": "agentic-security"
+      },
+      {
+        "id": "harness-language-contract"
+      },
+      {
+        "id": "channel-and-partnerships"
+      },
+      {
+        "id": "gtm-customer-references"
+      },
+      {
+        "id": "gtm-demand-generation"
+      },
+      {
+        "id": "launch-planning"
+      },
+      {
+        "id": "positioning-and-messaging"
+      },
+      {
+        "id": "pricing-strategy"
+      },
+      {
+        "id": "sales-enablement"
+      },
+      {
+        "id": "customer-discovery"
+      },
+      {
+        "id": "deployment-runbook"
+      },
+      {
+        "id": "enterprise-integration"
+      },
+      {
+        "id": "fde-data-migration"
+      },
+      {
+        "id": "fde-support-escalation"
+      },
+      {
+        "id": "poc-to-production"
+      },
+      {
+        "id": "stakeholder-reporting"
+      },
+      {
+        "id": "fine-tuning-workflow"
+      },
+      {
+        "id": "llm-evaluation"
+      },
+      {
+        "id": "model-monitoring"
+      },
+      {
+        "id": "prompt-engineering"
+      },
+      {
+        "id": "rag-pipeline-design"
+      },
+      {
+        "id": "airgapped-llm-deployment"
+      },
+      {
+        "id": "data-residency-compliance"
+      },
+      {
+        "id": "open-model-selection"
+      },
+      {
+        "id": "sovereign-cloud-architecture"
+      },
+      {
+        "id": "codebase-vulnerability-audit"
+      },
+      {
+        "id": "environment-security-hardening"
+      },
+      {
+        "id": "incident-response"
+      },
+      {
+        "id": "llm-security-review"
+      },
+      {
+        "id": "pr-loophole-review"
+      },
+      {
+        "id": "secrets-management"
+      },
+      {
+        "id": "secure-code-review"
+      },
+      {
+        "id": "secure-design-patterns"
+      },
+      {
+        "id": "security-posture-health-check"
+      },
+      {
+        "id": "threat-modeling"
+      },
+      {
+        "id": "tamil-agent-voice"
+      },
+      {
+        "id": "tamil-aksharas"
+      },
+      {
+        "id": "tamil-content-writing"
+      },
+      {
+        "id": "tamil-input-methods"
+      },
+      {
+        "id": "tamil-legacy-encodings"
+      },
+      {
+        "id": "tamil-localization"
+      },
+      {
+        "id": "tamil-morphology-nlp"
+      },
+      {
+        "id": "tamil-numerals-symbols"
+      },
+      {
+        "id": "tamil-purity-scoring"
+      },
+      {
+        "id": "tamil-swaram-notation"
+      },
+      {
+        "id": "tamil-tani-tamil"
+      },
+      {
+        "id": "tamil-technical-terms"
+      },
+      {
+        "id": "tamil-text-processing"
+      },
+      {
+        "id": "tamil-transliteration"
+      },
+      {
+        "id": "browser-automation"
+      },
+      {
+        "id": "desktop-workflow-automation"
+      },
+      {
+        "id": "gui-agent-design"
+      },
+      {
+        "id": "api-design"
+      },
+      {
+        "id": "cli-tool-design"
+      },
+      {
+        "id": "google-style-adoption"
+      },
+      {
+        "id": "mcp-server-development"
+      },
+      {
+        "id": "skill-authoring"
+      },
+      {
+        "id": "technical-documentation"
+      },
+      {
+        "id": "age-appropriate-explaining"
+      },
+      {
+        "id": "feelings-and-friendship"
+      },
+      {
+        "id": "first-aid-and-emergencies"
+      },
+      {
+        "id": "first-coding-steps"
+      },
+      {
+        "id": "healthy-habits"
+      },
+      {
+        "id": "homework-coaching"
+      },
+      {
+        "id": "kitchen-and-home-basics"
+      },
+      {
+        "id": "money-basics"
+      },
+      {
+        "id": "online-safety"
+      },
+      {
+        "id": "science-projects"
+      },
+      {
+        "id": "speaking-and-presenting"
+      },
+      {
+        "id": "spotting-misinformation"
+      },
+      {
+        "id": "study-and-memory"
+      },
+      {
+        "id": "time-and-planning"
+      },
+      {
+        "id": "content-quality-review"
+      },
+      {
+        "id": "content-repurposing"
+      },
+      {
+        "id": "hashtag-and-platform-strategy"
+      },
+      {
+        "id": "reel-script-generation"
+      },
+      {
+        "id": "social-caption-writing"
+      },
+      {
+        "id": "social-content-master"
+      },
+      {
+        "id": "tamil-social-content"
+      },
+      {
+        "id": "tone-of-voice-application"
+      },
+      {
+        "id": "visual-design"
+      },
+      {
+        "id": "code-architect"
+      },
+      {
+        "id": "code-designer"
+      },
+      {
+        "id": "yazhi-code-action"
+      },
+      {
+        "id": "yazhi-code-debug"
+      },
+      {
+        "id": "yazhi-code-deliver"
+      },
+      {
+        "id": "yazhi-code-design"
+      },
+      {
+        "id": "yazhi-code-eval"
+      },
+      {
+        "id": "yazhi-code-frame"
+      },
+      {
+        "id": "yazhi-code-handoff"
+      },
+      {
+        "id": "yazhi-code-implement"
+      },
+      {
+        "id": "yazhi-code-improve"
+      },
+      {
+        "id": "yazhi-code-maintain"
+      },
+      {
+        "id": "yazhi-code-orient"
+      },
+      {
+        "id": "yazhi-code-prune"
+      },
+      {
+        "id": "yazhi-code-refactor"
+      },
+      {
+        "id": "yazhi-code-shredder"
+      },
+      {
+        "id": "yazhi-code-standards"
+      },
+      {
+        "id": "yazhi-code-test"
+      },
+      {
+        "id": "yazhi-code-writeup"
+      },
+      {
+        "id": "yazhi-pr-comment"
+      },
+      {
+        "id": "yazhi-purpose-gate"
+      },
+      {
+        "id": "yazhi-review"
+      },
+      {
+        "id": "yazhi-growth-adoption"
+      },
+      {
+        "id": "yazhi-growth-india-entry"
+      },
+      {
+        "id": "yazhi-growth-market-share"
+      },
+      {
+        "id": "yazhi-growth-possession"
+      },
+      {
+        "id": "yazhi-growth-reach-loops"
+      },
+      {
+        "id": "indic-cultural-context"
+      },
+      {
+        "id": "indic-localization"
+      },
+      {
+        "id": "indic-multilingual-content"
+      },
+      {
+        "id": "indic-script-fundamentals"
+      },
+      {
+        "id": "indic-transliteration"
+      }
+    ]
+  }
+}
