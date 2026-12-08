@@ -28,18 +28,37 @@ The comment is the only artifact a review leaves behind: one decision, one next 
 8. **Post it with `gh pr comment <n> -R <org>/<repo> --body-file <path>`.**
 9. **Never approve, never merge, never push to someone else's branch.**
 
+## Required comment tags
+
+| Tag | Use | Merge |
+|---|---|---|
+| **BLOCK** | Auth bypass, injection, data loss, a green test that fails, a missing migration, a secret. | Blocks |
+| **JUSTIFICATION** | Required after every **BLOCK**: impact, evidence (file:line, test, request), why it is unsafe. | — |
+| **SUGGESTION** | Optional improvement; the code is correct without it. | Non-blocking |
+| **NIT** | Cosmetic or naming preference. | Non-blocking |
+| **QUESTION** | Cannot decide until the author explains; re-tag **BLOCK** if the answer reveals a defect. | Non-blocking |
+| **PRAISE** | Something done well. | Non-blocking |
+| **FOLLOW-UP** | Work outside this PR; link the issue. | Non-blocking |
+
+BLOCKs first; one issue per comment; JUSTIFICATION carries evidence. An
+`APPROVED` plus "blocked by" is contradictory — request changes if any BLOCK
+exists.
+
 ## The comment shape
 
 Ten lines of substance, maximum.
 
 ```
-<one line of praise naming the specific thing that is good>
+**PRAISE** — <one specific thing that is good>
 
-Points:
-1. <finding> — <why it bites> — <the fix>
-2. ...
+**BLOCK** — <the finding>
+**JUSTIFICATION** — <why it bites: evidence, file:line, test, request shape>
+**FIX** — <the smallest change that clears it>
 
-Verdict: <merge / fix then merge / needs a follow-up>. <praise again>.
+**NIT** — <cosmetic preference>
+**FOLLOW-UP** — <out-of-scope item> (<issue link>)
+
+Verdict: <merge / fix then merge / needs a follow-up>.
 ```
 
 | Rule | Do | Not |
