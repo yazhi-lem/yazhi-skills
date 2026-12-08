@@ -18,85 +18,113 @@
       "collection": "yazhi",
       "prompt": "This change touches a proto and two clients - what merge order keeps every repo buildable?",
       "expect": "org-cross-repo-change",
-      "alternates": ["org-service-boundaries"]
+      "alternates": [
+        "org-service-boundaries"
+      ]
     },
     {
       "collection": "yazhi",
       "prompt": "Is this feature allowed to leave the private chamber?",
       "expect": "yazhi-purpose-gate",
-      "alternates": ["org-ethos"]
+      "alternates": [
+        "org-ethos"
+      ]
     },
     {
       "collection": "yazhi",
       "prompt": "It's Monday - what is this week's review and release cadence?",
       "expect": "yazhi-ops",
-      "alternates": ["yazhi-ops"]
+      "alternates": [
+        "yazhi-ops"
+      ]
     },
     {
       "collection": "yazhi",
       "prompt": "Write the PR body for this branch with scope, evidence and test plan",
       "expect": "yazhi-code-writeup",
-      "alternates": ["org-impactful-change"]
+      "alternates": [
+        "org-impactful-change"
+      ]
     },
     {
       "collection": "yazhi",
       "prompt": "Write the failing check for this parser fix and prove it fails before I touch the code",
       "expect": "yazhi-code-test",
-      "alternates": ["yazhi-code-implement"]
+      "alternates": [
+        "yazhi-code-implement"
+      ]
     },
     {
       "collection": "yazhi",
       "prompt": "We changed the agent harness - show me whether the coding agent still finishes the same repo tasks at the same cost",
       "expect": "yazhi-code-eval",
-      "alternates": ["llm-evaluation"]
+      "alternates": [
+        "llm-evaluation"
+      ]
     },
     {
       "collection": "engineering",
       "prompt": "Review this diff for injection and broken authorization before merge",
       "expect": "secure-code-review",
-      "alternates": ["pr-loophole-review"]
+      "alternates": [
+        "pr-loophole-review"
+      ]
     },
     {
       "collection": "engineering",
       "prompt": "Someone added a debug bypass around the auth check - is this a deliberate loophole?",
       "expect": "pr-loophole-review",
-      "alternates": ["secure-code-review"]
+      "alternates": [
+        "secure-code-review"
+      ]
     },
     {
       "collection": "engineering",
       "prompt": "Score our overall security posture before the compliance review",
       "expect": "security-posture-health-check",
-      "alternates": ["codebase-vulnerability-audit"]
+      "alternates": [
+        "codebase-vulnerability-audit"
+      ]
     },
     {
       "collection": "engineering",
       "prompt": "Our RAG answers miss context - how should I chunk and rerank?",
       "expect": "rag-pipeline-design",
-      "alternates": ["prompt-engineering"]
+      "alternates": [
+        "prompt-engineering"
+      ]
     },
     {
       "collection": "engineering",
       "prompt": "Deploy this into a customer network with no outbound internet",
       "expect": "airgapped-llm-deployment",
-      "alternates": ["sovereign-cloud-architecture"]
+      "alternates": [
+        "sovereign-cloud-architecture"
+      ]
     },
     {
       "collection": "engineering",
       "prompt": "The agent duplicates a side effect when a tool call retries",
       "expect": "agentic-reliability",
-      "alternates": ["agentic-security"]
+      "alternates": [
+        "agentic-security"
+      ]
     },
     {
       "collection": "expression",
       "prompt": "Turn this blog post into posts for LinkedIn, X and Instagram",
       "expect": "content-repurposing",
-      "alternates": ["social-content-master"]
+      "alternates": [
+        "social-content-master"
+      ]
     },
     {
       "collection": "expression",
       "prompt": "Write one Instagram caption for this launch",
       "expect": "social-caption-writing",
-      "alternates": ["social-content-master"]
+      "alternates": [
+        "social-content-master"
+      ]
     },
     {
       "collection": "expression",
@@ -108,13 +136,17 @@
       "collection": "expression",
       "prompt": "Does this copy match our brand voice?",
       "expect": "tone-of-voice-application",
-      "alternates": ["content-quality-review"]
+      "alternates": [
+        "content-quality-review"
+      ]
     },
     {
       "collection": "expression",
       "prompt": "Set the price for the new tier",
       "expect": "pricing-strategy",
-      "alternates": ["positioning-and-messaging"]
+      "alternates": [
+        "positioning-and-messaging"
+      ]
     },
     {
       "collection": "expression",
@@ -126,49 +158,65 @@
       "collection": "expression",
       "prompt": "Adapt this launch post for Tamil readers",
       "expect": "tamil-social-content",
-      "alternates": ["tamil-content-writing"]
+      "alternates": [
+        "tamil-content-writing"
+      ]
     },
     {
       "collection": "startup",
       "prompt": "Is this customer pain a real opportunity or just a feature request?",
       "expect": "startup-opportunity",
-      "alternates": ["startup-evidence"]
+      "alternates": [
+        "startup-evidence"
+      ]
     },
     {
       "collection": "startup",
       "prompt": "Should we build, buy or partner for the speech model?",
       "expect": "startup-resource-advantage",
-      "alternates": ["startup-business-model"]
+      "alternates": [
+        "startup-business-model"
+      ]
     },
     {
       "collection": "startup",
       "prompt": "Is this study strong enough to base our pricing on?",
       "expect": "startup-evidence",
-      "alternates": ["startup-firm-drivers"]
+      "alternates": [
+        "startup-firm-drivers"
+      ]
     },
     {
       "collection": "startup",
       "prompt": "What is the smallest test that could falsify this business model?",
       "expect": "startup-lean-learning",
-      "alternates": ["startup-effectuation"]
+      "alternates": [
+        "startup-effectuation"
+      ]
     },
     {
       "collection": "indic",
       "prompt": "Devanagari graphemes break when we truncate the string",
       "expect": "indic-script-fundamentals",
-      "alternates": ["indic-localization"]
+      "alternates": [
+        "indic-localization"
+      ]
     },
     {
       "collection": "indic",
       "prompt": "Our Telugu UI labels overflow after translation",
       "expect": "indic-localization",
-      "alternates": ["indic-multilingual-content"]
+      "alternates": [
+        "indic-multilingual-content"
+      ]
     },
     {
       "collection": "indic",
       "prompt": "Map Hindi and Tamil names into one search index",
       "expect": "indic-transliteration",
-      "alternates": ["indic-script-fundamentals"]
+      "alternates": [
+        "indic-script-fundamentals"
+      ]
     },
     {
       "collection": "indic",
@@ -180,13 +228,17 @@
       "collection": "tamil",
       "prompt": "Truncating a Tamil string cuts a vowel sign in half",
       "expect": "tamil-text-processing",
-      "alternates": ["tamil-aksharas"]
+      "alternates": [
+        "tamil-aksharas"
+      ]
     },
     {
       "collection": "tamil",
       "prompt": "Generate the full Tamil letter grid for a keyboard layout",
       "expect": "tamil-aksharas",
-      "alternates": ["tamil-input-methods"]
+      "alternates": [
+        "tamil-input-methods"
+      ]
     },
     {
       "collection": "tamil",
@@ -198,13 +250,17 @@
       "collection": "tamil",
       "prompt": "This Tamil copy reads like translated English",
       "expect": "tamil-tani-tamil",
-      "alternates": ["tamil-content-writing"]
+      "alternates": [
+        "tamil-content-writing"
+      ]
     },
     {
       "collection": "tamil",
       "prompt": "Encode swaram notation for a paattu book",
       "expect": "tamil-swaram-notation",
-      "alternates": ["tamil-aksharas"]
+      "alternates": [
+        "tamil-aksharas"
+      ]
     },
     {
       "collection": "tamil",
@@ -216,13 +272,17 @@
       "collection": "commons",
       "prompt": "My 12-year-old is being bullied in a group chat",
       "expect": "feelings-and-friendship",
-      "alternates": ["online-safety"]
+      "alternates": [
+        "online-safety"
+      ]
     },
     {
       "collection": "commons",
       "prompt": "Help my kid with this maths homework without giving the answer",
       "expect": "homework-coaching",
-      "alternates": ["age-appropriate-explaining"]
+      "alternates": [
+        "age-appropriate-explaining"
+      ]
     },
     {
       "collection": "commons",
@@ -234,13 +294,57 @@
       "collection": "commons",
       "prompt": "Is this viral claim about a phone charger true?",
       "expect": "spotting-misinformation",
-      "alternates": ["online-safety"]
+      "alternates": [
+        "online-safety"
+      ]
     },
     {
       "collection": "commons",
       "prompt": "Explain photosynthesis so a 12-year-old gets it",
       "expect": "age-appropriate-explaining",
-      "alternates": ["science-projects"]
+      "alternates": [
+        "science-projects"
+      ]
+    },
+    {
+      "collection": "growth",
+      "prompt": "We want to launch in Tamil Nadu - which district or institution should we enter first?",
+      "expect": "yazhi-growth-india-entry",
+      "alternates": [
+        "startup-opportunity"
+      ]
+    },
+    {
+      "collection": "growth",
+      "prompt": "People install the app but never come back on day two - what should we fix?",
+      "expect": "yazhi-growth-adoption",
+      "alternates": [
+        "yazhi-growth-possession"
+      ]
+    },
+    {
+      "collection": "growth",
+      "prompt": "How do we make a school or cooperative feel the product is theirs and can leave with their data?",
+      "expect": "yazhi-growth-possession",
+      "alternates": [
+        "data-residency-compliance"
+      ]
+    },
+    {
+      "collection": "growth",
+      "prompt": "Design a WhatsApp referral loop for a local Tamil audience without counting forwards as users",
+      "expect": "yazhi-growth-reach-loops",
+      "alternates": [
+        "tamil-social-content"
+      ]
+    },
+    {
+      "collection": "growth",
+      "prompt": "Is our market-share claim based on real use or vanity installs?",
+      "expect": "yazhi-growth-market-share",
+      "alternates": [
+        "pricing-strategy"
+      ]
     }
   ]
 }

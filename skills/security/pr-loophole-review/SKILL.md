@@ -28,12 +28,8 @@ description: Use when reviewing a specific pull request for a deliberately or ca
 
 ## Comment tags
 
-When a finding is posted to a PR, use the tags from `yazhi-pr-comment`:
-**BLOCK**, **JUSTIFICATION**, **SUGGESTION**, **NIT**, **QUESTION**,
-**PRAISE**, **FOLLOW-UP**. A security finding that can merge is not a
-**BLOCK**; one that cannot is, and it carries a **JUSTIFICATION** with the
-evidence. Do not post a formal `APPROVED` review that also says "blocked by".
-
+Use `yazhi-pr-comment` tags: **BLOCK** and **JUSTIFICATION** for a bypass,
+**QUESTION** for a suspicious shape, **FOLLOW-UP** for out-of-scope hardening.
 ## Anti-patterns
 
 - **Reviewing a large PR at the diff-stat level** — a three-line security change hidden in a 400-line "refactor" is a known way past a reviewer skimming for the stated purpose.

@@ -12,6 +12,7 @@ The canonical package layout stays `skills/<category>/<skill-name>/SKILL.md` —
 | Expression | [`expression.md`](./expression.md) | Designers, social/content, GTM |
 | Commons | [`commons.md`](./commons.md) | Families, learners, everyday users |
 | Startup and company | [`startup.md`](./startup.md) | Founders, operators, strategy and capital owners |
+| Yazhi growth | [`growth.md`](./growth.md) | Founders, growth leads, market owners in India |
 | Indic & multicultural | [`indic.md`](./indic.md) | Cross-script and cross-language product work |
 | Tamil | [`tamil.md`](./tamil.md) | Tamil text, fonts, keyboards, and language tooling |
 

@@ -17,6 +17,7 @@ Not sure which one to use? [`docs/choose-a-skill.md`](../docs/choose-a-skill.md)
 | `design/` | `visual-design` — hierarchy, spacing, type, contrast, states, real-content checks |
 | `yazhi-code/` | Idea-to-client pipeline (`orient` → `frame` → `design` → `implement` → `handoff` → `deliver`), shared `standards`, `shredder` (no-slop and on-contact cleanup of local changes and PR diffs), and support loop (`debug`, `refactor`, `prune`, `maintain`, `writeup`, `action`, `improve`, `code-designer`, `code-architect`) |
 | `startup/` | Research-backed company pillars: opportunity, effectuation, resource advantage, bricolage, business model, validated learning, ecosystem, firm drivers, evidence |
+| `yazhi-growth/` | India entry, adoption, possession, reach loops and durable market share — the Yazhi-specific growth layer |
 | `yazhi-purpose/` | `purpose-gate` (sovereign, Tamil-native, open by default) and `yazhi-review` (security/code/language verdict) |
 | `indic/` | Evolving multilingual/multicultural skills: scripts, transliteration, content, localization, cultural register |
 

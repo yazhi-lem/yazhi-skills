@@ -39,11 +39,8 @@ Security-focused code review is a distinct pass from functional/style review —
 
 ## Comment tags
 
-When a finding is posted to a PR, use the tags from `yazhi-pr-comment`:
-**BLOCK**, **JUSTIFICATION**, **SUGGESTION**, **NIT**, **QUESTION**,
-**PRAISE**, **FOLLOW-UP**. A security finding that can merge is not a
-**BLOCK**; one that cannot is, and it carries a **JUSTIFICATION** with the
-evidence. Do not post a formal `APPROVED` review that also says "blocked by".
+Use the `yazhi-pr-comment` tags. A non-mergeable finding is a **BLOCK** with a
+**JUSTIFICATION** and evidence.
 
 ## Anti-patterns
 
