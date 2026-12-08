@@ -14,6 +14,13 @@ A prompt here is not a string you polish; it is one stage of a harness that alre
 | The case set that proves it | `llm-evaluation` | Named cases, each with an assertion that can fail |
 | What to watch after release | `model-monitoring` | The metric that would catch a regression no test here can see |
 
+## What the local harness adds
+
+- `core/harness` runs ten stages. A prompt belongs to one; never merge Ethics, Decision, Expression.
+- A stage gets `ThoughtModel` only. Retrieval and tools are injected outside it; retrieved text is untrusted data.
+- Agam (private) and Puram (public, every claim cited) are different prompts.
+- Avaï requires pure Tamil and a cited sutra; browser fallback Tamil is user-facing copy.
+
 ## Budget first, prompt second
 
 A prompt that fits the largest tier can be three times too big for the smallest. Write the instruction against the smallest context the feature ships on, then spend what is left on examples for the tiers that have room.
@@ -40,9 +47,6 @@ A prompt that fits the largest tier can be three times too big for the smallest.
 
 - **Optimising for a model you do not host.** The default path is self-hosted and keyless; a prompt tuned on a hosted frontier model regresses the moment it runs on the shipped tier.
 - **One language knob for thinking and answering.** They diverge, and a budget written for one breaks the other.
-- **Stuffing examples to the largest tier.** The same prompt on the edge tier truncates silently, and truncated instructions fail quietly rather than loudly.
-- **A prompt with no failing assertion.** If every case would still pass with the prompt deleted, the set proves nothing.
-- **Editing the production prompt string in place.** Without a version you cannot roll back the "fix" that regressed three other cases.
 - **Calling a Tamil string done because it is fluent.** Fluency is not review; a named speaker and a purity check are.
 
 Pair with `agent-platform-hardening` and `harness-language-contract`, whose contracts this prompt declares.
