@@ -89,7 +89,10 @@
         "sovereign-cloud-architecture",
         "stakeholder-reporting",
         "technical-documentation",
-        "threat-modeling"
+        "threat-modeling",
+        "yazhi-git",
+        "yazhi-git-commit",
+        "yazhi-git-pr"
       ]
     },
     "expression": {
