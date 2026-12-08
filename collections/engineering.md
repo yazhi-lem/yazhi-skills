@@ -24,6 +24,7 @@ For developers, reviewers, and forward-deployed engineers.
 |---|---|
 | Draft a contentful issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) |
 | Isolate, commit and merge with a clean history | [`yazhi-git`](../skills/git/yazhi-git/SKILL.md), [`yazhi-git-commit`](../skills/git/yazhi-git-commit/SKILL.md), [`yazhi-git-pr`](../skills/git/yazhi-git-pr/SKILL.md) |
+| See what drifted across every clone | [`yazhi-repo-sweep`](../skills/git/yazhi-repo-sweep/SKILL.md) |
 | Turn a review into GitHub actions | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Ordinary PR security review | [`secure-code-review`](../skills/security/secure-code-review/SKILL.md) |
 | Suspected bypass | [`pr-loophole-review`](../skills/security/pr-loophole-review/SKILL.md) |
