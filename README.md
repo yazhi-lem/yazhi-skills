@@ -80,7 +80,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (88 skills)
+## Catalog (89 skills)
 
 ### Go-To-Market (gtm)
 
@@ -97,6 +97,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 | Skill | Covers |
 | --- | --- |
 | [`yazhi-org-status`](skills/org/yazhi-org-status/SKILL.md) | Current status, vision, and next actions across all nine yazhi-lem repos |
+| [`yazhi-pr-review`](skills/org/yazhi-pr-review/SKILL.md) | Reviewing a yazhi-lem PR: what CI skips, the status-code map, and the Tanglish comment shape |
 
 ### Repositories (repos)
 

@@ -5,13 +5,13 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 88,
+  "count": 89,
   "categories": [
     {
       "id": "org",
       "title": "Organization",
       "path": "skills/org",
-      "count": 1
+      "count": 2
     },
     {
       "id": "repos",
@@ -86,6 +86,12 @@
       "category": "org",
       "path": "skills/org/yazhi-org-status/SKILL.md",
       "description": "Use when starting work in any yazhi-lem repository, planning cross-repo work, or briefing someone (human or agent) on where the Yazhi ecosystem stands. Helps you orient quickly to the current status, vision, and near-term priorities of each project instead of re-deriving them from scratch by reading nine repos."
+    },
+    {
+      "name": "yazhi-pr-review",
+      "category": "org",
+      "path": "skills/org/yazhi-pr-review/SKILL.md",
+      "description": "Use when reviewing a pull request in any yazhi-lem repository, or when writing the comment that goes on one. Helps you catch what CI silently skips — a stacked branch that never ran the gate, a test no job calls, a key in a signed-but-unencrypted cookie, user input mapped to a 502 — and leave one short Tanglish comment the author can act on."
     },
     {
       "name": "adhan-status",
