@@ -27,12 +27,19 @@ An API is a contract you'll be living with long after the code that first implem
 
 Numeric defaults worth standardizing: 50 max page size (cap it — don't let clients request unbounded pages), 30s server-side request timeout, 429 responses carry a `Retry-After` header, rate limits default to something generous enough not to throttle normal pagination (e.g., 100 req/min per key) with room to raise per-client.
 
+## Local-first / Yazhi defaults
+
+- gRPC is the contract; the HTTP shim is for browsers and webhooks, not a second API.
+- Resolve tenant and app from the credential, never from a request header.
+- Never load model weights in the API; call the worker.
+- `/health` means alive; `/readyz` means dependencies are ready. Do not conflate them.
+- No foreign cloud on the default path; an exception names its owner and date.
+
 ## Anti-patterns
 
 - **Verb-shaped endpoints mixed with resource-shaped ones.** `/getUser` next to `/orders/{id}` — pick REST resource semantics and stay consistent, or go full RPC (`/rpc/getUser`) and stay consistent; don't blend.
 - **Breaking changes shipped as "the same version."** Adding a required field, changing a field's type, or altering error codes without bumping the version — this silently breaks every existing client at once.
 - **Offset pagination on a frequently-written table.** Causes skipped or duplicated rows as the underlying data shifts mid-pagination; use cursor-based pagination instead.
-- **Inconsistent error shapes per endpoint or per team.** Forces every client to write bespoke error-parsing logic instead of one shared handler.
 - **No idempotency story for retries.** Client times out, retries a POST, and creates a duplicate resource — idempotency keys are the fix, not "tell clients not to retry."
 
 If this API is also going to be exposed as tools an LLM calls directly, read `mcp-server-development` too — the same resource, but the shape constraints differ (verbose JSON that's fine for a typed SDK client is expensive for a model to read). See `cli-tool-design` if a CLI wraps this API — its `--json` mode should mirror this same error and pagination shape for consistency.
