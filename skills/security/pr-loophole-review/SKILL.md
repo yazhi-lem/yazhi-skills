@@ -26,6 +26,14 @@ description: Use when reviewing a specific pull request for a deliberately or ca
 6. **For a dependency change, check what changed in the dependency**, not the lockfile version number — a bumped transitive package can bring new maintainers, install scripts, or network calls a version-only review never sees.
 7. **Ask the author to explain the security-relevant part in their own words.** A legitimate change has a specific answer; an evasive one, or a quiet withdrawal, has told you something. When in doubt, ask for that part to be split out of the bundled refactor.
 
+## Comment tags
+
+When a finding is posted to a PR, use the tags from `yazhi-pr-comment`:
+**BLOCK**, **JUSTIFICATION**, **SUGGESTION**, **NIT**, **QUESTION**,
+**PRAISE**, **FOLLOW-UP**. A security finding that can merge is not a
+**BLOCK**; one that cannot is, and it carries a **JUSTIFICATION** with the
+evidence. Do not post a formal `APPROVED` review that also says "blocked by".
+
 ## Anti-patterns
 
 - **Reviewing a large PR at the diff-stat level** — a three-line security change hidden in a 400-line "refactor" is a known way past a reviewer skimming for the stated purpose.

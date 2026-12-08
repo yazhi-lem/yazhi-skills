@@ -37,6 +37,14 @@ Security-focused code review is a distinct pass from functional/style review —
 | Medium | Reflected XSS needing user interaction, verbose error leakage | Fix before next release |
 | Low | Missing security headers, outdated but unexploited dependency | Track as backlog, fix within 30 days |
 
+## Comment tags
+
+When a finding is posted to a PR, use the tags from `yazhi-pr-comment`:
+**BLOCK**, **JUSTIFICATION**, **SUGGESTION**, **NIT**, **QUESTION**,
+**PRAISE**, **FOLLOW-UP**. A security finding that can merge is not a
+**BLOCK**; one that cannot is, and it carries a **JUSTIFICATION** with the
+evidence. Do not post a formal `APPROVED` review that also says "blocked by".
+
 ## Anti-patterns
 
 - **Reviewing only the lines changed, not the sink they feed.** A one-line diff can introduce injection three functions downstream; trace the data flow, not just the diff hunk.
