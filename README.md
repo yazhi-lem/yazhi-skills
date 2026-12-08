@@ -102,7 +102,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (133 skills)
+## Catalog (136 skills)
 
 ### Agentic (agentic)
 
@@ -238,6 +238,16 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`browser-automation`](skills/computer-use/browser-automation/SKILL.md) | Robust selectors, wait strategies, and verification for browser-driving agents |
 | [`gui-agent-design`](skills/computer-use/gui-agent-design/SKILL.md) | Perceive-decide-act loop design, grounding, and guardrails for GUI control |
 | [`desktop-workflow-automation`](skills/computer-use/desktop-workflow-automation/SKILL.md) | Automating multi-app desktop workflows so they're resumable after crashes |
+
+### Git (git)
+
+Safe branch, commit and review workflow for agents: isolated worktrees, conventional commits, clean merges, and no merge while a BLOCK is open.
+
+| Skill | Covers |
+| --- | --- |
+| [`yazhi-git`](skills/git/yazhi-git/SKILL.md) | Branch/worktree isolation, rebasing, conflict resolution, merge cleanup |
+| [`yazhi-git-commit`](skills/git/yazhi-git-commit/SKILL.md) | Staging only the intended change, conventional commits, secret checks |
+| [`yazhi-git-pr`](skills/git/yazhi-git-pr/SKILL.md) | PR body and evidence, review loop, BLOCK closure, clean merge checklist |
 
 ### Tools (tools)
 

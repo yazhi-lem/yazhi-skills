@@ -5,13 +5,19 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 133,
+  "count": 136,
   "categories": [
     {
       "id": "yazhi-org",
       "title": "Yazhi Organization",
       "path": "skills/yazhi-org",
       "count": 14
+    },
+    {
+      "id": "git",
+      "title": "Git",
+      "path": "skills/git",
+      "count": 3
     },
     {
       "id": "startup",
@@ -123,7 +129,7 @@
       "title": "Engineering",
       "map": "collections/engineering.md",
       "audience": "Developers, reviewers, and forward-deployed engineers",
-      "count": 38
+      "count": 41
     },
     {
       "id": "expression",
@@ -259,6 +265,27 @@
       "collection": "yazhi",
       "path": "skills/yazhi-org/yazhi-work-status/SKILL.md",
       "description": "Use when starting a work day, preparing the digest, or asking what is open and what needs attention across all repos. Produces a dated PR/issue queue with a ten-minute light review on relevance, quality, testing, readability, and size, plus a JSON handoff for `yazhi-code-action`; the scan itself never posts, labels, or merges."
+    },
+    {
+      "name": "yazhi-git",
+      "category": "git",
+      "collection": "engineering",
+      "path": "skills/git/yazhi-git/SKILL.md",
+      "description": "Use when an agent is about to branch, worktree, rebase, resolve a conflict, or merge in a Yazhi repository. Keeps the change isolated, main releasable, and the next agent's tree clean."
+    },
+    {
+      "name": "yazhi-git-commit",
+      "category": "git",
+      "collection": "engineering",
+      "path": "skills/git/yazhi-git-commit/SKILL.md",
+      "description": "Use when staging and committing a change. Keeps the diff to one intent, writes a conventional message that explains why, and stops secrets or generated files entering history."
+    },
+    {
+      "name": "yazhi-git-pr",
+      "category": "git",
+      "collection": "engineering",
+      "path": "skills/git/yazhi-git-pr/SKILL.md",
+      "description": "Use when opening, reviewing, rebasing or merging a pull request. Keeps the PR small, makes the evidence visible, and merges only after every BLOCK is closed."
     },
     {
       "name": "startup-bricolage",
