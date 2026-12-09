@@ -1,6 +1,6 @@
 ---
 name: yazhi-ops
-description: Use when setting or running the operating cadence — the engineering day, the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system: four loops, one day, and the recovery path when a block is lost.
+description: "Use when setting or running the operating cadence — the engineering day, the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system: four loops, one day, and the recovery path when a block is lost."
 ---
 
 The team runs on a cadence, not a backlog: four loops, each with one owner, one artefact, one gate. When work slips the question is not "who is slow" but "which loop was skipped".

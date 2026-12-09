@@ -3,11 +3,11 @@ name: skill-authoring
 description: Use when writing a new SKILL.md file for this repository, or reviewing one submitted in a PR. Helps you meet the frontmatter contract, hit the body quality bar, and place the file correctly so an agent actually finds and trusts it at trigger time.
 ---
 
-This is the repo's contribution guide, encoded as a skill so it's discoverable like every other skill. A skill changes agent behavior at a specific trigger moment — if the frontmatter can't tell a reader when to invoke it, the skill has failed its main job.
+The repo's contribution guide, encoded as a skill. A skill changes agent behavior at one trigger moment; if its frontmatter can't say when to invoke it, the skill has failed its main job.
 
 ## Repo layout convention
 
-Every skill lives at `skills/<category>/<skill-name>/SKILL.md`. The directory name is the identity — `name` in the frontmatter must equal it, kebab-case. No `index.md` or `README.md` alongside; the SKILL.md is the whole unit.
+Every skill lives at `skills/<category>/<skill-name>/SKILL.md`. The directory name is the identity — `name` in the frontmatter must equal it, kebab-case. No `index.md` or `README.md` alongside.
 
 ## Frontmatter contract
 
@@ -15,6 +15,7 @@ Every skill lives at `skills/<category>/<skill-name>/SKILL.md`. The directory na
 2. **`description`** — must start with the literal words "Use when" followed by a concrete, recognizable trigger scenario, not a topic label, then one more sentence on what it helps produce or avoid.
    - Bad: `description: Helps with API design.` (topic label, no trigger)
    - Good: `description: Use when designing a new REST or RPC API surface, or reviewing an existing one for consistency. Helps you avoid the breaking-change and inconsistency traps...`
+   - Quote the value if it contains `: `; an unquoted colon is a nested mapping, and YAML readers drop the skill.
 3. Nothing else is required in frontmatter — don't add fields speculatively.
 
 ## Body quality bar
