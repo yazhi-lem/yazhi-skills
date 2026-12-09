@@ -24,6 +24,9 @@ jobs:
       - name: SKILL.md contract, strict (warnings fail)
         run: python3 scripts/validate_skills.py --strict
 
+      - name: Frontmatter parses the way a YAML reader parses it
+        run: python3 -m unittest discover -s scripts -t scripts -p "test_*.py"
+
       - name: Catalog health per collection
         run: python3 scripts/eval_skills.py --check
 
