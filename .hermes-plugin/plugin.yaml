@@ -1,0 +1,6 @@
+name: yazhi-skills
+version: 1.0.0
+description: Yazhi Skills - 143 agent skills for a Tamil-first, self-hosted stack
+author: yazhi-lem
+license: GPL-3.0-or-later
+skills: ./skills/

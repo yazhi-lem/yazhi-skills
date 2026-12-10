@@ -9,6 +9,27 @@ Each skill lives at `skills/<category>/<skill-name>/SKILL.md` and follows a comm
 
 New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [2026-11-27 skills audit](docs/skills-audit-2026-11-27.md) records what is duplicated, inconsistent, or still being consolidated, and the [evaluation plan](docs/skills-evaluation-plan.md) says how each of the 7 collections is scored and gated.
 
+## Ask which skill, before loading one
+
+A catalog this size is only useful if you can find the right file without reading all of it. Route a task sentence to the skills that answer it — no model, no network:
+
+```bash
+python3 scripts/route.py "my terminal renders Tamil badly"
+python3 scripts/route.py --check     # score the router against evals/routing-cases.json
+```
+
+The router finds the intended skill in position one for **35 of 45** golden cases (77.8%) and inside the top five for **40 of 45** (88.9%). That number is the point: it means a description edit that stops separating two skills is a measurable regression, not a matter of taste. `--check` exits non-zero below the ratchet floor of 30.
+
+## Use it without Yazhi
+
+Four categories encode a specific company's operating model — `yazhi-code`, `yazhi-org`, `yazhi-purpose`, `yazhi-growth` — and read as someone else's playbook. The other fifteen are generic — 101 of the 143 skills — covering Tamil script and language, Indic localisation, security review, design, startup evidence, go-to-market, AI/ML, agentic systems, sovereign deployment, computer use, developer tooling, and child-safe commons skills.
+
+```bash
+./install.sh -c tamil -c indic -c security -c design -c startup -c gtm \
+             -c social-media -c yazh-life -c ai-ml -c agentic \
+             -c sovereign -c computer-use -c tools -c git -c fde
+```
+
 This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) format, so the same files work in Claude Code, Claude Desktop, Pi, and any other tool that reads `SKILL.md`. See [Install](#install) for how to import them; Pi users can jump to [`docs/pi.md`](docs/pi.md).
 
 ## Install

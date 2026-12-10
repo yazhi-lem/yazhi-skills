@@ -1,0 +1,29 @@
+{
+  "name": "yazhi-skills",
+  "displayName": "Yazhi Skills",
+  "version": "1.0.0",
+  "description": "Make your coding agent a better engineer, in Tamil and in English",
+  "suggestedPrompts": [
+    "My terminal renders Tamil badly - which skill covers that?",
+    "Turn this repeated task into a skill",
+    "Review this pull request before I merge it"
+  ],
+  "category": "Developer Tools",
+  "keywords": [
+    "skills",
+    "tamil",
+    "indic",
+    "sovereign-ai",
+    "security",
+    "design",
+    "airgapped"
+  ],
+  "author": {
+    "name": "yazhi-lem",
+    "url": "https://github.com/yazhi-lem"
+  },
+  "homepage": "https://github.com/yazhi-lem/yazhi-skills#readme",
+  "repository": "https://github.com/yazhi-lem/yazhi-skills",
+  "license": "GPL-3.0-or-later",
+  "skills": "./skills/"
+}
