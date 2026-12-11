@@ -104,7 +104,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (143 skills)
+## Catalog (144 skills)
 
 ### Agentic (agentic)
 
@@ -141,6 +141,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-healthy-code`](skills/yazhi-org/org-healthy-code/SKILL.md) | Writing code that stays reviewable: small diffs, local-first, honest tests |
 | [`org-impactful-change`](skills/yazhi-org/org-impactful-change/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
 | [`org-release`](skills/yazhi-org/org-release/SKILL.md) | Releasing under எண்ணித் துணிக: runbook, rollback, safety and data-residency gates |
+| [`yazhi-trinity`](skills/yazhi-org/yazhi-trinity/SKILL.md) | The three-state launch discipline — Intent, Proof, Release — across Adhan, Open Sangam, and Illakiya |
 | [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the escalation ladder |
 | [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
 | [`yazhi-work-status`](skills/yazhi-org/yazhi-work-status/SKILL.md) | Daily read-only queue across all repos: light PR/issue review on relevance, quality, testing, readability, and size |
