@@ -5,13 +5,13 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 143,
+  "count": 144,
   "categories": [
     {
       "id": "yazhi-org",
       "title": "Yazhi Organization",
       "path": "skills/yazhi-org",
-      "count": 15
+      "count": 16
     },
     {
       "id": "git",
@@ -271,6 +271,13 @@
       "collection": "yazhi",
       "path": "skills/yazhi-org/yazhi-ops/SKILL.md",
       "description": "Use when setting or running the operating cadence — the engineering day, the daily digest, weekly review, monthly gate, and quarterly reset — or when work is slipping and you need to know which ritual was skipped. Helps you run the rhythm as a system: four loops, one day, and the recovery path when a block is lost."
+    },
+    {
+      "name": "yazhi-trinity",
+      "category": "yazhi-org",
+      "collection": null,
+      "path": "skills/yazhi-org/yazhi-trinity/SKILL.md",
+      "description": "Use when coordinating a three-product launch in the Yazhi ecosystem, or any work spanning the model, the corpus reader, and the keyboard, and when deciding whether a claim is intent, evidence, or a shipped release. Helps you keep every item in exactly one of three states so a roadmap is never presented as a fact."
     },
     {
       "name": "yazhi-work-start",
