@@ -19,6 +19,7 @@ SRC="$REPO_ROOT/skills"
 DEST="${HOME}/.claude/skills"
 MODE="symlink"
 CATEGORIES=()
+PROFILE=""
 FORCE=0
 DRY_RUN=0
 PI_AGENTS=0
@@ -37,12 +38,14 @@ Options:
                        ~/.pi/agent/agents. Requires the subagent extension.
   -c, --category NAME  Install only this category (repeatable).
                        One of: agentic ai-ml computer-use design fde gtm indic
-                               security social-media sovereign tamil tools yazh-life
+                               git security social-media sovereign tamil tools yazh-life
                                startup yazhi-code yazhi-org yazhi-purpose yazhi-growth
+      --profile NAME   Install a named profile (requires Python 3.8+).
+                       Cannot be combined with --category or --pi-agents.
   -m, --mode MODE      symlink (default) or copy
   -f, --force          Overwrite existing entries with the same name
   -n, --dry-run        Print what would happen, change nothing
-  -l, --list           List available skills and exit
+  -l, --list           List available profiles and skills and exit
   -h, --help           Show this help
 
 Examples:
@@ -50,6 +53,7 @@ Examples:
   ./install.sh --pi                         # all skills, into ~/.pi/agent/skills
   ./install.sh --pi-project                 # into this repo's .pi/skills
   ./install.sh -c yazh-life -c tamil        # just those two categories
+  ./install.sh --profile portable           # skip Yazhi-specific categories
   ./install.sh --project --mode copy        # vendor into this repo's .claude/skills
   ./install.sh --dest ~/my-agent/skills -m copy
   ./install.sh --pi-agents                  # Yazhi roster -> ~/.pi/agent/agents
@@ -65,10 +69,23 @@ while [ $# -gt 0 ]; do
     --agents)      DEST="${HOME}/.agents/skills"; shift ;;
     --pi-agents)   PI_AGENTS=1; shift ;;
     -c|--category) CATEGORIES+=("$2"); shift 2 ;;
+    --profile)
+      if [ -n "$PROFILE" ] || [ -z "${2:-}" ]; then
+        echo "--profile requires a single profile name" >&2
+        exit 2
+      fi
+      PROFILE="$2"; shift 2 ;;
     -m|--mode)     MODE="$2"; shift 2 ;;
     -f|--force)    FORCE=1; shift ;;
     -n|--dry-run)  DRY_RUN=1; shift ;;
     -l|--list)
+      if command -v python3 >/dev/null; then
+        echo "Profiles:"
+        python3 -B "$REPO_ROOT/scripts/profiles.py"
+        echo "Skills:"
+      else
+        echo "Python 3 is required to list profiles" >&2
+      fi
       for f in "$SRC"/*/*/SKILL.md; do
         d="$(dirname "$f")"
         printf '%-14s %s\n' "$(basename "$(dirname "$d")")" "$(basename "$d")"
@@ -83,6 +100,17 @@ case "$MODE" in
   symlink|copy) ;;
   *) echo "--mode must be 'symlink' or 'copy', got '$MODE'" >&2; exit 2 ;;
 esac
+
+if [ -n "$PROFILE" ]; then
+  if [ "${#CATEGORIES[@]}" -gt 0 ] || [ "$PI_AGENTS" -eq 1 ]; then
+    echo "--profile cannot be combined with --category or --pi-agents" >&2
+    exit 2
+  fi
+  selected="$(python3 -B "$REPO_ROOT/scripts/profiles.py" "$PROFILE")" || exit 2
+  while IFS= read -r cat; do
+    [ -z "$cat" ] || CATEGORIES+=("$cat")
+  done <<< "$selected"
+fi
 
 if [ "$PI_AGENTS" -eq 1 ]; then
   SRC="$REPO_ROOT/agents"
@@ -122,7 +150,7 @@ if [ "$PI_AGENTS" -eq 1 ]; then
   exit 0
 fi
 
-if [ "${#CATEGORIES[@]}" -eq 0 ]; then
+if [ -z "$PROFILE" ] && [ "${#CATEGORIES[@]}" -eq 0 ]; then
   for d in "$SRC"/*/; do CATEGORIES+=("$(basename "$d")"); done
 fi
 

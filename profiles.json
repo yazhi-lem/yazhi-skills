@@ -1,0 +1,5 @@
+{
+  "portable": {
+    "excludeCategories": ["yazhi-code", "yazhi-org", "yazhi-purpose", "yazhi-growth"]
+  }
+}
