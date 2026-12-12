@@ -10,7 +10,7 @@ skills.json is what non-Claude tools read: one flat array of every skill with
 its name, category, collection, description, and repo-relative path to the
 SKILL.md. `collection` comes from collections/membership.json, the
 hand-maintained audience map, so tools can filter by audience instead of
-string-matching descriptions.
+string-matching descriptions. Profile counts use the exclusions in profiles.json.
 """
 
 from __future__ import annotations
@@ -28,6 +28,7 @@ from lib_skills import (  # noqa: E402
     discover,
     title_for,
 )
+from profiles import resolve_profiles  # noqa: E402
 
 INDEX_PATH = REPO_ROOT / "skills.json"
 MANIFEST_PATH = REPO_ROOT / ".claude-plugin" / "plugin.json"
@@ -48,6 +49,7 @@ def build_index() -> dict:
     skills = discover()
     cats = categories(skills)
     membership, collections = load_membership()
+    profiles = resolve_profiles(s.category for s in skills)
     return {
         "name": "yazhi-skills",
         "description": "Curated Agent Skills powering Yazhi.",
@@ -64,6 +66,10 @@ def build_index() -> dict:
                 "count": sum(1 for s in skills if s.category == cat),
             }
             for cat in cats
+        ],
+        "profiles": [
+            {"id": name, "count": profile.count}
+            for name, profile in profiles.items()
         ],
         "collections": [
             {
@@ -101,7 +107,11 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    index_text = json.dumps(build_index(), indent=2, ensure_ascii=False) + "\n"
+    try:
+        index = build_index()
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
+    index_text = json.dumps(index, indent=2, ensure_ascii=False) + "\n"
 
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     manifest["skills"] = build_manifest_skills()
