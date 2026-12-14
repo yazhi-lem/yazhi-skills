@@ -67,6 +67,16 @@ cd yazhi-skills
 
 Symlinks (the default) mean `git pull` updates every installed skill; `--mode copy` vendors a fixed snapshot.
 
+### Portable install
+
+The portable profile installs 101 skills and skips the four Yazhi-specific categories. It requires Python 3.8 or later.
+
+```bash
+./install.sh --profile portable
+```
+
+See [`profiles.json`](profiles.json) for the exclusions. Run `./install.sh --list` to see each profile and its current skill count.
+
 ### Pre-packaged `.skill` bundles
 
 A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its root** — the shape Claude accepts for an uploaded skill. Two are built into [`dist/`](dist) and committed, so they can be downloaded straight from GitHub without cloning:
