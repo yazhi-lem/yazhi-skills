@@ -134,7 +134,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 37
+      "count": 38
     },
     {
       "id": "engineering",
@@ -281,7 +281,7 @@
     {
       "name": "yazhi-trinity",
       "category": "yazhi-org",
-      "collection": null,
+      "collection": "yazhi",
       "path": "skills/yazhi-org/yazhi-trinity/SKILL.md",
       "description": "Use when coordinating a three-product launch in the Yazhi ecosystem, or any work spanning the model, the corpus reader, and the keyboard, and when deciding whether a claim is intent, evidence, or a shipped release. Helps you keep every item in exactly one of three states so a roadmap is never presented as a fact."
     },

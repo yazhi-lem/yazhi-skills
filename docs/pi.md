@@ -58,7 +58,6 @@ the full instructions only when the task matches. You can force a skill:
 
 ```text
 /skill:yazhi-ops
-/skill:yazhi-ops
 /skill:org-impactful-change
 ```
 
@@ -80,15 +79,14 @@ Run `/reload` after installing. Project-local copies load only after project tru
 
 ## The daily rhythm in Pi
 
-Five skills carry the contributor session, daily queue, its actions, and the weekly cadence, and are designed to be invoked explicitly:
+Four skills carry the contributor session, daily queue, its actions, and the weekly cadence, and are designed to be invoked explicitly:
 
 | Skill | When | What it gives you |
 |---|---|---|
 | `yazhi-work-start` | Start of a person-specific session | Your Plane member, role, pillar, decision rights, task, repo, and first move |
-| `yazhi-ops` | Start of day, or when a day goes sideways | Four blocks, three boundaries, the recovery path |
 | `yazhi-work-status` | Before the digest, across all repos | Dated PR/issue queue and JSON handoff |
 | `yazhi-code-action` | After the queue is reviewed | Sanitized comments and routed next actions |
-| `yazhi-ops` | Weekly review, monthly gate, or when work slips | The four loops and the escalation ladder |
+| `yazhi-ops` | Start of day, weekly review, monthly gate, or when a day goes sideways | Four blocks, three boundaries, the recovery path, the four loops, and the escalation ladder |
 
 A typical morning in Pi:
 

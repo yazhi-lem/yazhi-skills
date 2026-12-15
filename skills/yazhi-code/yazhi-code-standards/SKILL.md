@@ -27,16 +27,12 @@ This is the craft checklist for `yazhi-code-implement`, `yazhi-code-handoff`, an
 | Errors | Built-in types, narrow catches, fail closed | One failing case shows a useful message |
 | Tests | Relevant unit + regression assertion | Named command passes locally |
 | Review | Every line, facts over opinion | Checklist above completed, not skimmed |
+| Data access | Row shape differs by driver (`fetchone()[0]` vs dict rows) | Read by column name; test on each driver in use |
+| Migrations | One unique, ordered number per file | Folder listing shows no repeated number |
+| CI gates | A pipe into `tee` hides failure | `set -o pipefail`; prove the step can fail |
+| Health checks | Report upstream state | Dead upstream returns non-200 |
 
-## Sources and harness rules
-
-| Source | Rule kept |
-|---|---|
-| Google Engineering Practices | One thing per change; what/why description; facts over preference |
-| Google Python Style Guide | Lint, imports, exceptions, 80-char lines, 4-space indents |
-| `org-healthy-code`, `google-style-adoption` | Local-first, honest tests, guide ownership |
-
-See the repo's `docs/pi-harness-lessons.md` for the mapping.
+Sources: Google Engineering Practices and the Google Python Style Guide (see `docs/pi-harness-lessons.md`), plus `org-healthy-code` and `google-style-adoption`.
 
 ## Anti-patterns
 
@@ -45,8 +41,6 @@ See the repo's `docs/pi-harness-lessons.md` for the mapping.
 - **"Tests pass" with no command named.** A reviewer cannot reproduce a claim without the exact command and result.
 - **Catch-all error handling.** A broad `except` or empty failure path converts future bugs into silent wrong answers.
 - **Invented symbols and porul illa names.** A plausible call with no definition, or a `utils`/`data` name, hides the real contract until runtime.
-- **Pushing before the cold read.** Reading your own diff immediately misses the assumptions you never stated.
 - **Adding abstraction for a future that may not come.** Speculative layers cost more to understand than the repeated code they remove.
-- **Treating project trust as tool safety.** Trust gates resource loading, not what an enabled tool can read or run.
 
 Map to: `yazhi-code-design` (the proof), `yazhi-code-implement` (the slices), `yazhi-code-shredder` (no-slop pass), `secure-code-review` (security), `yazhi-code-handoff` (push gate), `yazhi-code-deliver` (client reality).

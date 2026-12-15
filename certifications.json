@@ -17,7 +17,7 @@
     {
       "name": "secure-code-review",
       "path": "skills/security/secure-code-review/SKILL.md",
-      "level": "verified",
+      "level": "draft",
       "content_sha256": "66b963a8f69e760829e4c54bc33500f0c7d81f23f1b7391aad2c9114aafd80c0",
       "certified_at": "2026-12-09",
       "expires_at": "2027-06-07",
@@ -25,7 +25,8 @@
       "evidence": [
         "skills/security/secure-code-review/SKILL.md",
         "docs/skills-evaluation-plan.md"
-      ]
+      ],
+      "note": "Edited 2026-12-15 (PR fix/skills-review-2026-12-15); the 2026-12-09 verification no longer applies. Needs re-certification by a human reviewer."
     },
     {
       "name": "org-release",

@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 134 skills in this repo.
+Scope: A task-first front door for the 144 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -12,7 +12,7 @@ The full catalog is ordered by category. This page is ordered by **who is asking
 | Orient in a repository | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) | The repo's `README.md` / `docs/README.md` |
 | Start a person-specific session | [`yazhi-work-start`](../skills/yazhi-org/yazhi-work-start/SKILL.md) | [`yazhi-code-orient`](../skills/yazhi-code/yazhi-code-orient/SKILL.md) for the repo map |
 | Decide values, privacy, publication chamber | [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) | `org-service-boundaries` |
-| Run the day / week / month / quarter | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) or [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
+| Run the day / week / month / quarter | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/yazhi-org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
 | Open or review a PR | [`org-impactful-change`](../skills/yazhi-org/org-impactful-change/SKILL.md) | `org-healthy-code`, `secure-code-review` |
 | Draft a contentful issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | `org-impactful-change` for the PR contract, `yazhi-code-handoff` for the change |

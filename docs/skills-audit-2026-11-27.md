@@ -25,7 +25,7 @@ Do not mass-delete skills. Narrow the triggers, name one owner per topic, and ad
 
 | Finding | Evidence | Fix |
 |---|---|---|
-| Test-naming convention contradicted itself | `tools/google-style-adoption` said `yazhi-api` uses `<module>_tests.py`; the repo's own `CONTEXT.md`/`README.md` say `<module>_test.py`. `styleguide-status` said the correct thing. `repos/adhan-status` claimed `test_*.py` is not collected, while adhan's `pyproject.toml` collects `*_tests.py`, `test_*.py`, and `*_test.py`. | Corrected both skills to name each repo's convention and removed the false "silent skip" claim. |
+| Test-naming convention contradicted itself | A skill stated one test-file naming convention for a service repo, while that repo's own docs said another. A status skill also claimed one pattern was not collected, while the repo's test configuration collects it. | Corrected both skills to name each repo's convention and removed the false "silent skip" claim. |
 | Dead category reference | `org/yazhi-org-status` ended with "the `eco/` skills"; no `eco/` category exists (org was renamed). The validator missed it because it only checks `` `see`/`per` `` lines. | Changed to `org/`. |
 | Fixed bug still taught as current | `tamil/tamil-purity-scoring` describes PR #130's Grantha fix, then lists "using the code's Grantha set without ஶ" as a live anti-pattern. | Replaced with a "do not compare pre-#130 numbers" anti-pattern. |
 | Doc-header contracts disagreed | `tools/technical-documentation` requires `Status/Owner/Verified/Scope`; `org/org-doc-authoring` omitted `Scope` from every color's header. Both also duplicated owner/link/archive rules. | Aligned the color table with `Scope` and made `technical-documentation` the explicit owner of base headers, placement, and link checks. |
@@ -69,7 +69,7 @@ These pairs/sets will fire on the same sentence. The bodies cross-reference each
 
 - **Designers are underserved.** No skill covers visual hierarchy, color/contrast, typography selection, component states, or accessibility review. `tamil-localization` covers glyph/layout failure modes but not design process. Add 2–3 design-owned skills only after an owner is named; otherwise this becomes another pile of generic essays.
 - **"Commons" is underserved.** The 14 `yazh-life` skills are all pitched at a ~12-year-old. There is no plain-language, adult-facing skill for everyday computer/AI questions, privacy basics, or "is this tool safe to use" outside `spotting-misinformation` and `online-safety`.
-- **Private/local Yazhi work is partly invisible.** `yazhi-org-status` mentions `yazhi-api` and `capitol` as private with no skills, while the workspace also has `circle`, `yazhi-auth`, and local ops. The six `repos/*-status` skills cover only the public set. Decide deliberately: either add local/private status skills with no code details, or state that boundary in the README.
+- **Private/local Yazhi work is partly invisible.** The org status skill noted that private repos have no skills, while the workspace also has other local services and ops. The six `repos/*-status` skills cover only the public set. Decide deliberately: either add local/private status skills with no code details, or state that boundary in the README.
 - **Status skills duplicate repo docs.** Each `*status` skill contains a phase table and "next actions" that can only age. Keep the stable workflow/traps in the skill; move the phase table behind a dated pointer to the repo's `docs/README.md`.
 
 ## Target structure
