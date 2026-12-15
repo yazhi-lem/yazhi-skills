@@ -28,6 +28,24 @@ description: Use when reviewing a specific pull request for a deliberately or ca
 8. **Ask the author to explain the security-relevant part of the diff in their own words** if anything above raises a question — a legitimate change has a clear, specific answer; a request that gets a vague or evasive answer, or gets quietly withdrawn, has told you something.
 9. **When in doubt, request the change be split** so the security-relevant part can be reviewed on its own, separate from an unrelated refactor or cleanup that's bundled in the same PR to reduce scrutiny.
 
+## Comment tags for a security finding
+
+Use the tags from `secure-code-review` so a bypass cannot be mistaken for a
+style note:
+
+- **BLOCK** — a control is weakened or bypassable. The review must be
+  `CHANGES_REQUESTED`.
+- **JUSTIFICATION** — immediately after the BLOCK: which control, which input
+  reaches it, and the proof (a failing test, a concrete request, or a diff line
+  that makes the check conditional).
+- **QUESTION** — the diff shape is suspicious but you cannot yet name the
+  control it breaks; ask before approving.
+- **FOLLOW-UP** — a real hardening item outside this diff; link the issue.
+
+If the PR's stated purpose and its security-relevant scope do not match, say so
+in a **BLOCK** comment and ask for the security part to be split, rather than
+approving the bundle.
+
 ## Anti-patterns
 
 - **Approving because the test suite passes** — tests validate the behavior someone thought to write a test for; a loophole is specifically the behavior nobody wrote a test to forbid.

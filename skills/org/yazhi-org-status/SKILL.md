@@ -11,7 +11,7 @@ Each public repo's row links to a dedicated skill with that repo's full layer ma
 
 | Repo | Purpose | Stack | Status | Detail |
 |---|---|---|---|---|
-| `yazhi-api` | Central gRPC orchestrator: agents, IAM/Circle, RAG, memory, skills | Python 3.11, gRPC, SQLite | v1.13.0 — gRPC transport, IAM/Circle, two ingestion pipelines live; Pilot Oct 2026, Launch Dec 2026 | — (private repo, no public skill) |
+| `yazhi-api` | Central inference and agent orchestrator: gRPC + HTTP edge, IAM/Circle, RAG, memory, metering | Python 3.11, gRPC, Postgres 16 + pgvector | Enterprise-readiness score 2.6/5 (#696); Postgres is canonical, SQLite retired; 33 open PRs, 33 open issues | — (private repo, no public skill) |
 | `adhan` | From-scratch Tamil SLM: swaram-token tokenizer, JAX/Flax training | Python, JAX/Flax, MLflow | Phase 0 + A done; Phase 3 (pretrain `adhan-nano`) in progress | `adhan-status` |
 | `open-sangam` | Sangam-era Tamil literature reader + AI agent assembly (சங்க அவை) | React/Vite, Firebase, Gemini via OpenRouter | Phase 1 (scrape/normalize) done — 18 poems, 2,552 verses; Phase 2 (English translation) drafting nightly; Phase 3 (reader) in progress | `open-sangam-status` |
 | `yazh-unity` | AR/XR Tamil pet app, on-device ONNX inference | Unity 6, C#, Barracuda | Production-ready code; blocked on Play Store / App Store signing credentials (founder gate) | `yazh-unity-status` |
@@ -28,7 +28,7 @@ Sovereign, air-gap-capable Tamil AI: a child, or anyone, should be able to talk,
 ## Workflow
 
 1. **Read the repo's own context file first** — `CONTEXT.md` / `NEXT_ACTION.md` (`yazhi-api`), `ROADMAP_JAX_SLM.md` (`adhan`), `docs/ROADMAP.md` + `docs/PROJECT_TRACKER.md` (`open-sangam`). This skill is the map, not the territory — it goes stale the moment a phase closes.
-2. **Check the milestone dates before proposing scope.** `yazhi-api` has two hard dates: Pilot (Oct 2026 — gRPC protocol freeze, Circle IAM, core agent postures, installer CLI) and Launch (Dec 2026 — distributed ingestion, zero-cloud telemetry, Rust FFI bridges). Flag work serving neither instead of silently absorbing it.
+2. **Check the milestone dates before proposing scope.** `yazhi-api`'s next gate is the sellable-API milestone (`[enterprise] Sellable API v1`, 2027-03-31), indexed by #696. Flag work that serves neither a P0 nor the current milestone instead of silently absorbing it.
 3. **Never add a model or model weight into `yazhi-api`.** It calls Adhan/Yazh as external services, by design.
 4. **For Tamil-text work, check the domain skill first** — `tamil-text-processing`, `tamil-aksharas`, `tamil-morphology-nlp` — before reinventing the swaram/akshara handling `adhan` and `illakiya` already implement.
 5. **Treat `yazh-unity` and `yazh-kutty` as founder-gated.** The former is blocked purely on signing credentials, not engineering. The latter has no code yet; confirm scope before starting.
@@ -37,7 +37,7 @@ Sovereign, air-gap-capable Tamil AI: a child, or anyone, should be able to talk,
 ## Next course of action, by repo (most urgent first)
 
 1. `open-sangam` — close Agents M1 (ஔவையார் Avvaiyar eval set, due 2026-08-31), parse colophon metadata (Corpus Phase C), keep the nightly English-translation pipeline running Phase 1 → 3.
-2. `yazhi-api` — land `core/context.py` (`YazhiContext`) before new domain work; fix the `api_keys` CHECK-constraint migration (3 known-failing tests); build data layers for the empty `governance` and `health` domains.
+2. `yazhi-api` — close the enterprise P0s in #696: public chat contract (#370), metering (#681), CI throughput (#685) and a rehearsed release/rollback (#670). Use #696 as the index; do not open a second tracker for the same gap.
 3. `adhan` — finish Phase 3 pretraining of `adhan-nano`, then Phase 4 Tamil-specific eval probes.
 4. `yazh-unity` — unblock signing credentials (Play Store + App Store); everything else is done.
 5. `illakiya` — grow the dictionary past 836 words and widen sandhi rule coverage.

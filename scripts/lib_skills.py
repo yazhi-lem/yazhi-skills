@@ -20,6 +20,7 @@ CATEGORY_TITLES: Dict[str, str] = {
     "repos": "Repositories",
     "gtm": "Go-To-Market",
     "fde": "Forward-Deployed Engineering",
+    "ops": "Operations & Delivery",
     "ai-ml": "AI/ML",
     "sovereign": "Sovereign",
     "security": "Security",

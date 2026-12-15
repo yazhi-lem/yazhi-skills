@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 88,
+  "count": 92,
   "categories": [
     {
       "id": "org",
@@ -30,6 +30,12 @@
       "title": "Forward-Deployed Engineering",
       "path": "skills/fde",
       "count": 13
+    },
+    {
+      "id": "ops",
+      "title": "Operations & Delivery",
+      "path": "skills/ops",
+      "count": 4
     },
     {
       "id": "ai-ml",
@@ -230,6 +236,30 @@
       "category": "fde",
       "path": "skills/fde/vajra-assistant/SKILL.md",
       "description": "Use when acting as a startup co-founder in a working session — brainstorming a product direction, running a learning or ideation session, or turning a decision into a linked Obsidian note and a JSON configuration. Helps you end every session with durable, discoverable artifacts instead of a chat transcript nobody rereads."
+    },
+    {
+      "name": "backlog-management",
+      "category": "ops",
+      "path": "skills/ops/backlog-management/SKILL.md",
+      "description": "Use when a backlog has become a wall of trackers with no child issues, duplicate epics, competing priority labels, or no way to answer \"what is in flight, who owns it, when will it land\". Helps you refactor it into one ranked, owned, estimated queue."
+    },
+    {
+      "name": "change-management",
+      "category": "ops",
+      "path": "skills/ops/change-management/SKILL.md",
+      "description": "Use when a change is about to leave the branch — a production deploy, a schema migration, an auth or tenancy change, or any customer-visible behaviour change — and you need a change record, approval path and rollback that does not depend on tribal knowledge. Helps you ship small, reversible changes instead of risky big-bang releases."
+    },
+    {
+      "name": "engineering-structure",
+      "category": "ops",
+      "path": "skills/ops/engineering-structure/SKILL.md",
+      "description": "Use when creating or reviewing modules, packages, files, or variable names — or when a repo has become a junk drawer of `utils`, `misc`, duplicate entry points and unclear ownership. Helps you apply Google-style naming and a directory layout a new engineer can navigate without a guide."
+    },
+    {
+      "name": "project-planning",
+      "category": "ops",
+      "path": "skills/ops/project-planning/SKILL.md",
+      "description": "Use when turning a goal into a deliverable plan — a quarter, a launch, a multi-team project, or a single epic with no dates, owners, or exit gates. Helps you produce a milestone plan that a PM can run and a reviewer can audit, instead of a list of wishes."
     },
     {
       "name": "aram-harness",

@@ -16,7 +16,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 76 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 92 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -49,10 +49,10 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 76 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 92 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 76 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 92 reference files.
 
 Those 76 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 77 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
@@ -80,7 +80,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (88 skills)
+## Catalog (92 skills)
 
 ### Go-To-Market (gtm)
 
@@ -128,6 +128,15 @@ One skill per public yazhi-lem repository — its own layer map, workflow, next 
 | [`thozhan-dev`](skills/fde/thozhan-dev/SKILL.md) | Offline-first Flutter and Dioxus surfaces with local predictive Tamil input |
 | [`uyir-sre`](skills/fde/uyir-sre/SKILL.md) | systemd daemons, watchdogs and bounded crash recovery on edge nodes |
 | [`vajra-assistant`](skills/fde/vajra-assistant/SKILL.md) | Co-founder sessions that end in linked Obsidian notes and JSON artifacts |
+
+### Operations & Delivery (ops)
+
+| Skill | Covers |
+| --- | --- |
+| [`project-planning`](skills/ops/project-planning/SKILL.md) | Turning a goal into outcomes, milestones, estimates, dependencies and a weekly re-score |
+| [`change-management`](skills/ops/change-management/SKILL.md) | Risk tiers, change records, approvals, canary windows and rollback triggers |
+| [`backlog-management`](skills/ops/backlog-management/SKILL.md) | One index, atomic leaves, one priority scale, owners and WIP limits |
+| [`engineering-structure`](skills/ops/engineering-structure/SKILL.md) | Google-style naming and a directory layout that stays navigable |
 
 ### AI/ML (ai-ml)
 
