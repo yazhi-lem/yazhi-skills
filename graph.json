@@ -1,7 +1,7 @@
 {
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "nodes": 92,
-  "edges": 319,
+  "nodes": 93,
+  "edges": 325,
   "orphans": [],
   "isolated": [],
   "skills": [
@@ -72,10 +72,12 @@
       "name": "apex-operator",
       "category": "tools",
       "out": [
+        "brain-operator",
         "upstream-monitor",
         "yazhi-org-status"
       ],
       "in": [
+        "brain-operator",
         "upstream-monitor",
         "yazhi-org-status"
       ]
@@ -136,6 +138,20 @@
         "change-management",
         "engineering-structure",
         "project-planning"
+      ]
+    },
+    {
+      "name": "brain-operator",
+      "category": "tools",
+      "out": [
+        "apex-operator",
+        "tamil-content-writing",
+        "upstream-monitor",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "apex-operator",
+        "yazhi-org-status"
       ]
     },
     {
@@ -1040,6 +1056,7 @@
         "tamil-transliteration"
       ],
       "in": [
+        "brain-operator",
         "open-sangam-status",
         "tamil-localization",
         "tamil-morphology-nlp",
@@ -1284,6 +1301,7 @@
       ],
       "in": [
         "apex-operator",
+        "brain-operator",
         "yazhi-org-status"
       ]
     },
@@ -1355,6 +1373,7 @@
         "adhan-status",
         "airgapped-llm-deployment",
         "apex-operator",
+        "brain-operator",
         "fine-tuning-workflow",
         "illakiya-status",
         "open-sangam-status",
@@ -1371,6 +1390,7 @@
         "adhan-status",
         "anbu-ops",
         "apex-operator",
+        "brain-operator",
         "illakiya-status",
         "open-sangam-status",
         "styleguide-status",

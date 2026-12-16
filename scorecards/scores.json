@@ -1,0 +1,1881 @@
+{
+  "generatedBy": "scripts/score_skills.py — do not edit by hand",
+  "rubric": {
+    "length": "2 inside 350-850 words, 1 inside 300-900",
+    "concrete_numbers": "2 with >=25 digits, 1 with >=10",
+    "table": "1 with >=6 table rows",
+    "cross_refs": "1 with >=2 resolved sibling links",
+    "anti_patterns": "1 with an Anti-patterns or failure modes section",
+    "workflow_steps": "1 with >=3 numbered steps"
+  },
+  "count": 93,
+  "grades": {
+    "A": 47,
+    "B": 32,
+    "C": 10,
+    "D": 4
+  },
+  "mean": 7.3,
+  "skills": [
+    {
+      "name": "adhan-status",
+      "category": "repos",
+      "words": 668,
+      "digits": 40,
+      "table_rows": 11,
+      "cross_refs": 4,
+      "steps": 11,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "age-appropriate-explaining",
+      "category": "yazh-life",
+      "words": 599,
+      "digits": 33,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "airgapped-llm-deployment",
+      "category": "sovereign",
+      "words": 614,
+      "digits": 13,
+      "table_rows": 6,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "anbu-ops",
+      "category": "fde",
+      "words": 496,
+      "digits": 9,
+      "table_rows": 12,
+      "cross_refs": 5,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "concrete_numbers"
+    },
+    {
+      "name": "apex-operator",
+      "category": "tools",
+      "words": 582,
+      "digits": 23,
+      "table_rows": 12,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "api-design",
+      "category": "tools",
+      "words": 648,
+      "digits": 50,
+      "table_rows": 7,
+      "cross_refs": 2,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "aram-harness",
+      "category": "ai-ml",
+      "words": 566,
+      "digits": 63,
+      "table_rows": 16,
+      "cross_refs": 4,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "arivu-data",
+      "category": "fde",
+      "words": 544,
+      "digits": 29,
+      "table_rows": 13,
+      "cross_refs": 7,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "backlog-management",
+      "category": "ops",
+      "words": 549,
+      "digits": 27,
+      "table_rows": 14,
+      "cross_refs": 3,
+      "steps": 10,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "brain-operator",
+      "category": "tools",
+      "words": 842,
+      "digits": 29,
+      "table_rows": 18,
+      "cross_refs": 4,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "browser-automation",
+      "category": "computer-use",
+      "words": 598,
+      "digits": 46,
+      "table_rows": 7,
+      "cross_refs": 2,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "change-management",
+      "category": "ops",
+      "words": 548,
+      "digits": 36,
+      "table_rows": 6,
+      "cross_refs": 3,
+      "steps": 17,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "channel-and-partnerships",
+      "category": "gtm",
+      "words": 705,
+      "digits": 17,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "cli-tool-design",
+      "category": "tools",
+      "words": 613,
+      "digits": 35,
+      "table_rows": 8,
+      "cross_refs": 2,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "codebase-vulnerability-audit",
+      "category": "security",
+      "words": 833,
+      "digits": 20,
+      "table_rows": 7,
+      "cross_refs": 4,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "content-quality-review",
+      "category": "social-media",
+      "words": 630,
+      "digits": 16,
+      "table_rows": 7,
+      "cross_refs": 1,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 0,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "cross_refs"
+    },
+    {
+      "name": "content-repurposing",
+      "category": "social-media",
+      "words": 399,
+      "digits": 15,
+      "table_rows": 10,
+      "cross_refs": 3,
+      "steps": 3,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "customer-discovery",
+      "category": "fde",
+      "words": 661,
+      "digits": 12,
+      "table_rows": 7,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "data-residency-compliance",
+      "category": "sovereign",
+      "words": 702,
+      "digits": 38,
+      "table_rows": 7,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "deployment-runbook",
+      "category": "fde",
+      "words": 639,
+      "digits": 13,
+      "table_rows": 8,
+      "cross_refs": 2,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "desktop-workflow-automation",
+      "category": "computer-use",
+      "words": 750,
+      "digits": 32,
+      "table_rows": 6,
+      "cross_refs": 2,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "engineering-structure",
+      "category": "ops",
+      "words": 591,
+      "digits": 16,
+      "table_rows": 10,
+      "cross_refs": 3,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "enterprise-integration",
+      "category": "fde",
+      "words": 658,
+      "digits": 28,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "environment-security-hardening",
+      "category": "security",
+      "words": 780,
+      "digits": 13,
+      "table_rows": 8,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "feelings-and-friendship",
+      "category": "yazh-life",
+      "words": 666,
+      "digits": 8,
+      "table_rows": 7,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "concrete_numbers"
+    },
+    {
+      "name": "fine-tuning-workflow",
+      "category": "ai-ml",
+      "words": 669,
+      "digits": 47,
+      "table_rows": 6,
+      "cross_refs": 4,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "first-aid-and-emergencies",
+      "category": "yazh-life",
+      "words": 791,
+      "digits": 31,
+      "table_rows": 18,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "first-coding-steps",
+      "category": "yazh-life",
+      "words": 612,
+      "digits": 37,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "gui-agent-design",
+      "category": "computer-use",
+      "words": 710,
+      "digits": 23,
+      "table_rows": 12,
+      "cross_refs": 2,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "hashtag-and-platform-strategy",
+      "category": "social-media",
+      "words": 396,
+      "digits": 22,
+      "table_rows": 11,
+      "cross_refs": 2,
+      "steps": 2,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 0
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "workflow_steps"
+    },
+    {
+      "name": "healthy-habits",
+      "category": "yazh-life",
+      "words": 608,
+      "digits": 36,
+      "table_rows": 9,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "homework-coaching",
+      "category": "yazh-life",
+      "words": 601,
+      "digits": 29,
+      "table_rows": 8,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "illakiya-status",
+      "category": "repos",
+      "words": 657,
+      "digits": 47,
+      "table_rows": 10,
+      "cross_refs": 3,
+      "steps": 12,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "incident-response",
+      "category": "security",
+      "words": 648,
+      "digits": 34,
+      "table_rows": 6,
+      "cross_refs": 4,
+      "steps": 15,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "kanaku-biz",
+      "category": "fde",
+      "words": 513,
+      "digits": 28,
+      "table_rows": 10,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "karuppu-sec",
+      "category": "fde",
+      "words": 457,
+      "digits": 46,
+      "table_rows": 11,
+      "cross_refs": 5,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "kitchen-and-home-basics",
+      "category": "yazh-life",
+      "words": 689,
+      "digits": 18,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "launch-planning",
+      "category": "gtm",
+      "words": 696,
+      "digits": 31,
+      "table_rows": 6,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "llm-evaluation",
+      "category": "ai-ml",
+      "words": 665,
+      "digits": 51,
+      "table_rows": 6,
+      "cross_refs": 2,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "llm-security-review",
+      "category": "security",
+      "words": 751,
+      "digits": 17,
+      "table_rows": 8,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "mcp-server-development",
+      "category": "tools",
+      "words": 597,
+      "digits": 19,
+      "table_rows": 5,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 0,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "table"
+    },
+    {
+      "name": "model-monitoring",
+      "category": "ai-ml",
+      "words": 741,
+      "digits": 81,
+      "table_rows": 9,
+      "cross_refs": 3,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "money-basics",
+      "category": "yazh-life",
+      "words": 627,
+      "digits": 73,
+      "table_rows": 5,
+      "cross_refs": 2,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 0,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "table"
+    },
+    {
+      "name": "online-safety",
+      "category": "yazh-life",
+      "words": 682,
+      "digits": 12,
+      "table_rows": 11,
+      "cross_refs": 5,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "open-model-selection",
+      "category": "sovereign",
+      "words": 672,
+      "digits": 14,
+      "table_rows": 7,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "open-sangam-status",
+      "category": "repos",
+      "words": 646,
+      "digits": 58,
+      "table_rows": 6,
+      "cross_refs": 4,
+      "steps": 12,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "oviya-design",
+      "category": "fde",
+      "words": 490,
+      "digits": 39,
+      "table_rows": 12,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "poc-to-production",
+      "category": "fde",
+      "words": 683,
+      "digits": 35,
+      "table_rows": 8,
+      "cross_refs": 5,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "positioning-and-messaging",
+      "category": "gtm",
+      "words": 692,
+      "digits": 14,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "pr-loophole-review",
+      "category": "security",
+      "words": 1000,
+      "digits": 12,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 9,
+      "points": {
+        "length": 0,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 5,
+      "grade": "D",
+      "weakest": "length"
+    },
+    {
+      "name": "pricing-strategy",
+      "category": "gtm",
+      "words": 652,
+      "digits": 18,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "project-planning",
+      "category": "ops",
+      "words": 615,
+      "digits": 43,
+      "table_rows": 18,
+      "cross_refs": 3,
+      "steps": 10,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "prompt-engineering",
+      "category": "ai-ml",
+      "words": 684,
+      "digits": 46,
+      "table_rows": 6,
+      "cross_refs": 2,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "rag-pipeline-design",
+      "category": "ai-ml",
+      "words": 603,
+      "digits": 79,
+      "table_rows": 6,
+      "cross_refs": 3,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "reel-script-generation",
+      "category": "social-media",
+      "words": 374,
+      "digits": 50,
+      "table_rows": 9,
+      "cross_refs": 2,
+      "steps": 3,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "sales-enablement",
+      "category": "gtm",
+      "words": 659,
+      "digits": 18,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "science-projects",
+      "category": "yazh-life",
+      "words": 638,
+      "digits": 23,
+      "table_rows": 14,
+      "cross_refs": 3,
+      "steps": 9,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "secrets-management",
+      "category": "security",
+      "words": 673,
+      "digits": 21,
+      "table_rows": 14,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "secure-code-review",
+      "category": "security",
+      "words": 1075,
+      "digits": 10,
+      "table_rows": 24,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 0,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 5,
+      "grade": "D",
+      "weakest": "length"
+    },
+    {
+      "name": "secure-design-patterns",
+      "category": "security",
+      "words": 785,
+      "digits": 8,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "concrete_numbers"
+    },
+    {
+      "name": "security-posture-health-check",
+      "category": "security",
+      "words": 787,
+      "digits": 19,
+      "table_rows": 8,
+      "cross_refs": 5,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "skill-authoring",
+      "category": "tools",
+      "words": 791,
+      "digits": 33,
+      "table_rows": 12,
+      "cross_refs": 3,
+      "steps": 10,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "social-caption-writing",
+      "category": "social-media",
+      "words": 399,
+      "digits": 42,
+      "table_rows": 10,
+      "cross_refs": 2,
+      "steps": 5,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "social-content-master",
+      "category": "social-media",
+      "words": 598,
+      "digits": 21,
+      "table_rows": 9,
+      "cross_refs": 7,
+      "steps": 12,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "sovereign-cloud-architecture",
+      "category": "sovereign",
+      "words": 694,
+      "digits": 15,
+      "table_rows": 6,
+      "cross_refs": 4,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "speaking-and-presenting",
+      "category": "yazh-life",
+      "words": 647,
+      "digits": 27,
+      "table_rows": 7,
+      "cross_refs": 5,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "spotting-misinformation",
+      "category": "yazh-life",
+      "words": 704,
+      "digits": 18,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "stakeholder-reporting",
+      "category": "fde",
+      "words": 692,
+      "digits": 18,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "study-and-memory",
+      "category": "yazh-life",
+      "words": 597,
+      "digits": 45,
+      "table_rows": 9,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "styleguide-status",
+      "category": "repos",
+      "words": 606,
+      "digits": 24,
+      "table_rows": 6,
+      "cross_refs": 1,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 0,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "cross_refs"
+    },
+    {
+      "name": "tamil-aksharas",
+      "category": "tamil",
+      "words": 760,
+      "digits": 123,
+      "table_rows": 16,
+      "cross_refs": 5,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-content-writing",
+      "category": "tamil",
+      "words": 902,
+      "digits": 9,
+      "table_rows": 13,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 0,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 4,
+      "grade": "D",
+      "weakest": "concrete_numbers"
+    },
+    {
+      "name": "tamil-input-methods",
+      "category": "tamil",
+      "words": 659,
+      "digits": 26,
+      "table_rows": 6,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-legacy-encodings",
+      "category": "tamil",
+      "words": 671,
+      "digits": 35,
+      "table_rows": 6,
+      "cross_refs": 3,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-localization",
+      "category": "tamil",
+      "words": 897,
+      "digits": 48,
+      "table_rows": 16,
+      "cross_refs": 5,
+      "steps": 7,
+      "points": {
+        "length": 1,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-morphology-nlp",
+      "category": "tamil",
+      "words": 610,
+      "digits": 11,
+      "table_rows": 9,
+      "cross_refs": 4,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-numerals-symbols",
+      "category": "tamil",
+      "words": 579,
+      "digits": 140,
+      "table_rows": 14,
+      "cross_refs": 3,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-social-content",
+      "category": "social-media",
+      "words": 586,
+      "digits": 14,
+      "table_rows": 10,
+      "cross_refs": 5,
+      "steps": 3,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-swaram-notation",
+      "category": "tamil",
+      "words": 635,
+      "digits": 30,
+      "table_rows": 9,
+      "cross_refs": 4,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-swaram-vowels",
+      "category": "tamil",
+      "words": 799,
+      "digits": 77,
+      "table_rows": 14,
+      "cross_refs": 4,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-text-processing",
+      "category": "tamil",
+      "words": 878,
+      "digits": 71,
+      "table_rows": 16,
+      "cross_refs": 6,
+      "steps": 6,
+      "points": {
+        "length": 1,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tamil-transliteration",
+      "category": "tamil",
+      "words": 905,
+      "digits": 47,
+      "table_rows": 14,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 0,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "length"
+    },
+    {
+      "name": "thozhan-dev",
+      "category": "fde",
+      "words": 501,
+      "digits": 20,
+      "table_rows": 10,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "threat-modeling",
+      "category": "security",
+      "words": 674,
+      "digits": 25,
+      "table_rows": 8,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "time-and-planning",
+      "category": "yazh-life",
+      "words": 594,
+      "digits": 40,
+      "table_rows": 7,
+      "cross_refs": 3,
+      "steps": 8,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "tone-of-voice-application",
+      "category": "social-media",
+      "words": 458,
+      "digits": 7,
+      "table_rows": 11,
+      "cross_refs": 1,
+      "steps": 4,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 0,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 5,
+      "grade": "D",
+      "weakest": "concrete_numbers"
+    },
+    {
+      "name": "upstream-monitor",
+      "category": "tools",
+      "words": 493,
+      "digits": 10,
+      "table_rows": 10,
+      "cross_refs": 2,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 1,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "uyir-sre",
+      "category": "fde",
+      "words": 501,
+      "digits": 45,
+      "table_rows": 10,
+      "cross_refs": 3,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "vajra-assistant",
+      "category": "fde",
+      "words": 443,
+      "digits": 9,
+      "table_rows": 11,
+      "cross_refs": 4,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "concrete_numbers"
+    },
+    {
+      "name": "yazh-unity-status",
+      "category": "repos",
+      "words": 609,
+      "digits": 30,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 11,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "yazhi-dev-status",
+      "category": "repos",
+      "words": 629,
+      "digits": 38,
+      "table_rows": 7,
+      "cross_refs": 1,
+      "steps": 10,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 0,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 7,
+      "grade": "B",
+      "weakest": "cross_refs"
+    },
+    {
+      "name": "yazhi-harness",
+      "category": "ai-ml",
+      "words": 588,
+      "digits": 54,
+      "table_rows": 13,
+      "cross_refs": 3,
+      "steps": 7,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
+    },
+    {
+      "name": "yazhi-org-status",
+      "category": "org",
+      "words": 1035,
+      "digits": 115,
+      "table_rows": 11,
+      "cross_refs": 15,
+      "steps": 13,
+      "points": {
+        "length": 0,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "length"
+    }
+  ]
+}

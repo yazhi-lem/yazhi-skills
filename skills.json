@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 92,
+  "count": 93,
   "categories": [
     {
       "id": "org",
@@ -71,7 +71,7 @@
       "id": "tools",
       "title": "Tools",
       "path": "skills/tools",
-      "count": 6
+      "count": 7
     },
     {
       "id": "yazh-life",
@@ -547,6 +547,13 @@
       "category": "tools",
       "path": "skills/tools/api-design/SKILL.md",
       "description": "Use when designing a new REST or RPC API surface, or reviewing an existing one for consistency — resource naming, versioning, pagination, error shapes, and backward compatibility. Helps you avoid the breaking-change and inconsistency traps that make an API painful for every client that integrates against it.",
+      "genericTask": ""
+    },
+    {
+      "name": "brain-operator",
+      "category": "tools",
+      "path": "skills/tools/brain-operator/SKILL.md",
+      "description": "Use when you need to recall what the workspace already knows before planning, when you learn something worth keeping, or when Tamil copy needs a deterministic check — the Yazhi Brain is a Markdown zettelkasten with hybrid search, a link graph, a Tamil lint and an MCP server. Helps you read cited notes instead of re-deriving facts, and capture once instead of writing the same knowledge into three files.",
       "genericTask": ""
     },
     {

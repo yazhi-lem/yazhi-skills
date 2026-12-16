@@ -78,14 +78,16 @@ Regenerate it (and the plugin manifest's skill paths) after adding a skill:
 ```bash
 python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugin.json
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
+python3 scripts/score_skills.py      # rewrite scorecards/ (add --check in CI)
 ```
 
-## Catalog (92 skills)
+## Catalog (93 skills)
 
 Pick a category from [`CATEGORIES.md`](CATEGORIES.md) first — generated from disk, with
 one purpose line per category. For the graph between skills (and generated backlinks) see
 [`LINKS.md`](LINKS.md). For the everyday-development path through this library, see
-[`DEV.md`](DEV.md).
+[`DEV.md`](DEV.md). Quality per skill is scored in
+[`scorecards/README.md`](scorecards/README.md) — generated, not argued.
 
 ### Go-To-Market (gtm)
 
@@ -212,6 +214,7 @@ One skill per public yazhi-lem repository — its own layer map, workflow, next 
 | [`cli-tool-design`](skills/tools/cli-tool-design/SKILL.md) | Flags, defaults, output modes, exit codes, and help text for CLIs |
 | [`api-design`](skills/tools/api-design/SKILL.md) | Resource naming, versioning, pagination, and backward compatibility |
 | [`skill-authoring`](skills/tools/skill-authoring/SKILL.md) | The frontmatter contract and quality bar for SKILL.md files in this repo |
+| [`brain-operator`](skills/tools/brain-operator/SKILL.md) | Read, capture and lint with the brain: context packs, sourced notes, Tamil lint |
 | [`apex-operator`](skills/tools/apex-operator/SKILL.md) | Operating the Yazhi stack: repo health, forge mirror, gitlink reconcile, daily maintenance |
 | [`upstream-monitor`](skills/tools/upstream-monitor/SKILL.md) | Tracking upstream OSS momentum and turning it into sourced brain notes |
 

@@ -24,6 +24,9 @@ jobs:
       - name: SKILL.md contract
         run: python3 scripts/validate_skills.py
 
+      - name: Quality scorecards are up to date
+        run: python3 scripts/score_skills.py --check
+
       - name: Manifests are valid JSON
         run: |
           python3 -m json.tool .claude-plugin/plugin.json > /dev/null
@@ -62,4 +65,33 @@ jobs:
               f"expected {len(skill_bundles)} reference files, got {len(refs)}"
           )
           print(f"bundle layout ok: {len(bundles)} bundles, one SKILL.md each")
+          PY
+
+  library:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install the library and its test runner
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pip install --quiet -e packages/yazhi_skills
+
+      - name: Library tests (contract, renditions, search)
+        run: python3 -m pytest -q packages/yazhi_skills/tests
+
+      - name: Library agrees with the generated index
+        run: |
+          python3 - <<'PY'
+          import json
+          from yazhi_skills import Library
+
+          lib = Library.discover()
+          indexed = {s["name"] for s in json.load(open("skills.json", encoding="utf-8"))["skills"]}
+          assert {s.name for s in lib} == indexed, "Library and skills.json disagree"
+          print(f"{len(lib)} skills agree")
           PY

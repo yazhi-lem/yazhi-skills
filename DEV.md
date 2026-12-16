@@ -12,6 +12,7 @@ bigger than one step — split it.
 | --- | --- |
 | New session, unknown state | [`yazhi-org-status`](skills/org/yazhi-org-status/SKILL.md) |
 | Is the workspace healthy? branches, drift, timers | [`apex-operator`](skills/tools/apex-operator/SKILL.md) |
+| What does the workspace already know about this | [`brain-operator`](skills/tools/brain-operator/SKILL.md) |
 | What changed upstream that we depend on | [`upstream-monitor`](skills/tools/upstream-monitor/SKILL.md) |
 | Which repo am I in, what phase is it | `adhan-status`, `open-sangam-status`, `illakiya-status`, `yazh-unity-status`, `yazhi-dev-status`, `styleguide-status` |
 

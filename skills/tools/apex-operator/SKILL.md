@@ -68,3 +68,5 @@ error-prone. **Apex** (`~/Yazhi/apex/bin/apex`) is the single local view.
 | --- | --- |
 | [`upstream-monitor`](../upstream-monitor/SKILL.md) | what to read when the workspace is healthy |
 | [`yazhi-org-status`](../../org/yazhi-org-status/SKILL.md) | what the plan says before you touch a repo |
+
+Memory is a separate tool: `apex brain <args>` passes through to it, but the read/search/capture routine lives in `brain-operator`.
