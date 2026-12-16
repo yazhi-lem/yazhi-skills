@@ -1,7 +1,7 @@
 {
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "nodes": 93,
-  "edges": 325,
+  "nodes": 94,
+  "edges": 330,
   "orphans": [],
   "isolated": [],
   "skills": [
@@ -176,7 +176,8 @@
       ],
       "in": [
         "backlog-management",
-        "project-planning"
+        "project-planning",
+        "review-finding-tags"
       ]
     },
     {
@@ -712,7 +713,8 @@
         "secure-design-patterns"
       ],
       "in": [
-        "codebase-vulnerability-audit"
+        "codebase-vulnerability-audit",
+        "review-finding-tags"
       ]
     },
     {
@@ -781,6 +783,19 @@
       ]
     },
     {
+      "name": "review-finding-tags",
+      "category": "security",
+      "out": [
+        "change-management",
+        "pr-loophole-review",
+        "secure-code-review",
+        "threat-modeling"
+      ],
+      "in": [
+        "secure-code-review"
+      ]
+    },
+    {
       "name": "sales-enablement",
       "category": "gtm",
       "out": [
@@ -839,6 +854,7 @@
       "out": [
         "incident-response",
         "llm-security-review",
+        "review-finding-tags",
         "secrets-management",
         "threat-modeling"
       ],
@@ -851,6 +867,7 @@
         "llm-security-review",
         "open-model-selection",
         "pr-loophole-review",
+        "review-finding-tags",
         "secrets-management",
         "secure-design-patterns",
         "security-posture-health-check",
@@ -1254,6 +1271,7 @@
         "incident-response",
         "karuppu-sec",
         "llm-security-review",
+        "review-finding-tags",
         "secrets-management",
         "secure-code-review",
         "secure-design-patterns",

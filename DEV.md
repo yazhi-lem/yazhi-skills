@@ -49,6 +49,7 @@ explain what to do with the output.
 | --- | --- |
 | Any diff touching auth, input handling, deserialisation, deps | [`secure-code-review`](skills/security/secure-code-review/SKILL.md) |
 | A diff that seems to work *around* a control | [`pr-loophole-review`](skills/security/pr-loophole-review/SKILL.md) |
+| Writing the review comments themselves, with blocking tags | [`review-finding-tags`](skills/security/review-finding-tags/SKILL.md) |
 | New LLM feature, chatbot, or agent with tools | [`llm-security-review`](skills/security/llm-security-review/SKILL.md) |
 | Designing where the checks live, not just adding them | [`secure-design-patterns`](skills/security/secure-design-patterns/SKILL.md) |
 | Prompt or output shape changing | [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) |

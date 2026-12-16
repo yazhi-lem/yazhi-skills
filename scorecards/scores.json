@@ -8,14 +8,14 @@
     "anti_patterns": "1 with an Anti-patterns or failure modes section",
     "workflow_steps": "1 with >=3 numbered steps"
   },
-  "count": 93,
+  "count": 94,
   "grades": {
     "A": 47,
-    "B": 32,
-    "C": 10,
-    "D": 4
+    "B": 33,
+    "C": 11,
+    "D": 3
   },
-  "mean": 7.3,
+  "mean": 7.31,
   "skills": [
     {
       "name": "adhan-status",
@@ -1118,6 +1118,26 @@
       "weakest": "anti_patterns"
     },
     {
+      "name": "review-finding-tags",
+      "category": "security",
+      "words": 729,
+      "digits": 9,
+      "table_rows": 14,
+      "cross_refs": 4,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 0,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 6,
+      "grade": "C",
+      "weakest": "concrete_numbers"
+    },
+    {
       "name": "sales-enablement",
       "category": "gtm",
       "words": 659,
@@ -1180,22 +1200,22 @@
     {
       "name": "secure-code-review",
       "category": "security",
-      "words": 1075,
-      "digits": 10,
-      "table_rows": 24,
-      "cross_refs": 4,
-      "steps": 8,
+      "words": 684,
+      "digits": 11,
+      "table_rows": 15,
+      "cross_refs": 5,
+      "steps": 9,
       "points": {
-        "length": 0,
+        "length": 2,
         "concrete_numbers": 1,
         "table": 1,
         "cross_refs": 1,
         "anti_patterns": 1,
         "workflow_steps": 1
       },
-      "score": 5,
-      "grade": "D",
-      "weakest": "length"
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
     },
     {
       "name": "secure-design-patterns",

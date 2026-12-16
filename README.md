@@ -81,7 +81,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 python3 scripts/score_skills.py      # rewrite scorecards/ (add --check in CI)
 ```
 
-## Catalog (93 skills)
+## Catalog (94 skills)
 
 Pick a category from [`CATEGORIES.md`](CATEGORIES.md) first — generated from disk, with
 one purpose line per category. For the graph between skills (and generated backlinks) see
@@ -174,6 +174,7 @@ One skill per public yazhi-lem repository — its own layer map, workflow, next 
 | [`threat-modeling`](skills/security/threat-modeling/SKILL.md) | Enumerating and prioritizing threats before a system ships |
 | [`secure-design-patterns`](skills/security/secure-design-patterns/SKILL.md) | Chokepoint auth, fail-safe defaults, and least privilege in code structure |
 | [`llm-security-review`](skills/security/llm-security-review/SKILL.md) | Finding prompt injection, excessive agency, and unsafe tool/output handling |
+| [`review-finding-tags`](skills/security/review-finding-tags/SKILL.md) | Tagging review findings so a reader can sort them and nothing blocks silently |
 | [`secure-code-review`](skills/security/secure-code-review/SKILL.md) | Catching injection, broken authz, and unsafe dependency changes pre-merge |
 | [`pr-loophole-review`](skills/security/pr-loophole-review/SKILL.md) | Spotting a deliberately or carelessly introduced bypass hidden in one PR |
 | [`codebase-vulnerability-audit`](skills/security/codebase-vulnerability-audit/SKILL.md) | Sweeping an entire existing codebase for dead auth checks and forgotten backdoors |

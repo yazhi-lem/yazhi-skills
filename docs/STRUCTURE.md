@@ -37,9 +37,17 @@ The pods are the exception that proves it: their names are personas, but their b
 single-task (one workflow, one checklist, one anti-patterns section). A pod name may
 describe a *role*; the body still does one job.
 
-**Known non-atomic skills** (split queue, not yet done): `secure-code-review` (1075 words,
-covers injection/deserialisation *and* access control), `pr-loophole-review` (1000 words),
-`codebase-vulnerability-audit` (827 words). Each needs content surgery, not a rename.
+**Split, and how it was done:** `secure-code-review` was 1075 words holding two tasks —
+finding the defects and *writing the review comments*. The comment-tag taxonomy moved to
+`review-finding-tags` (its own workflow, table and anti-patterns); `secure-code-review`
+is now 700 words and points at it. The lesson: split on the task boundary you can see in
+the headings, not the one you assumed.
+
+**Remaining non-atomic skills** (split queue): `pr-loophole-review` (1000 words) and
+`yazhi-org-status` (996 words, a hub that may legitimately stay long — mark it as such
+rather than splitting it), plus three `tamil/` skills 50 words over the window
+(`tamil-content-writing`, `tamil-localization`, `tamil-transliteration`) that need a trim,
+not a split.
 
 ## 3. Every skill links out and is linked back
 

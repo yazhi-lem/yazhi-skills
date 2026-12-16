@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 93,
+  "count": 94,
   "categories": [
     {
       "id": "org",
@@ -53,7 +53,7 @@
       "id": "security",
       "title": "Security",
       "path": "skills/security",
-      "count": 10
+      "count": 11
     },
     {
       "id": "tamil",
@@ -400,6 +400,13 @@
       "category": "security",
       "path": "skills/security/pr-loophole-review/SKILL.md",
       "description": "Use when reviewing a specific pull request for a deliberately or carelessly introduced security bypass — an unfamiliar contributor's PR, a \"quick fix\" that touches auth or validation, or any diff where something about the change feels like it's working around a control rather than through it. Helps you spot a loophole hidden in a plausible-looking diff instead of trusting that a passing test suite means the change is safe.",
+      "genericTask": ""
+    },
+    {
+      "name": "review-finding-tags",
+      "category": "security",
+      "path": "skills/security/review-finding-tags/SKILL.md",
+      "description": "Use when you are writing the comments of a code or security review rather than finding the defects — a review that must block merge, a long review a reader needs to sort, or a finding you suspect will be argued with. Helps you tag each finding so a reader can sort a 20-comment review without reading it, and so nothing blocks merge silently.",
       "genericTask": ""
     },
     {

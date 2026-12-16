@@ -14,7 +14,9 @@ Security-focused code review is a distinct pass from functional/style review —
 5. **Review dependency changes.** Any new or bumped dependency: check for known CVEs, maintenance status, and whether the added transitive tree is proportionate to the feature. A one-line utility shouldn't pull in a network-capable package.
 6. **Check error handling and logging.** Do error paths leak stack traces, internal paths, or secrets to the client or logs? Are secrets ever interpolated into log lines?
 7. **Confirm output encoding matches the sink.** HTML-escape for HTML context, parameterize for SQL, shell-escape (or better, avoid shell entirely) for commands.
-8. **Score findings and gate merge** using the table below.
+8. **Score findings and gate merge** using the severity table below.
+9. **Tag every finding** per `review-finding-tags` — an untagged BLOCK is the one that
+   gets ignored.
 
 ## Injection class checklist
 
@@ -27,50 +29,6 @@ Security-focused code review is a distinct pass from functional/style review —
 | Deserialization | pickle/YAML/native (un)serialize on user data | Schema-validated formats, safe-load only |
 | SSRF | Server making outbound requests to user-supplied URLs | Allowlist destinations, block internal IP ranges |
 | Broken object-level authz | Any `GET/PUT/DELETE /resource/:id` handler | Check ownership/permission for every ID, every time |
-
-## PR comment format (required tags)
-
-Every review comment starts with one of these tags. The tag is the first word
-after the comment marker, so a reader can sort a long review without reading
-the whole body.
-
-| Tag | When to use | Merge effect |
-|---|---|---|
-| **BLOCK** | A defect that must be fixed before merge: auth bypass, injection, data loss, a failing test the PR claims passes, a missing migration, an unhandled secret. | Blocks merge. The review must be `CHANGES_REQUESTED`, never `APPROVED`. |
-| **JUSTIFICATION** | Required immediately after every **BLOCK**. State the impact, the evidence (file:line, test name, request shape), and why the current code is unsafe. A BLOCK without a JUSTIFICATION is not actionable. | — |
-| **SUGGESTION** | An improvement the author may take or leave; the change is correct without it. | Non-blocking. |
-| **NIT** | Cosmetic or naming preference. | Non-blocking. |
-| **QUESTION** | You cannot decide until the author explains intent or a behaviour. | Non-blocking until answered; if the answer reveals a defect, re-tag it **BLOCK**. |
-| **PRAISE** | Something the author did well and should keep doing. | Non-blocking. |
-| **FOLLOW-UP** | Real work that is out of scope for this PR. Link the issue that will carry it. | Non-blocking. |
-
-Format:
-
-```
-**BLOCK** — the legal tool raises instead of degrading when the embedder is missing.
-**JUSTIFICATION** — `agents/suggested_prompts_test.py::test_every_tool_returns_stub_data[nyaya]`
-is red on this head: `embed_query()` raises `EmbeddingUnavailableError`, and
-`search_act_sections` catches only `RetrieverError`. The user sees a tool error
-instead of the guard's refusal.
-**FIX** — make the lazy failure a `RetrieverError`, or catch it in the tool.
-
-**NIT** — `_turn_allowed` could be named `_turn_allowed_sections` for clarity.
-```
-
-Rules:
-
-- **A formal `APPROVED` state and a "blocked by" comment are contradictory.**
-  If any **BLOCK** exists, request changes. Do not approve "so we can merge and
-  fix later" unless the author has explicitly accepted the risk in writing and
-  the repository's policy allows it.
-- **One issue per comment.** Do not bury a BLOCK inside a paragraph of nits.
-- **Put BLOCKs first.** A review with ten comments should open with the one
-  that cannot merge.
-- **JUSTIFICATION carries evidence, not opinion.** "This feels unsafe" is not a
-  justification; a failing test, a missing check, or a concrete request that
-  bypasses the control is.
-- **FOLLOW-UP needs a link.** If there is no issue yet, create one before
-  commenting.
 
 ## Severity gate
 
