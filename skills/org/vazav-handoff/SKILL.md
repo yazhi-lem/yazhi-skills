@@ -33,7 +33,13 @@ A fix request is a prompt the author can paste into their agent verbatim, in fiv
 ## Workflow
 
 1. **Collect facts, never memory.** `gh pr list --state merged/open --json number,title` per repo; `git log --oneline -10` where you worked. No number, branch, or line — no claim.
-2. **Map outcomes to workstreams.** The `yazhi-org-status` table: Domains, Agents, Apps, Tamil, Console, Circle, Swaram/Adhan, Platform. Every stream gets a line, even "no movement today".
+2. **Map outcomes to workstreams.** The `yazhi-org-status` table: Domains, Agents, Apps, Tamil, Console, Circle, Swaram/Adhan, Platform. Every stream gets a line, even "no movement today". Keep a running grid so a quiet stream is visible at a glance:
+
+| Workstream | Owner | Today | Next |
+|---|---|---|---|
+| Agents | @parottaaah | suites shipped | delegation slice |
+| Circle | @Deepika1224-tech | role grants proven | credits merge |
+| Swaram/Adhan | @ParthibanS2810 | branch backed up | open the PR |
 3. **Triage the review queue.** Discord mentions → `gh pr view` states → OPEN subset only, with reviewer or "needs reviewer" per PR.
 4. **Write into the brain, not a chat.** `brain capture -t "Newsletter <date> — shipped, in review, next" -b "<three sections>" -f daily --tags handoff,newsletter,vazav --source <repo file>#L1`, then `brain digest`. Budget 500–650 words.
 5. **Name the ask.** "Next" opens with one item and one name — e.g. "Vazav: rebase `vazav-spear/public-claims` onto adhan main and open the PR."
