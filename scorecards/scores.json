@@ -10,12 +10,12 @@
   },
   "count": 95,
   "grades": {
-    "A": 48,
-    "B": 34,
+    "A": 47,
+    "B": 35,
     "C": 11,
     "D": 2
   },
-  "mean": 7.34,
+  "mean": 7.33,
   "skills": [
     {
       "name": "adhan-status",
@@ -1820,22 +1820,22 @@
     {
       "name": "vazav-handoff",
       "category": "org",
-      "words": 761,
-      "digits": 43,
-      "table_rows": 10,
+      "words": 687,
+      "digits": 37,
+      "table_rows": 5,
       "cross_refs": 3,
       "steps": 6,
       "points": {
         "length": 2,
         "concrete_numbers": 2,
-        "table": 1,
+        "table": 0,
         "cross_refs": 1,
         "anti_patterns": 1,
         "workflow_steps": 1
       },
-      "score": 8,
-      "grade": "A",
-      "weakest": "anti_patterns"
+      "score": 7,
+      "grade": "B",
+      "weakest": "table"
     },
     {
       "name": "yazh-unity-status",
