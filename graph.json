@@ -1,8 +1,10 @@
 {
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "nodes": 94,
-  "edges": 330,
-  "orphans": [],
+  "nodes": 95,
+  "edges": 333,
+  "orphans": [
+    "vazav-handoff"
+  ],
   "isolated": [],
   "skills": [
     {
@@ -151,6 +153,7 @@
       ],
       "in": [
         "apex-operator",
+        "vazav-handoff",
         "yazhi-org-status"
       ]
     },
@@ -914,7 +917,8 @@
         "anbu-ops",
         "mcp-server-development",
         "oviya-design",
-        "vajra-assistant"
+        "vajra-assistant",
+        "vazav-handoff"
       ]
     },
     {
@@ -1350,6 +1354,16 @@
       ]
     },
     {
+      "name": "vazav-handoff",
+      "category": "org",
+      "out": [
+        "brain-operator",
+        "skill-authoring",
+        "yazhi-org-status"
+      ],
+      "in": []
+    },
+    {
       "name": "yazh-unity-status",
       "category": "repos",
       "out": [
@@ -1413,6 +1427,7 @@
         "open-sangam-status",
         "styleguide-status",
         "vajra-assistant",
+        "vazav-handoff",
         "yazh-unity-status",
         "yazhi-dev-status"
       ]

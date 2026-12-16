@@ -81,7 +81,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 python3 scripts/score_skills.py      # rewrite scorecards/ (add --check in CI)
 ```
 
-## Catalog (94 skills)
+## Catalog (95 skills)
 
 Pick a category from [`CATEGORIES.md`](CATEGORIES.md) first — generated from disk, with
 one purpose line per category. For the graph between skills (and generated backlinks) see
@@ -104,6 +104,7 @@ one purpose line per category. For the graph between skills (and generated backl
 | Skill | Covers |
 | --- | --- |
 | [`yazhi-org-status`](skills/org/yazhi-org-status/SKILL.md) | Current status, vision, and next actions across all nine yazhi-lem repos |
+| [`vazav-handoff`](skills/org/vazav-handoff/SKILL.md) | Writing the founder's daily handoff to Vazav and the fedrals into Yazhi/brain — today, progress, next top of mind |
 
 ### Repositories (repos)
 

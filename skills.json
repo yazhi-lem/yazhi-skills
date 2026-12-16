@@ -5,13 +5,13 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 94,
+  "count": 95,
   "categories": [
     {
       "id": "org",
       "title": "Organization",
       "path": "skills/org",
-      "count": 1
+      "count": 2
     },
     {
       "id": "repos",
@@ -87,6 +87,13 @@
     }
   ],
   "skills": [
+    {
+      "name": "vazav-handoff",
+      "category": "org",
+      "path": "skills/org/vazav-handoff/SKILL.md",
+      "description": "Use when the founder (or an agent on their behalf) must hand off today's work to Vazav and the fedrals — what shipped, what is still open, and the next top of mind. Helps you write one detailed, standard handoff note into Yazhi/brain/ instead of a vague status paragraph nobody can act on.",
+      "genericTask": ""
+    },
     {
       "name": "yazhi-org-status",
       "category": "org",

@@ -8,14 +8,14 @@
     "anti_patterns": "1 with an Anti-patterns or failure modes section",
     "workflow_steps": "1 with >=3 numbered steps"
   },
-  "count": 94,
+  "count": 95,
   "grades": {
-    "A": 47,
+    "A": 48,
     "B": 34,
     "C": 11,
     "D": 2
   },
-  "mean": 7.33,
+  "mean": 7.34,
   "skills": [
     {
       "name": "adhan-status",
@@ -1816,6 +1816,26 @@
       "score": 6,
       "grade": "C",
       "weakest": "concrete_numbers"
+    },
+    {
+      "name": "vazav-handoff",
+      "category": "org",
+      "words": 677,
+      "digits": 30,
+      "table_rows": 8,
+      "cross_refs": 3,
+      "steps": 6,
+      "points": {
+        "length": 2,
+        "concrete_numbers": 2,
+        "table": 1,
+        "cross_refs": 1,
+        "anti_patterns": 1,
+        "workflow_steps": 1
+      },
+      "score": 8,
+      "grade": "A",
+      "weakest": "anti_patterns"
     },
     {
       "name": "yazh-unity-status",
