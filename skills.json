@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 144,
+  "count": 145,
   "categories": [
     {
       "id": "yazhi-org",
@@ -47,7 +47,7 @@
       "id": "ai-ml",
       "title": "AI/ML",
       "path": "skills/ai-ml",
-      "count": 5
+      "count": 6
     },
     {
       "id": "sovereign",
@@ -125,7 +125,7 @@
   "profiles": [
     {
       "id": "portable",
-      "count": 101
+      "count": 102
     }
   ],
   "collections": [
@@ -522,6 +522,13 @@
       "collection": "engineering",
       "path": "skills/ai-ml/fine-tuning-workflow/SKILL.md",
       "description": "Use when considering fine-tuning a model for a task, or when a fine-tuning run has finished and you need to know if it actually helped without breaking other capabilities. Helps you decide if fine-tuning is warranted and run the data prep, training, and regression-check workflow correctly."
+    },
+    {
+      "name": "golden-prompt-samples",
+      "category": "ai-ml",
+      "collection": null,
+      "path": "skills/ai-ml/golden-prompt-samples/SKILL.md",
+      "description": "Use when a prompt worked once and needs to become a reusable, evaluated template for an agent task, or when an agent keeps rediscovering the same instructions. Helps you capture the sample, distil it into slots, and ship it as a versioned artifact instead of a chat message that disappears."
     },
     {
       "name": "llm-evaluation",

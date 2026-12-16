@@ -114,7 +114,7 @@ python3 scripts/build_index.py      # rewrite skills.json + .claude-plugin/plugi
 python3 scripts/validate_skills.py  # check every SKILL.md against the repo contract
 ```
 
-## Catalog (144 skills)
+## Catalog (145 skills)
 
 ### Agentic (agentic)
 
@@ -198,6 +198,7 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`rag-pipeline-design`](skills/ai-ml/rag-pipeline-design/SKILL.md) | Designing chunking, embedding, retrieval, and reranking stages independently |
 | [`llm-evaluation`](skills/ai-ml/llm-evaluation/SKILL.md) | Building eval sets and choosing statistically defensible evaluation methods |
 | [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) | Structuring, versioning, and systematically iterating on prompts |
+| [`golden-prompt-samples`](skills/ai-ml/golden-prompt-samples/SKILL.md) | Turning a working prompt into a versioned, evaluated template with redacted cases |
 | [`fine-tuning-workflow`](skills/ai-ml/fine-tuning-workflow/SKILL.md) | Deciding whether to fine-tune and running data prep/training/regression checks |
 | [`model-monitoring`](skills/ai-ml/model-monitoring/SKILL.md) | Production metrics, alerting thresholds, and feedback loops for LLM systems |
 
