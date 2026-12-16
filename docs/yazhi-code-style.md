@@ -1,26 +1,26 @@
-# Code and image style profile — yazhi-api and yazhi-dev
+# Code and image style profile — Python services and the Next.js site
 
-Status: current · Owner: Vajra · Verified: 2026-12-01
+Status: current · Owner: Vajra · Verified: 2026-12-15
 Scope: The concrete style rules behind `code-designer` and `code-architect`. Read the owning repo's current docs before applying them; this page is a map, not a replacement.
 
 ## Sources of truth
 
-| Repo | Read first | Style authority |
+| Project type | Read first | Style authority |
 |---|---|---|
-| `yazhi-api` (Python service) | `CONTEXT.md`, `docs/GUIDE.md`, `.yazhi/skills/sdlc/SKILL.md`, `pyproject.toml`, `docs/testing/STRATEGY.md` | Google Python Style Guide via the `styleguide` fork; `ruff` with a no-new-findings baseline |
-| `yazhi-dev` (Next.js site) | `CONTRIBUTING.md`, `docs/SITE.md`, `src/README.md`, `brand-kit/`, `tsconfig.json`, `eslint.config.mjs` | Strict TypeScript, Next.js App Router, Tailwind tokens, brand kit v1.1 |
+| Python service | The repo's `CONTEXT.md` or contributor guide, its testing strategy, and `pyproject.toml` | Google Python Style Guide via the `styleguide` fork; `ruff` with a no-new-findings baseline |
+| Next.js site (`yazhi-dev`) | `CONTRIBUTING.md`, `docs/SITE.md`, `src/README.md`, `brand-kit/`, `tsconfig.json`, `eslint.config.mjs` | Strict TypeScript, Next.js App Router, Tailwind tokens, brand kit v1.1 |
 
 ## Readability rules
 
 ### Python service
 
 - **Google style, 100-character lines.** Full type annotations and Google-style docstrings (`Args:`, `Returns:`, `Raises:`) on public functions.
-- **Thin transport.** gRPC handlers and route handlers validate and delegate; orchestration lives in `core/pipeline.py` or `orchestrator/`; domain logic lives in `domains/`.
-- **One owner per module.** A new retriever goes in `rag/`, a new agent in `agents/<id>/`, a new domain schema in `domains/<domain>/`. Do not put business logic in `services/` or `endpoints/`.
-- **Tests are colocated `<module>_test.py`.** `test_*.py` is not collected. No `sleep`, no global-settings monkeypatch, no assertion-free test.
-- **Log and trace, never print.** Use `core.logging.get(__name__)` and `core.observability.span()`; no token, prompt, or corpus text in attributes.
-- **Data has one authority.** Postgres for typed rows and migrations; no second vector engine; no models or weights in the API repo.
-- **Dependencies are a cost.** Prefer pure Python; add runtime dependencies to both `pyproject.toml` and `requirements.txt`.
+- **Thin transport.** RPC and route handlers validate and delegate; orchestration and domain logic live in their own modules, not in the handler.
+- **One owner per module.** Put a new capability in the module that owns that kind of work; do not grow business logic in generic `services/` or `endpoints/` folders.
+- **Follow the repo's declared test naming, and confirm the runner collects it.** Read the test config before assuming a pattern. No `sleep`, no global-settings monkeypatch, no assertion-free test.
+- **Log and trace, never print.** Use the repo's logger and tracing helpers; no token, prompt, or corpus text in attributes.
+- **Data has one authority.** One store for typed rows and migrations; no second engine for convenience; no model weights in an API repo.
+- **Dependencies are a cost.** Prefer the standard library; declare each runtime dependency everywhere the repo lists them.
 
 ### Next.js site
 
@@ -64,9 +64,9 @@ Scope: The concrete style rules behind `code-designer` and `code-architect`. Rea
 
 The shared skills stay portable. The repo-specific paths, commands, and invariants live in the consuming repo:
 
-| Repo | Read |
+| Project | Read |
 |---|---|
-| `yazhi-api` | `AGENTS.md`, `.yazhi/README.md`, `.yazhi/skills/api-components`, `.yazhi/skills/architecture`, `.yazhi/skills/design`, `.yazhi/skills/testing` |
+| Python service | Its `AGENTS.md` and the architecture, design, and testing notes it ships |
 | `yazhi-dev` | `AGENTS.md`, `docs/SITE.md`, `src/README.md`, `brand-kit/`, `packages/README.md` |
 
 When a shared rule and a repo companion disagree, the repo's current `CONTEXT.md` / `docs/GUIDE.md` / `docs/SITE.md` wins for that repository.

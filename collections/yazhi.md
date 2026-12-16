@@ -19,6 +19,7 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Run the organization cadence | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) |
 | Daily PR/issue status | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) → [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Draft an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) |
+| Launch across Adhan, Open Sangam, and Illakiya (Intent, Proof, Release) | [`yazhi-trinity`](../skills/yazhi-org/yazhi-trinity/SKILL.md) |
 | Ship safely | [`org-release`](../skills/yazhi-org/org-release/SKILL.md), [`org-ethos`](../skills/yazhi-org/org-ethos/SKILL.md) |
 
 ## Company and strategy

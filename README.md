@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 134 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 144 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -83,12 +83,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 134 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 144 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 134 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 144 reference files.
 
-Those 134 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 134 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 144 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 144 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -152,8 +152,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-impactful-change`](skills/yazhi-org/org-impactful-change/SKILL.md) | PRs that land in 48h: scope, evidence, localized-string review, honest status |
 | [`org-release`](skills/yazhi-org/org-release/SKILL.md) | Releasing under எண்ணித் துணிக: runbook, rollback, safety and data-residency gates |
 | [`yazhi-trinity`](skills/yazhi-org/yazhi-trinity/SKILL.md) | The three-state launch discipline — Intent, Proof, Release — across Adhan, Open Sangam, and Illakiya |
-| [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the escalation ladder |
-| [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The engineer's day: digest, deep work, review window, close, and the recovery path |
+| [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the engineer's day, the recovery path, and the escalation ladder |
 | [`yazhi-work-status`](skills/yazhi-org/yazhi-work-status/SKILL.md) | Daily read-only queue across all repos: light PR/issue review on relevance, quality, testing, readability, and size |
 | [`org-repo-audit`](skills/yazhi-org/org-repo-audit/SKILL.md) | Report-only audits of stale, duplicate, or unhealthy docs and task artifacts across repos |
 | [`org-issue-triage`](skills/yazhi-org/org-issue-triage/SKILL.md) | Validating open issues and PRs after a strategy reset without discarding contributor work |

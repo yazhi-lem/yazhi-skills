@@ -29,7 +29,7 @@ Pi ships a small core on purpose: model requests, tool calls, sessions, and reso
 
 ## Recent session signals (2026-11-28 → 12-01)
 
-Parsed 11 recent Pi sessions across the skills, API, workspace, Capitol, and Open Sangam checkouts. The failures cluster into a few repeatable shapes; each now has an owning rule.
+Parsed 11 recent Pi sessions across the skills, workspace, and open-source project checkouts. The failures cluster into a few repeatable shapes; each now has an owning rule.
 
 | Signal | Seen | Rule | Owner |
 |---|---:|---|---|
