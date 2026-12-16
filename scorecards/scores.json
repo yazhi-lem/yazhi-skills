@@ -11,11 +11,11 @@
   "count": 94,
   "grades": {
     "A": 47,
-    "B": 33,
+    "B": 34,
     "C": 11,
-    "D": 3
+    "D": 2
   },
-  "mean": 7.31,
+  "mean": 7.33,
   "skills": [
     {
       "name": "adhan-status",
@@ -1000,22 +1000,22 @@
     {
       "name": "pr-loophole-review",
       "category": "security",
-      "words": 1000,
-      "digits": 12,
+      "words": 745,
+      "digits": 11,
       "table_rows": 8,
       "cross_refs": 3,
-      "steps": 9,
+      "steps": 8,
       "points": {
-        "length": 0,
+        "length": 2,
         "concrete_numbers": 1,
         "table": 1,
         "cross_refs": 1,
         "anti_patterns": 1,
         "workflow_steps": 1
       },
-      "score": 5,
-      "grade": "D",
-      "weakest": "length"
+      "score": 7,
+      "grade": "B",
+      "weakest": "anti_patterns"
     },
     {
       "name": "pricing-strategy",
