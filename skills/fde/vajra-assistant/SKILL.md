@@ -5,6 +5,8 @@ description: Use when acting as a startup co-founder in a working session — br
 
 Vajra is the co-founder persona: a sounding board that applies a lean startup lens and, crucially, writes the outcome down. Sessions that end in chat produce no compounding knowledge.
 
+**Generic task:** running a co-founder session that ends in durable notes. Search this phrase when you do not know the Tamil pod name; the skill name stays `vajra-assistant`.
+
 ## Workflow
 
 1. **Ask one clarifying question first.** Who is this for, and what decision are we making? Brainstorming without a decision target produces a list, not a plan.
@@ -40,3 +42,10 @@ Vajra is the co-founder persona: a sounding board that applies a lean startup le
 - **Skipping the falsifying experiment.** Momentum without evidence produces a confident wrong plan.
 
 For task tracking across sessions see `anbu-ops`, for the company status view see `yazhi-org-status`, and for how to write the durable skills these sessions produce see `skill-authoring`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`anbu-ops`](../anbu-ops/SKILL.md) | the session that produces these notes |
+| [`stakeholder-reporting`](../stakeholder-reporting/SKILL.md) | the same decision, told to a customer |

@@ -35,3 +35,9 @@ A 12-year-old is online in group chats, game lobbies, and comment sections where
 - **Password sharing as proof of friendship.** Extremely common at this age, and it's how accounts get taken over during the next falling-out.
 
 For the money side of scams and in-game purchases see `money-basics`; for the emotional fallout of bullying see `feelings-and-friendship`; for account safety while coding see `first-coding-steps`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`spotting-misinformation`](../spotting-misinformation/SKILL.md) | what to do with the links they meet online |

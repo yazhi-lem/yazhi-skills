@@ -5,6 +5,8 @@ description: Use when building or repairing a Tamil corpus pipeline — scraping
 
 Arivu owns the path from raw classical text to a trainable, reproducible corpus, and the final step from checkpoint to edge-deployable weights. Two things bite: cleaned text whose provenance is lost (so a bad source cannot be removed later), and a quantisation that fits RAM but destroys Tamil quality.
 
+**Generic task:** building or repairing a Tamil corpus pipeline. Search this phrase when you do not know the Tamil pod name; the skill name stays `arivu-data`.
+
 ## Workflow
 
 1. **Fetch with the source URL recorded per document.** Write a manifest row (source URL, licence, fetch date) as you stream each file — retrofitting provenance after a 200 MB scrape is a rewrite.
@@ -41,3 +43,11 @@ Arivu owns the path from raw classical text to a trainable, reproducible corpus,
 - **Trusting an uncleaned scrape as a corpus.** Editor notes and page numbers teach the model noise.
 
 Run the finished model through `yazhi-harness` and `aram-harness` before release; for tokenizer-level design see `tamil-text-processing`, and for general training tradeoffs see `fine-tuning-workflow`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`adhan-status`](../../repos/adhan-status/SKILL.md) | the repo this pipeline feeds |
+| [`tamil-text-processing`](../../tamil/tamil-text-processing/SKILL.md) | cluster-safe handling before any corpus filter |
+| [`thozhan-dev`](../thozhan-dev/SKILL.md) | where the quantised export ends up |

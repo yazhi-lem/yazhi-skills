@@ -41,3 +41,10 @@ Before returning copy, check it against these points:
 - **Treating "playful" as "unprofessional"**: brand tones like "playful" or "witty" get miswritten as sloppy or sarcastic, which can misrepresent the brand publicly and needs manual review before those tones are trusted.
 - **Silent default fallback**: applying default voice rules without flagging it, so the team publishes generic-sounding copy assuming it was brand-matched. Always state the voice source in output.
 - **Copying example posts too closely**: using supplied example posts as templates that get reworded rather than as a style reference, producing repetitive-sounding content across campaigns.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](SKILL.md) | the voice rules every platform inherits |

@@ -56,3 +56,9 @@ This note is appended to the platform's block, before hashtags.
 - **Treating "on-brand" as "not generic"**: correctly applying tone rules (no emoji, direct voice) can still leave a claim generic — voice and specificity are separate checks and both need to pass.
 - **Silently rewriting without a note**: fixing a weak hook or repeated opener without telling the requester what changed, making it hard to learn what "good" looks like for future manual drafts.
 - **Inventing specifics to pass the check**: adding a fabricated statistic or number just to satisfy the claim-specificity check — always flag missing data instead of manufacturing it.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the workflow this review is a step in |

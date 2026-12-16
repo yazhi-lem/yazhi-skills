@@ -5,6 +5,8 @@ description: Use when hardening a Yazhi edge node before it leaves the lab — l
 
 Karuppu owns the perimeter on nodes that are physically reachable and often on networks other people control. The two failure modes that matter: a firewall ruleset that works until reboot (then fails open), and a half-committed `.env` that puts credentials into a public repo.
 
+**Generic task:** hardening an edge node before it ships. Search this phrase when you do not know the Tamil pod name; the skill name stays `karuppu-sec`.
+
 ## Workflow
 
 1. **Inventory first.** `ss -ltnp` plus `ip addr` — every listener is attack surface, including the debug server someone started on `0.0.0.0:8000`.
@@ -34,3 +36,10 @@ Karuppu owns the perimeter on nodes that are physically reachable and often on n
 - **Treating an unlisted port as protection.** Obscurity buys minutes against scanners, not safety.
 
 For the threat-model step see `threat-modeling`, for review of perimeter-touching code see `secure-code-review`, and for secrets rotation see `incident-response`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`uyir-sre`](../uyir-sre/SKILL.md) | reboot-safe services on the same node |
+| [`secrets-management`](../../security/secrets-management/SKILL.md) | keys on an edge node, not in the repo |

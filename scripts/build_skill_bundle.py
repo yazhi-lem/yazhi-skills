@@ -197,12 +197,22 @@ def main() -> int:
                 )
             )
 
+    # A renamed or deleted skill leaves its old bundle behind, and a stale
+    # dist/skills/anbu-ops.skill still installs. Orphans count as drift.
+    known = {skill.name for skill in skills}
+    orphans = (
+        sorted(p for p in PER_SKILL_DIR.glob("*.skill") if p.stem not in known)
+        if args.per_skill and PER_SKILL_DIR.exists()
+        else []
+    )
+
     if args.check:
         stale = [
             p.relative_to(REPO_ROOT).as_posix()
             for p, data in targets
             if not p.exists() or zip_payload(p) != zip_payload_bytes(data)
         ]
+        stale += [p.relative_to(REPO_ROOT).as_posix() for p in orphans]
         if stale:
             print(
                 "out of date: " + ", ".join(stale) + "\n"
@@ -212,6 +222,10 @@ def main() -> int:
             return 1
         print(f"{len(targets)} bundle(s) up to date")
         return 0
+
+    for path in orphans:
+        path.unlink()
+        print(f"removed {path.relative_to(REPO_ROOT).as_posix()} (no such skill)")
 
     for path, data in targets:
         path.parent.mkdir(parents=True, exist_ok=True)

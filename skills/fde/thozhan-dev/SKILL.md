@@ -5,6 +5,8 @@ description: Use when shipping an offline-first Yazhi interface — a Flutter AP
 
 Thozhan builds the surfaces users touch on devices with limited RAM, intermittent power and no reliable network. Every decision favours local data and a fast first frame over feature richness.
 
+**Generic task:** shipping an offline-first interface. Search this phrase when you do not know the Tamil pod name; the skill name stays `thozhan-dev`.
+
 ## Workflow
 
 1. **Set the budget before coding.** Target device RAM, APK size ceiling and cold-start time — for the reference low-end Android, APK under 30 MB and cold start under 2.5 s are realistic goals.
@@ -39,3 +41,10 @@ Thozhan builds the surfaces users touch on devices with limited RAM, intermitten
 - **Sending keystrokes or dictionaries to a server.** It breaks the privacy promise and the offline promise at once.
 
 For the design tokens this UI consumes see `oviya-design`, for Tamil input mechanics see `tamil-input-methods`, and for the dictionary content see `tamil-text-processing`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`oviya-design`](../oviya-design/SKILL.md) | the palette and spacing source |
+| [`tamil-input-methods`](../../tamil/tamil-input-methods/SKILL.md) | predictive input without a network |

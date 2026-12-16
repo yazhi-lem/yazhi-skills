@@ -47,3 +47,10 @@ Text/VO: "<line>"
 - **Overloaded beats**: cramming two ideas into one beat, making the pacing feel rushed and hurting watch-through rate. Split into two beats instead.
 - **Missing visual cues**: writing only the spoken/on-screen line without specifying what's happening visually, leaving the editor to guess and causing rework.
 - **CTA buried mid-script**: placing the call to action before the final beats instead of at the very end, which lowers completion-to-action rate since viewers who drop off early never see it.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |

@@ -5,6 +5,8 @@ description: Use when a Yazhi edge node's background services have died, are loo
 
 Uyir keeps the local node services (Capitol backend, frontend, auth layer) alive on machines with no cloud fallback and no on-call rotation. The failure that hurts is rarely a crash you notice — it is a daemon that restarts 4,000 times overnight and silently fills the disk with logs.
 
+**Generic task:** deploying and recovering systemd services on a remote node. Search this phrase when you do not know the Tamil pod name; the skill name stays `uyir-sre`.
+
 ## Workflow
 
 1. **Audit before writing a unit.** List what is listening (`ss -ltnp`) and what is enabled (`systemctl list-unit-files --state=enabled`). A unit duplicating an existing listener fails at boot in a way that looks like a code bug.
@@ -38,3 +40,10 @@ Uyir keeps the local node services (Capitol backend, frontend, auth layer) alive
 - **Editing a unit already on disk without `daemon-reload`.** systemd keeps the old definition and the fix silently does nothing.
 
 For deploy sequencing see `deployment-runbook`, for incident process see `incident-response`, and for node hardening see `karuppu-sec`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`karuppu-sec`](../karuppu-sec/SKILL.md) | the firewall rules a recovered service still obeys |
+| [`deployment-runbook`](../deployment-runbook/SKILL.md) | rollback when recovery loops |

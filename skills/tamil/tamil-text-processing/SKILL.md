@@ -47,3 +47,10 @@ The full 247-letter inventory and how to generate it is in `tamil-aksharas`; the
 - **Reversing a string by code point** (`str.split('').reverse().join('')`) — breaks every multi-code-point cluster into disconnected, unrenderable fragments.
 
 For romanizing this text see `tamil-transliteration`; for how truncation/length limits interact with UI space budgeting see `tamil-localization`; for writing the actual Tamil copy being processed see `tamil-content-writing`; for the letter inventory itself see `tamil-aksharas` and `tamil-swaram-vowels`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`tamil-legacy-encodings`](../tamil-legacy-encodings/SKILL.md) | ingesting text that is not Unicode yet |
+| [`tamil-aksharas`](../tamil-aksharas/SKILL.md) | the inventory behind every cluster |

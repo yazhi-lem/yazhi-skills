@@ -5,6 +5,8 @@ description: Use when running a consultation across FDE personas, onboarding a n
 
 Anbu is the operations layer for a workspace staffed by multiple agents and personas. The failure that costs real time: the same decision recorded three ways, none of them the one a new contributor reads. One authoritative log beats three optimistic ones.
 
+**Generic task:** onboarding a node or agent, and reconciling task state. Search this phrase when you do not know the Tamil pod name; the skill name stays `anbu-ops`.
+
 ## Workflow
 
 1. **Open the consult with metadata.** Date, initiator, participating domains (SWE, Security, SRE, Data), and the decision to be made. A consult without a single question becomes a meeting.
@@ -40,3 +42,11 @@ Anbu is the operations layer for a workspace staffed by multiple agents and pers
 - **Actions without owners.** Unowned work silently expires.
 
 For the standing task list see `yazhi-org-status`, for deploy steps see `deployment-runbook`, and for the capability bar new personas need see `skill-authoring`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`deployment-runbook`](../deployment-runbook/SKILL.md) | handing a freshly onboarded node to a customer |
+| [`vajra-assistant`](../vajra-assistant/SKILL.md) | recording the onboarding decision where the next agent reads it |
+| [`uyir-sre`](../uyir-sre/SKILL.md) | what to do when the onboarding daemon dies later |

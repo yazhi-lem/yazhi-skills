@@ -5,6 +5,8 @@ description: Use when defining or auditing the visual identity of a Yazhi app â€
 
 Oviya owns visual identity: a dark, terracotta-and-forest palette (Sangam Earth) exported as tokens rather than scattered hex values. The failure that compounds: every screen hard-codes its own colours, so one palette change means an archaeology project across the codebase.
 
+**Generic task:** defining or auditing design tokens. Search this phrase when you do not know the Tamil pod name; the skill name stays `oviya-design`.
+
 ## Workflow
 
 1. **Audit the current casing first.** Grep for raw colour literals (`#[0-9a-f]{3,6}`, `rgb(`) outside the theme file; each hit is a future inconsistency.
@@ -41,3 +43,10 @@ Oviya owns visual identity: a dark, terracotta-and-forest palette (Sangam Earth)
 - **Shipping a heavy icon font.** It often outweighs the app's own assets on a low-storage device.
 
 For Tamil typeface coverage and rendering checks see `tamil-localization`, for the mobile shell these tokens feed see `thozhan-dev`, and for what a new skill must look like see `skill-authoring`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`thozhan-dev`](../thozhan-dev/SKILL.md) | the surfaces these tokens dress |
+| [`tamil-localization`](../../tamil/tamil-localization/SKILL.md) | layout rules Tamil needs beyond colour |

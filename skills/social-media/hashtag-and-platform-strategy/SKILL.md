@@ -40,3 +40,10 @@ NOTES: <format, timing, or platform-quirk notes>
 - **Treating hashtag suggestions as verified trends**: presenting pattern-based guesses as if they were confirmed trending tags, when no live data source was checked.
 - **One hashtag set for all platforms**: reusing the same tags on X and Instagram, ignoring that X performs worse with multiple hashtags while Instagram rewards a broader mix.
 - **Posting-time overconfidence**: stating a specific "best time to post" as fact rather than a general starting point, when actual best time depends on the specific audience's activity data.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |

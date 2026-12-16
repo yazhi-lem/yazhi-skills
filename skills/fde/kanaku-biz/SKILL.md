@@ -5,6 +5,8 @@ description: Use when pricing a self-hosted or offline Yazhi product, designing 
 
 Kanaku handles the commercial layer for products sold to communities that cannot assume a cloud, a credit card, or continuous connectivity. Pricing that assumes recurring revenue and always-online payment is a product that will not work where Yazhi deploys.
 
+**Generic task:** pricing a self-hosted product, and designing a barter payload. Search this phrase when you do not know the Tamil pod name; the skill name stays `kanaku-biz`.
+
 ## Workflow
 
 1. **Start from the resource ceiling, not the market.** Establish device cost, storage cap, and connectivity budget first; unit economics are downstream of whether the hardware fits the price.
@@ -39,3 +41,10 @@ Kanaku handles the commercial layer for products sold to communities that cannot
 - **Treating TAM/SAM/SOM as the decision.** For these deployments, unit margin at realistic volume is the deciding number.
 
 For the user research behind price sensitivity see `customer-discovery`, for the deployment cost side see `deployment-runbook`, and for offline storage constraints see `thozhan-dev`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`poc-to-production`](../poc-to-production/SKILL.md) | the gate that decides when pricing starts to matter |
+| [`deployment-runbook`](../deployment-runbook/SKILL.md) | what a licensed install actually costs to deliver |

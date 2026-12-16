@@ -44,4 +44,4 @@ Adhan is Yazhi's Tamil-first language model, built from scratch rather than fine
 - **Training against a GPU-only config on a CPU box** (or vice versa) without checking the config file's `--device` flag — the nano CPU config and default configs are not interchangeable.
 - **Naming a test `test_*.py`** instead of `<module>_tests.py` — it silently won't be collected by this repo's pytest convention.
 
-Cross-reference `yazhi-org-status` for how Adhan fits the rest of the ecosystem, `fine-tuning-workflow` for general pretrain/fine-tune tradeoffs, and `illakiya-status` for the sibling swaram/akshara-level Tamil-input work.
+Corpus work has its own skill: use `arivu-data` for scraping, cleaning, dedup and the GGUF export contract rather than re-deriving it here. Cross-reference `yazhi-org-status` for how Adhan fits the rest of the ecosystem, `fine-tuning-workflow` for general pretrain/fine-tune tradeoffs, and `illakiya-status` for the sibling swaram/akshara-level Tamil-input work.

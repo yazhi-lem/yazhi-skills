@@ -31,6 +31,56 @@ CATEGORY_TITLES: Dict[str, str] = {
     "social-media": "Social Media",
 }
 
+# Category id -> one line saying what belongs there and when to route to it.
+# Generated into CATEGORIES.md; keep this the only place a category is described.
+CATEGORY_PURPOSE: Dict[str, str] = {
+    "org": "Cross-repo status, vision and priorities: start here before planning work in any yazhi-lem repo.",
+    "repos": "One skill per public repo: its layer map, current phase, and the next action that counts.",
+    "fde": "Forward-deployed engineering: discovery, delivery, deployment runbooks, and the Tamil-named Yazhi pods.",
+    "ops": "Planning and change control: ranked backlogs, milestone plans, change records, repo structure.",
+    "gtm": "Positioning, pricing, launch and channel decisions, before any launch copy is written.",
+    "ai-ml": "Building, fine-tuning, evaluating and monitoring models, including the Yazhi and Araṃ harnesses.",
+    "sovereign": "Air-gapped, data-resident, open-weight deployments for customers who cannot use a foreign cloud.",
+    "security": "Threat models, secure review, secrets, incidents, and audits of inherited code.",
+    "tamil": "The script itself: letters, vowels, morphology, encodings, input, numerals, transliteration.",
+    "computer-use": "Driving browsers, desktops and GUIs with an agent, safely.",
+    "tools": "Designing CLIs, APIs, MCP servers and skills, plus the apex operator and upstream monitor.",
+    "yazh-life": "Kid-level life skills for a ~12-year-old: school, safety, health, money, friendships.",
+    "social-media": "Drafting, repurposing and quality-checking platform-native social content.",
+}
+
+# The only skill names allowed to be non-English. These are the eight Yazhi pods:
+# the Tamil name is the identity and stays canonical on purpose. Every other skill
+# is named generically in English so an agent that knows nothing about Yazhi can
+# still find it. A pod skill must carry a `**Generic task:**` line in its body, and
+# that phrase is what gets indexed as its generic handle (see build_index.py).
+POD_SKILLS = {
+    "anbu-ops",
+    "arivu-data",
+    "kanaku-biz",
+    "karuppu-sec",
+    "oviya-design",
+    "thozhan-dev",
+    "uyir-sre",
+    "vajra-assistant",
+}
+
+GENERIC_TASK_MARKER = "**Generic task:**"
+
+
+def unquote(value: str) -> str:
+    """Strip one layer of matching YAML quotes from a plain scalar.
+
+    A description containing `: ` must legally be quoted in YAML, so the parser
+    has to undo that quoting: without it every quoted description fails the
+    "starts with 'Use when'" check. Only the escapes YAML allows inside a
+    quoted scalar are handled; anything fancier belongs in the authoring guide.
+    """
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+        quote, inner = value[0], value[1:-1]
+        return inner.replace("\\" + quote, quote).replace("\\\\", "\\")
+    return value
+
 FRONTMATTER_KEYS = ("name", "description")
 
 
@@ -90,7 +140,7 @@ def parse_frontmatter(text: str) -> Dict[str, str]:
             fields[current] = (fields[current] + " " + raw.strip()).strip()
         else:
             raise ParseError(f"cannot parse frontmatter line: {raw!r}")
-    return fields
+    return {key: unquote(value) for key, value in fields.items()}
 
 
 def load_skill(skill_md: Path) -> Skill:
@@ -127,3 +177,19 @@ def categories(skills: List[Skill]) -> List[str]:
 
 def title_for(category: str) -> str:
     return CATEGORY_TITLES.get(category, category.replace("-", " ").title())
+
+
+def purpose_for(category: str) -> str:
+    return CATEGORY_PURPOSE.get(category, "No purpose written yet: add one to scripts/lib_skills.py.")
+
+
+def generic_task(skill: "Skill") -> str:
+    """Return the generic English handle a pod skill declares, or "".
+
+    The Tamil pod names are canonical (see POD_SKILLS); this line is what an
+    English-first host or a search query matches on.
+    """
+    for line in skill.body.splitlines():
+        if line.startswith(GENERIC_TASK_MARKER):
+            return line[len(GENERIC_TASK_MARKER) :].split(".", 1)[0].strip()
+    return ""

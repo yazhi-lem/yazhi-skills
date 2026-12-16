@@ -16,7 +16,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 92 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+Every skill loads namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -49,12 +49,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 92 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus every skill as a reference file under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 92 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the reference files.
 
-Those 76 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 77 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those reference files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put one `SKILL.md` per skill in a single archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -81,6 +81,11 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 ```
 
 ## Catalog (92 skills)
+
+Pick a category from [`CATEGORIES.md`](CATEGORIES.md) first — generated from disk, with
+one purpose line per category. For the graph between skills (and generated backlinks) see
+[`LINKS.md`](LINKS.md). For the everyday-development path through this library, see
+[`DEV.md`](DEV.md).
 
 ### Go-To-Market (gtm)
 
@@ -120,14 +125,15 @@ One skill per public yazhi-lem repository — its own layer map, workflow, next 
 | [`deployment-runbook`](skills/fde/deployment-runbook/SKILL.md) | Repeatable pre-flight, rollback, and sign-off procedure for customer deployments |
 | [`enterprise-integration`](skills/fde/enterprise-integration/SKILL.md) | Integrating with customer SSO, data pipelines, legacy APIs, and IT access processes |
 | [`stakeholder-reporting`](skills/fde/stakeholder-reporting/SKILL.md) | Reporting cadence and format for technical and non-technical stakeholders |
-| [`anbu-ops`](skills/fde/anbu-ops/SKILL.md) | Consulting across FDE personas, onboarding nodes, reconciling task state |
-| [`arivu-data`](skills/fde/arivu-data/SKILL.md) | Tamil corpus pipelines: scraping, cleaning, dedup, GGUF quantisation |
-| [`kanaku-biz`](skills/fde/kanaku-biz/SKILL.md) | Pricing FLOSS products and barter schemas under resource and offline caps |
-| [`karuppu-sec`](skills/fde/karuppu-sec/SKILL.md) | Edge-node hardening: firewall persistence, WireGuard mesh, secret scanning |
-| [`oviya-design`](skills/fde/oviya-design/SKILL.md) | Sangam Earth design tokens, dark-mode contrast, cross-platform theme export |
-| [`thozhan-dev`](skills/fde/thozhan-dev/SKILL.md) | Offline-first Flutter and Dioxus surfaces with local predictive Tamil input |
-| [`uyir-sre`](skills/fde/uyir-sre/SKILL.md) | systemd daemons, watchdogs and bounded crash recovery on edge nodes |
-| [`vajra-assistant`](skills/fde/vajra-assistant/SKILL.md) | Co-founder sessions that end in linked Obsidian notes and JSON artifacts |
+| **Yazhi pods** | *The eight pods keep their Tamil names. Each carries a `**Generic task:**` line (indexed as `genericTask`), and the generic handles are listed in [`CATEGORIES.md`](CATEGORIES.md). Naming policy: [`docs/STRUCTURE.md`](docs/STRUCTURE.md).* |
+| [`anbu-ops`](skills/fde/anbu-ops/SKILL.md) | Onboarding a node or agent: personas to consult, one authoritative decision log |
+| [`arivu-data`](skills/fde/arivu-data/SKILL.md) | Scrape, clean, dedup a Tamil corpus, then export GGUF with provenance |
+| [`kanaku-biz`](skills/fde/kanaku-biz/SKILL.md) | Licence pricing for on-prem software, and barter payloads that fit a BLE mesh |
+| [`karuppu-sec`](skills/fde/karuppu-sec/SKILL.md) | Harden a node before it leaves the lab: persistent firewall, mesh, secret scan |
+| [`oviya-design`](skills/fde/oviya-design/SKILL.md) | One token source for Sangam Earth: dark contrast, CSS export, mobile parity |
+| [`thozhan-dev`](skills/fde/thozhan-dev/SKILL.md) | Ship an offline-first surface: fast first frame, local storage, no network |
+| [`uyir-sre`](skills/fde/uyir-sre/SKILL.md) | Deploy and recover systemd daemons on a node you cannot easily reach |
+| [`vajra-assistant`](skills/fde/vajra-assistant/SKILL.md) | End a working session in a linked note and a JSON config, not a transcript |
 
 ### Operations & Delivery (ops)
 
@@ -258,4 +264,6 @@ python3 scripts/validate_skills.py
 
 Commit the regenerated `skills.json`, `.claude-plugin/plugin.json`, and `dist/` alongside the skill itself — CI fails if any of them is stale.
 
-New categories also need a title in `CATEGORY_TITLES` in [`scripts/lib_skills.py`](scripts/lib_skills.py).
+New categories also need a title in `CATEGORY_TITLES` **and** a purpose line in
+`CATEGORY_PURPOSE` in [`scripts/lib_skills.py`](scripts/lib_skills.py) — the purpose is what
+regenerates [`CATEGORIES.md`](CATEGORIES.md).

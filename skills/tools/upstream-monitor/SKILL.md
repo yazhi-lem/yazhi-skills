@@ -54,3 +54,10 @@ digest, and writes the strong signals into the brain as source-linked notes.
 - Re-reporting the same commits daily — the cursor prevents it; do not reset
   state for no reason.
 - Dumping raw commit lists into the brain instead of a distilled, sourced note.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`apex-operator`](../apex-operator/SKILL.md) | the workspace state you annotate |
+| [`open-sangam-status`](../../repos/open-sangam-status/SKILL.md) | a repo whose upstream moves matter |

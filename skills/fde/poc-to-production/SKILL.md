@@ -27,6 +27,8 @@ A POC is optimized to prove a concept fast under a compressed timeline, usually 
 | Data handling | Sample/synthetic data | Validated against real data edge cases, PII handling confirmed | 3-7 days |
 | Support handoff | None | On-call rotation, escalation doc, runbook | 2-4 days |
 
+Price the thing before the gate closes: `kanaku-biz` decides the licence shape, so a POC that goes live without a number becomes free support.
+
 ## Anti-patterns
 
 - **Demo code ships as-is.** Treating "the POC worked in the meeting" as equivalent to "it's ready." Demos are scripted happy paths; production traffic is not.

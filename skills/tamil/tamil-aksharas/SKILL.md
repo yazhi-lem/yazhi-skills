@@ -43,3 +43,10 @@ Traditional order (வரிசை): க ங ச ஞ ட ண த ந ப ம ய
 - **Sorting the grid by code point** — puts mei forms and vowel rows in an order no Tamil reader recognizes; use Tamil collation.
 
 For the vowel signs that generate the grid columns, see `tamil-swaram-vowels`; for cluster-safe counting and slicing, `tamil-text-processing`; for romanizing the inventory, `tamil-transliteration`.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`tamil-numerals-symbols`](../tamil-numerals-symbols/SKILL.md) | the numeric glyphs outside the 247 letters |
+| [`tamil-swaram-notation`](../tamil-swaram-notation/SKILL.md) | notation built from a subset of these letters |

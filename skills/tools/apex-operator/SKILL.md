@@ -61,3 +61,10 @@ error-prone. **Apex** (`~/Yazhi/apex/bin/apex`) is the single local view.
 - Editing root gitlinks by hand instead of `apex reconcile`.
 - Assuming a ` M repos/x` in the umbrella means a broken submodule — it is just a
   pin that has moved.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`upstream-monitor`](../upstream-monitor/SKILL.md) | what to read when the workspace is healthy |
+| [`yazhi-org-status`](../../org/yazhi-org-status/SKILL.md) | what the plan says before you touch a repo |

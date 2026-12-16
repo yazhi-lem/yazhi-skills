@@ -44,3 +44,10 @@ NOTES: <length check, any platform-specific formatting notes>
 - **Stacking multiple CTAs**: asking readers to "comment, share, AND click the link" in one post, which dilutes response and confuses what action matters most.
 - **Ignoring platform length as a suggestion**: writing a 400-word LinkedIn post when 150–300 is the performing range, or writing an Instagram caption as if it were a blog post, causing feed truncation or reader drop-off.
 - **Formality mismatch**: applying LinkedIn's more formal, value-first structure directly to Facebook or Instagram without adjusting tone, producing copy that reads stiff on casual platforms.
+
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |

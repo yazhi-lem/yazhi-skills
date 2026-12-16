@@ -1,0 +1,1383 @@
+{
+  "generatedBy": "scripts/build_index.py — do not edit by hand",
+  "nodes": 92,
+  "edges": 319,
+  "orphans": [],
+  "isolated": [],
+  "skills": [
+    {
+      "name": "adhan-status",
+      "category": "repos",
+      "out": [
+        "arivu-data",
+        "fine-tuning-workflow",
+        "illakiya-status",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "arivu-data",
+        "illakiya-status",
+        "yazh-unity-status",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "age-appropriate-explaining",
+      "category": "yazh-life",
+      "out": [
+        "homework-coaching",
+        "speaking-and-presenting",
+        "study-and-memory"
+      ],
+      "in": [
+        "first-coding-steps",
+        "homework-coaching",
+        "science-projects",
+        "speaking-and-presenting",
+        "study-and-memory"
+      ]
+    },
+    {
+      "name": "airgapped-llm-deployment",
+      "category": "sovereign",
+      "out": [
+        "data-residency-compliance",
+        "open-model-selection",
+        "secrets-management",
+        "sovereign-cloud-architecture"
+      ],
+      "in": [
+        "data-residency-compliance",
+        "open-model-selection",
+        "sovereign-cloud-architecture",
+        "yazh-unity-status",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "anbu-ops",
+      "category": "fde",
+      "out": [
+        "deployment-runbook",
+        "skill-authoring",
+        "uyir-sre",
+        "vajra-assistant",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "vajra-assistant"
+      ]
+    },
+    {
+      "name": "apex-operator",
+      "category": "tools",
+      "out": [
+        "upstream-monitor",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "upstream-monitor",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "api-design",
+      "category": "tools",
+      "out": [
+        "cli-tool-design",
+        "mcp-server-development"
+      ],
+      "in": [
+        "cli-tool-design",
+        "engineering-structure",
+        "mcp-server-development",
+        "skill-authoring"
+      ]
+    },
+    {
+      "name": "aram-harness",
+      "category": "ai-ml",
+      "out": [
+        "llm-evaluation",
+        "tamil-aksharas",
+        "tamil-text-processing",
+        "yazhi-harness"
+      ],
+      "in": [
+        "arivu-data",
+        "yazhi-harness"
+      ]
+    },
+    {
+      "name": "arivu-data",
+      "category": "fde",
+      "out": [
+        "adhan-status",
+        "aram-harness",
+        "fine-tuning-workflow",
+        "tamil-aksharas",
+        "tamil-text-processing",
+        "thozhan-dev",
+        "yazhi-harness"
+      ],
+      "in": [
+        "adhan-status"
+      ]
+    },
+    {
+      "name": "backlog-management",
+      "category": "ops",
+      "out": [
+        "change-management",
+        "engineering-structure",
+        "project-planning"
+      ],
+      "in": [
+        "change-management",
+        "engineering-structure",
+        "project-planning"
+      ]
+    },
+    {
+      "name": "browser-automation",
+      "category": "computer-use",
+      "out": [
+        "desktop-workflow-automation",
+        "gui-agent-design"
+      ],
+      "in": [
+        "desktop-workflow-automation",
+        "gui-agent-design"
+      ]
+    },
+    {
+      "name": "change-management",
+      "category": "ops",
+      "out": [
+        "backlog-management",
+        "deployment-runbook",
+        "project-planning"
+      ],
+      "in": [
+        "backlog-management",
+        "project-planning"
+      ]
+    },
+    {
+      "name": "channel-and-partnerships",
+      "category": "gtm",
+      "out": [
+        "enterprise-integration",
+        "launch-planning",
+        "sales-enablement"
+      ],
+      "in": [
+        "launch-planning"
+      ]
+    },
+    {
+      "name": "cli-tool-design",
+      "category": "tools",
+      "out": [
+        "api-design",
+        "mcp-server-development"
+      ],
+      "in": [
+        "api-design",
+        "mcp-server-development",
+        "skill-authoring"
+      ]
+    },
+    {
+      "name": "codebase-vulnerability-audit",
+      "category": "security",
+      "out": [
+        "pr-loophole-review",
+        "secrets-management",
+        "secure-code-review",
+        "security-posture-health-check"
+      ],
+      "in": [
+        "pr-loophole-review"
+      ]
+    },
+    {
+      "name": "content-quality-review",
+      "category": "social-media",
+      "out": [
+        "social-content-master"
+      ],
+      "in": [
+        "social-content-master"
+      ]
+    },
+    {
+      "name": "content-repurposing",
+      "category": "social-media",
+      "out": [
+        "reel-script-generation",
+        "social-content-master",
+        "tone-of-voice-application"
+      ],
+      "in": [
+        "social-content-master"
+      ]
+    },
+    {
+      "name": "customer-discovery",
+      "category": "fde",
+      "out": [
+        "deployment-runbook",
+        "enterprise-integration",
+        "poc-to-production",
+        "stakeholder-reporting"
+      ],
+      "in": [
+        "enterprise-integration",
+        "kanaku-biz",
+        "poc-to-production",
+        "positioning-and-messaging",
+        "stakeholder-reporting"
+      ]
+    },
+    {
+      "name": "data-residency-compliance",
+      "category": "sovereign",
+      "out": [
+        "airgapped-llm-deployment",
+        "open-model-selection",
+        "secrets-management",
+        "sovereign-cloud-architecture"
+      ],
+      "in": [
+        "airgapped-llm-deployment",
+        "open-model-selection",
+        "sovereign-cloud-architecture"
+      ]
+    },
+    {
+      "name": "deployment-runbook",
+      "category": "fde",
+      "out": [
+        "poc-to-production",
+        "stakeholder-reporting"
+      ],
+      "in": [
+        "anbu-ops",
+        "change-management",
+        "customer-discovery",
+        "enterprise-integration",
+        "kanaku-biz",
+        "poc-to-production",
+        "stakeholder-reporting",
+        "uyir-sre"
+      ]
+    },
+    {
+      "name": "desktop-workflow-automation",
+      "category": "computer-use",
+      "out": [
+        "browser-automation",
+        "gui-agent-design"
+      ],
+      "in": [
+        "browser-automation",
+        "gui-agent-design"
+      ]
+    },
+    {
+      "name": "engineering-structure",
+      "category": "ops",
+      "out": [
+        "api-design",
+        "backlog-management",
+        "secure-code-review"
+      ],
+      "in": [
+        "backlog-management",
+        "project-planning"
+      ]
+    },
+    {
+      "name": "enterprise-integration",
+      "category": "fde",
+      "out": [
+        "customer-discovery",
+        "deployment-runbook",
+        "poc-to-production"
+      ],
+      "in": [
+        "channel-and-partnerships",
+        "customer-discovery",
+        "poc-to-production"
+      ]
+    },
+    {
+      "name": "environment-security-hardening",
+      "category": "security",
+      "out": [
+        "secrets-management",
+        "secure-code-review",
+        "secure-design-patterns",
+        "security-posture-health-check"
+      ],
+      "in": [
+        "security-posture-health-check"
+      ]
+    },
+    {
+      "name": "feelings-and-friendship",
+      "category": "yazh-life",
+      "out": [
+        "healthy-habits",
+        "online-safety",
+        "study-and-memory",
+        "time-and-planning"
+      ],
+      "in": [
+        "healthy-habits",
+        "online-safety",
+        "speaking-and-presenting"
+      ]
+    },
+    {
+      "name": "fine-tuning-workflow",
+      "category": "ai-ml",
+      "out": [
+        "llm-evaluation",
+        "model-monitoring",
+        "prompt-engineering",
+        "rag-pipeline-design"
+      ],
+      "in": [
+        "adhan-status",
+        "arivu-data",
+        "model-monitoring",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "first-aid-and-emergencies",
+      "category": "yazh-life",
+      "out": [
+        "kitchen-and-home-basics",
+        "online-safety",
+        "science-projects"
+      ],
+      "in": [
+        "kitchen-and-home-basics",
+        "science-projects"
+      ]
+    },
+    {
+      "name": "first-coding-steps",
+      "category": "yazh-life",
+      "out": [
+        "age-appropriate-explaining",
+        "homework-coaching",
+        "online-safety"
+      ],
+      "in": [
+        "homework-coaching",
+        "online-safety"
+      ]
+    },
+    {
+      "name": "gui-agent-design",
+      "category": "computer-use",
+      "out": [
+        "browser-automation",
+        "desktop-workflow-automation"
+      ],
+      "in": [
+        "browser-automation",
+        "desktop-workflow-automation"
+      ]
+    },
+    {
+      "name": "hashtag-and-platform-strategy",
+      "category": "social-media",
+      "out": [
+        "social-content-master",
+        "tone-of-voice-application"
+      ],
+      "in": [
+        "social-content-master"
+      ]
+    },
+    {
+      "name": "healthy-habits",
+      "category": "yazh-life",
+      "out": [
+        "feelings-and-friendship",
+        "study-and-memory",
+        "time-and-planning"
+      ],
+      "in": [
+        "feelings-and-friendship",
+        "kitchen-and-home-basics",
+        "online-safety",
+        "study-and-memory",
+        "time-and-planning"
+      ]
+    },
+    {
+      "name": "homework-coaching",
+      "category": "yazh-life",
+      "out": [
+        "age-appropriate-explaining",
+        "first-coding-steps",
+        "study-and-memory",
+        "time-and-planning"
+      ],
+      "in": [
+        "age-appropriate-explaining",
+        "first-coding-steps",
+        "time-and-planning"
+      ]
+    },
+    {
+      "name": "illakiya-status",
+      "category": "repos",
+      "out": [
+        "adhan-status",
+        "tamil-input-methods",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "adhan-status",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "incident-response",
+      "category": "security",
+      "out": [
+        "llm-security-review",
+        "secrets-management",
+        "secure-code-review",
+        "threat-modeling"
+      ],
+      "in": [
+        "karuppu-sec",
+        "llm-security-review",
+        "secrets-management",
+        "secure-code-review",
+        "security-posture-health-check",
+        "threat-modeling",
+        "uyir-sre"
+      ]
+    },
+    {
+      "name": "kanaku-biz",
+      "category": "fde",
+      "out": [
+        "customer-discovery",
+        "deployment-runbook",
+        "poc-to-production",
+        "thozhan-dev"
+      ],
+      "in": [
+        "poc-to-production"
+      ]
+    },
+    {
+      "name": "karuppu-sec",
+      "category": "fde",
+      "out": [
+        "incident-response",
+        "secrets-management",
+        "secure-code-review",
+        "threat-modeling",
+        "uyir-sre"
+      ],
+      "in": [
+        "uyir-sre"
+      ]
+    },
+    {
+      "name": "kitchen-and-home-basics",
+      "category": "yazh-life",
+      "out": [
+        "first-aid-and-emergencies",
+        "healthy-habits",
+        "money-basics"
+      ],
+      "in": [
+        "first-aid-and-emergencies"
+      ]
+    },
+    {
+      "name": "launch-planning",
+      "category": "gtm",
+      "out": [
+        "channel-and-partnerships",
+        "positioning-and-messaging",
+        "sales-enablement"
+      ],
+      "in": [
+        "channel-and-partnerships",
+        "positioning-and-messaging",
+        "pricing-strategy",
+        "sales-enablement"
+      ]
+    },
+    {
+      "name": "llm-evaluation",
+      "category": "ai-ml",
+      "out": [
+        "model-monitoring",
+        "prompt-engineering"
+      ],
+      "in": [
+        "aram-harness",
+        "fine-tuning-workflow",
+        "model-monitoring",
+        "prompt-engineering",
+        "rag-pipeline-design",
+        "yazhi-harness"
+      ]
+    },
+    {
+      "name": "llm-security-review",
+      "category": "security",
+      "out": [
+        "incident-response",
+        "secrets-management",
+        "secure-code-review",
+        "threat-modeling"
+      ],
+      "in": [
+        "incident-response",
+        "secrets-management",
+        "secure-code-review",
+        "threat-modeling"
+      ]
+    },
+    {
+      "name": "mcp-server-development",
+      "category": "tools",
+      "out": [
+        "api-design",
+        "cli-tool-design",
+        "skill-authoring"
+      ],
+      "in": [
+        "api-design",
+        "cli-tool-design",
+        "skill-authoring"
+      ]
+    },
+    {
+      "name": "model-monitoring",
+      "category": "ai-ml",
+      "out": [
+        "fine-tuning-workflow",
+        "llm-evaluation",
+        "prompt-engineering"
+      ],
+      "in": [
+        "fine-tuning-workflow",
+        "llm-evaluation",
+        "prompt-engineering",
+        "rag-pipeline-design",
+        "yazhi-harness"
+      ]
+    },
+    {
+      "name": "money-basics",
+      "category": "yazh-life",
+      "out": [
+        "online-safety",
+        "time-and-planning"
+      ],
+      "in": [
+        "kitchen-and-home-basics",
+        "online-safety"
+      ]
+    },
+    {
+      "name": "online-safety",
+      "category": "yazh-life",
+      "out": [
+        "feelings-and-friendship",
+        "first-coding-steps",
+        "healthy-habits",
+        "money-basics",
+        "spotting-misinformation"
+      ],
+      "in": [
+        "feelings-and-friendship",
+        "first-aid-and-emergencies",
+        "first-coding-steps",
+        "money-basics",
+        "spotting-misinformation"
+      ]
+    },
+    {
+      "name": "open-model-selection",
+      "category": "sovereign",
+      "out": [
+        "airgapped-llm-deployment",
+        "data-residency-compliance",
+        "secure-code-review",
+        "sovereign-cloud-architecture"
+      ],
+      "in": [
+        "airgapped-llm-deployment",
+        "data-residency-compliance",
+        "sovereign-cloud-architecture"
+      ]
+    },
+    {
+      "name": "open-sangam-status",
+      "category": "repos",
+      "out": [
+        "rag-pipeline-design",
+        "tamil-content-writing",
+        "tamil-transliteration",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "upstream-monitor",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "oviya-design",
+      "category": "fde",
+      "out": [
+        "skill-authoring",
+        "tamil-localization",
+        "thozhan-dev"
+      ],
+      "in": [
+        "thozhan-dev"
+      ]
+    },
+    {
+      "name": "poc-to-production",
+      "category": "fde",
+      "out": [
+        "customer-discovery",
+        "deployment-runbook",
+        "enterprise-integration",
+        "kanaku-biz",
+        "stakeholder-reporting"
+      ],
+      "in": [
+        "customer-discovery",
+        "deployment-runbook",
+        "enterprise-integration",
+        "kanaku-biz",
+        "stakeholder-reporting"
+      ]
+    },
+    {
+      "name": "positioning-and-messaging",
+      "category": "gtm",
+      "out": [
+        "customer-discovery",
+        "launch-planning",
+        "sales-enablement"
+      ],
+      "in": [
+        "launch-planning",
+        "pricing-strategy",
+        "sales-enablement"
+      ]
+    },
+    {
+      "name": "pr-loophole-review",
+      "category": "security",
+      "out": [
+        "codebase-vulnerability-audit",
+        "secure-code-review",
+        "secure-design-patterns"
+      ],
+      "in": [
+        "codebase-vulnerability-audit"
+      ]
+    },
+    {
+      "name": "pricing-strategy",
+      "category": "gtm",
+      "out": [
+        "launch-planning",
+        "positioning-and-messaging",
+        "sales-enablement"
+      ],
+      "in": [
+        "sales-enablement"
+      ]
+    },
+    {
+      "name": "project-planning",
+      "category": "ops",
+      "out": [
+        "backlog-management",
+        "change-management",
+        "engineering-structure"
+      ],
+      "in": [
+        "backlog-management",
+        "change-management"
+      ]
+    },
+    {
+      "name": "prompt-engineering",
+      "category": "ai-ml",
+      "out": [
+        "llm-evaluation",
+        "model-monitoring"
+      ],
+      "in": [
+        "fine-tuning-workflow",
+        "llm-evaluation",
+        "model-monitoring",
+        "rag-pipeline-design"
+      ]
+    },
+    {
+      "name": "rag-pipeline-design",
+      "category": "ai-ml",
+      "out": [
+        "llm-evaluation",
+        "model-monitoring",
+        "prompt-engineering"
+      ],
+      "in": [
+        "fine-tuning-workflow",
+        "open-sangam-status"
+      ]
+    },
+    {
+      "name": "reel-script-generation",
+      "category": "social-media",
+      "out": [
+        "social-content-master",
+        "tone-of-voice-application"
+      ],
+      "in": [
+        "content-repurposing",
+        "social-content-master",
+        "tamil-social-content"
+      ]
+    },
+    {
+      "name": "sales-enablement",
+      "category": "gtm",
+      "out": [
+        "launch-planning",
+        "positioning-and-messaging",
+        "pricing-strategy"
+      ],
+      "in": [
+        "channel-and-partnerships",
+        "launch-planning",
+        "positioning-and-messaging",
+        "pricing-strategy"
+      ]
+    },
+    {
+      "name": "science-projects",
+      "category": "yazh-life",
+      "out": [
+        "age-appropriate-explaining",
+        "first-aid-and-emergencies",
+        "speaking-and-presenting"
+      ],
+      "in": [
+        "first-aid-and-emergencies",
+        "speaking-and-presenting",
+        "spotting-misinformation"
+      ]
+    },
+    {
+      "name": "secrets-management",
+      "category": "security",
+      "out": [
+        "incident-response",
+        "llm-security-review",
+        "secure-code-review",
+        "threat-modeling"
+      ],
+      "in": [
+        "airgapped-llm-deployment",
+        "codebase-vulnerability-audit",
+        "data-residency-compliance",
+        "environment-security-hardening",
+        "incident-response",
+        "karuppu-sec",
+        "llm-security-review",
+        "secure-code-review",
+        "secure-design-patterns",
+        "security-posture-health-check",
+        "sovereign-cloud-architecture",
+        "threat-modeling"
+      ]
+    },
+    {
+      "name": "secure-code-review",
+      "category": "security",
+      "out": [
+        "incident-response",
+        "llm-security-review",
+        "secrets-management",
+        "threat-modeling"
+      ],
+      "in": [
+        "codebase-vulnerability-audit",
+        "engineering-structure",
+        "environment-security-hardening",
+        "incident-response",
+        "karuppu-sec",
+        "llm-security-review",
+        "open-model-selection",
+        "pr-loophole-review",
+        "secrets-management",
+        "secure-design-patterns",
+        "security-posture-health-check",
+        "threat-modeling"
+      ]
+    },
+    {
+      "name": "secure-design-patterns",
+      "category": "security",
+      "out": [
+        "secrets-management",
+        "secure-code-review",
+        "threat-modeling"
+      ],
+      "in": [
+        "environment-security-hardening",
+        "pr-loophole-review"
+      ]
+    },
+    {
+      "name": "security-posture-health-check",
+      "category": "security",
+      "out": [
+        "environment-security-hardening",
+        "incident-response",
+        "secrets-management",
+        "secure-code-review",
+        "threat-modeling"
+      ],
+      "in": [
+        "codebase-vulnerability-audit",
+        "environment-security-hardening"
+      ]
+    },
+    {
+      "name": "skill-authoring",
+      "category": "tools",
+      "out": [
+        "api-design",
+        "cli-tool-design",
+        "mcp-server-development"
+      ],
+      "in": [
+        "anbu-ops",
+        "mcp-server-development",
+        "oviya-design",
+        "vajra-assistant"
+      ]
+    },
+    {
+      "name": "social-caption-writing",
+      "category": "social-media",
+      "out": [
+        "social-content-master",
+        "tone-of-voice-application"
+      ],
+      "in": [
+        "social-content-master",
+        "tamil-social-content"
+      ]
+    },
+    {
+      "name": "social-content-master",
+      "category": "social-media",
+      "out": [
+        "content-quality-review",
+        "content-repurposing",
+        "hashtag-and-platform-strategy",
+        "reel-script-generation",
+        "social-caption-writing",
+        "tamil-social-content",
+        "tone-of-voice-application"
+      ],
+      "in": [
+        "content-quality-review",
+        "content-repurposing",
+        "hashtag-and-platform-strategy",
+        "reel-script-generation",
+        "social-caption-writing",
+        "tamil-social-content",
+        "tone-of-voice-application"
+      ]
+    },
+    {
+      "name": "sovereign-cloud-architecture",
+      "category": "sovereign",
+      "out": [
+        "airgapped-llm-deployment",
+        "data-residency-compliance",
+        "open-model-selection",
+        "secrets-management"
+      ],
+      "in": [
+        "airgapped-llm-deployment",
+        "data-residency-compliance",
+        "open-model-selection",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "speaking-and-presenting",
+      "category": "yazh-life",
+      "out": [
+        "age-appropriate-explaining",
+        "feelings-and-friendship",
+        "science-projects",
+        "study-and-memory",
+        "time-and-planning"
+      ],
+      "in": [
+        "age-appropriate-explaining",
+        "science-projects",
+        "spotting-misinformation"
+      ]
+    },
+    {
+      "name": "spotting-misinformation",
+      "category": "yazh-life",
+      "out": [
+        "online-safety",
+        "science-projects",
+        "speaking-and-presenting"
+      ],
+      "in": [
+        "online-safety"
+      ]
+    },
+    {
+      "name": "stakeholder-reporting",
+      "category": "fde",
+      "out": [
+        "customer-discovery",
+        "deployment-runbook",
+        "poc-to-production"
+      ],
+      "in": [
+        "customer-discovery",
+        "deployment-runbook",
+        "poc-to-production",
+        "vajra-assistant"
+      ]
+    },
+    {
+      "name": "study-and-memory",
+      "category": "yazh-life",
+      "out": [
+        "age-appropriate-explaining",
+        "healthy-habits",
+        "time-and-planning"
+      ],
+      "in": [
+        "age-appropriate-explaining",
+        "feelings-and-friendship",
+        "healthy-habits",
+        "homework-coaching",
+        "speaking-and-presenting",
+        "time-and-planning"
+      ]
+    },
+    {
+      "name": "styleguide-status",
+      "category": "repos",
+      "out": [
+        "yazhi-org-status"
+      ],
+      "in": [
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "tamil-aksharas",
+      "category": "tamil",
+      "out": [
+        "tamil-numerals-symbols",
+        "tamil-swaram-notation",
+        "tamil-swaram-vowels",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "aram-harness",
+        "arivu-data",
+        "tamil-content-writing",
+        "tamil-input-methods",
+        "tamil-legacy-encodings",
+        "tamil-localization",
+        "tamil-morphology-nlp",
+        "tamil-numerals-symbols",
+        "tamil-swaram-notation",
+        "tamil-swaram-vowels",
+        "tamil-text-processing",
+        "tamil-transliteration",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "tamil-content-writing",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-localization",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "open-sangam-status",
+        "tamil-localization",
+        "tamil-morphology-nlp",
+        "tamil-social-content",
+        "tamil-text-processing"
+      ]
+    },
+    {
+      "name": "tamil-input-methods",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-swaram-vowels",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "illakiya-status",
+        "thozhan-dev"
+      ]
+    },
+    {
+      "name": "tamil-legacy-encodings",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-swaram-vowels",
+        "tamil-text-processing"
+      ],
+      "in": [
+        "tamil-text-processing"
+      ]
+    },
+    {
+      "name": "tamil-localization",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-content-writing",
+        "tamil-swaram-vowels",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "oviya-design",
+        "tamil-content-writing",
+        "tamil-numerals-symbols",
+        "tamil-swaram-notation",
+        "tamil-swaram-vowels",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ]
+    },
+    {
+      "name": "tamil-morphology-nlp",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-content-writing",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "tamil-numerals-symbols",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-localization",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "tamil-aksharas"
+      ]
+    },
+    {
+      "name": "tamil-social-content",
+      "category": "social-media",
+      "out": [
+        "reel-script-generation",
+        "social-caption-writing",
+        "social-content-master",
+        "tamil-content-writing",
+        "tone-of-voice-application"
+      ],
+      "in": [
+        "social-content-master"
+      ]
+    },
+    {
+      "name": "tamil-swaram-notation",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-localization",
+        "tamil-swaram-vowels",
+        "tamil-text-processing"
+      ],
+      "in": [
+        "tamil-aksharas"
+      ]
+    },
+    {
+      "name": "tamil-swaram-vowels",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-localization",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "tamil-aksharas",
+        "tamil-input-methods",
+        "tamil-legacy-encodings",
+        "tamil-localization",
+        "tamil-swaram-notation",
+        "tamil-text-processing",
+        "tamil-transliteration"
+      ]
+    },
+    {
+      "name": "tamil-text-processing",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-content-writing",
+        "tamil-legacy-encodings",
+        "tamil-localization",
+        "tamil-swaram-vowels",
+        "tamil-transliteration"
+      ],
+      "in": [
+        "aram-harness",
+        "arivu-data",
+        "tamil-aksharas",
+        "tamil-content-writing",
+        "tamil-legacy-encodings",
+        "tamil-localization",
+        "tamil-morphology-nlp",
+        "tamil-swaram-notation",
+        "tamil-swaram-vowels",
+        "tamil-transliteration",
+        "thozhan-dev",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "tamil-transliteration",
+      "category": "tamil",
+      "out": [
+        "tamil-aksharas",
+        "tamil-localization",
+        "tamil-swaram-vowels",
+        "tamil-text-processing"
+      ],
+      "in": [
+        "open-sangam-status",
+        "tamil-aksharas",
+        "tamil-content-writing",
+        "tamil-input-methods",
+        "tamil-localization",
+        "tamil-morphology-nlp",
+        "tamil-numerals-symbols",
+        "tamil-swaram-vowels",
+        "tamil-text-processing"
+      ]
+    },
+    {
+      "name": "thozhan-dev",
+      "category": "fde",
+      "out": [
+        "oviya-design",
+        "tamil-input-methods",
+        "tamil-text-processing"
+      ],
+      "in": [
+        "arivu-data",
+        "kanaku-biz",
+        "oviya-design"
+      ]
+    },
+    {
+      "name": "threat-modeling",
+      "category": "security",
+      "out": [
+        "incident-response",
+        "llm-security-review",
+        "secrets-management",
+        "secure-code-review"
+      ],
+      "in": [
+        "incident-response",
+        "karuppu-sec",
+        "llm-security-review",
+        "secrets-management",
+        "secure-code-review",
+        "secure-design-patterns",
+        "security-posture-health-check"
+      ]
+    },
+    {
+      "name": "time-and-planning",
+      "category": "yazh-life",
+      "out": [
+        "healthy-habits",
+        "homework-coaching",
+        "study-and-memory"
+      ],
+      "in": [
+        "feelings-and-friendship",
+        "healthy-habits",
+        "homework-coaching",
+        "money-basics",
+        "speaking-and-presenting",
+        "study-and-memory"
+      ]
+    },
+    {
+      "name": "tone-of-voice-application",
+      "category": "social-media",
+      "out": [
+        "social-content-master"
+      ],
+      "in": [
+        "content-repurposing",
+        "hashtag-and-platform-strategy",
+        "reel-script-generation",
+        "social-caption-writing",
+        "social-content-master",
+        "tamil-social-content"
+      ]
+    },
+    {
+      "name": "upstream-monitor",
+      "category": "tools",
+      "out": [
+        "apex-operator",
+        "open-sangam-status"
+      ],
+      "in": [
+        "apex-operator",
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "uyir-sre",
+      "category": "fde",
+      "out": [
+        "deployment-runbook",
+        "incident-response",
+        "karuppu-sec"
+      ],
+      "in": [
+        "anbu-ops",
+        "karuppu-sec"
+      ]
+    },
+    {
+      "name": "vajra-assistant",
+      "category": "fde",
+      "out": [
+        "anbu-ops",
+        "skill-authoring",
+        "stakeholder-reporting",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "anbu-ops"
+      ]
+    },
+    {
+      "name": "yazh-unity-status",
+      "category": "repos",
+      "out": [
+        "adhan-status",
+        "airgapped-llm-deployment",
+        "yazhi-org-status"
+      ],
+      "in": [
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "yazhi-dev-status",
+      "category": "repos",
+      "out": [
+        "yazhi-org-status"
+      ],
+      "in": [
+        "yazhi-org-status"
+      ]
+    },
+    {
+      "name": "yazhi-harness",
+      "category": "ai-ml",
+      "out": [
+        "aram-harness",
+        "llm-evaluation",
+        "model-monitoring"
+      ],
+      "in": [
+        "aram-harness",
+        "arivu-data"
+      ]
+    },
+    {
+      "name": "yazhi-org-status",
+      "category": "org",
+      "out": [
+        "adhan-status",
+        "airgapped-llm-deployment",
+        "apex-operator",
+        "fine-tuning-workflow",
+        "illakiya-status",
+        "open-sangam-status",
+        "sovereign-cloud-architecture",
+        "styleguide-status",
+        "tamil-aksharas",
+        "tamil-morphology-nlp",
+        "tamil-text-processing",
+        "upstream-monitor",
+        "yazh-unity-status",
+        "yazhi-dev-status"
+      ],
+      "in": [
+        "adhan-status",
+        "anbu-ops",
+        "apex-operator",
+        "illakiya-status",
+        "open-sangam-status",
+        "styleguide-status",
+        "vajra-assistant",
+        "yazh-unity-status",
+        "yazhi-dev-status"
+      ]
+    }
+  ]
+}

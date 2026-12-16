@@ -21,9 +21,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib_skills import (  # noqa: E402
     CATEGORY_TITLES,
     REPO_ROOT,
+    POD_SKILLS,
     SKILLS_ROOT,
     ParseError,
     discover,
+    generic_task,
     load_skill,
 )
 
@@ -82,6 +84,14 @@ def main() -> int:
             error(rel, f"name '{skill.name}' != directory '{skill.dir_name}'")
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", skill.name):
             error(rel, f"name '{skill.name}' is not kebab-case")
+        if skill.name in POD_SKILLS and not generic_task(skill):
+            error(
+                rel,
+                "Tamil pod skill without a '**Generic task:**' line; English-first "
+                "hosts and search have no handle for it (see docs/STRUCTURE.md)",
+            )
+        if len(skill.name.split("-")) > 4:
+            error(rel, f"name has {len(skill.name.split('-'))} tokens (max 4, see docs/STRUCTURE.md)")
         if skill.name in names:
             error(rel, f"duplicate skill name, also defined in {names[skill.name]}")
         else:
