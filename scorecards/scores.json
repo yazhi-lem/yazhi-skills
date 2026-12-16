@@ -1820,9 +1820,9 @@
     {
       "name": "vazav-handoff",
       "category": "org",
-      "words": 677,
-      "digits": 30,
-      "table_rows": 8,
+      "words": 761,
+      "digits": 43,
+      "table_rows": 10,
       "cross_refs": 3,
       "steps": 6,
       "points": {
