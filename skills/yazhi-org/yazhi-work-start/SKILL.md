@@ -3,9 +3,7 @@ name: yazhi-work-start
 description: Use when a named contributor starts a session and needs their identity, role, startup pillar, repository, and task focus settled before touching code. Reads the Plane tracker and repository metadata to produce one start brief and one first move; it does not edit code or change tracker state.
 ---
 
-Memory costs an hour to re-derive who you are, what you own, and which task is due. This skill resolves the person against Plane, picks one task and one repo, and writes a brief the chain can execute. Plane is read-only.
-
-Plane is the source of truth for the member, issue, project, and repo mapping; if stale, fall back to GitHub and the repo docs.
+Memory costs an hour to re-derive who you are, what you own, and which task is due. Plane resolves the person and the task; the local harness logs (Claude and Pi session ids, dates, tool history) show how this developer actually works. The brief needs both: the point is a comprehended starter, not a link list. Plane is read-only.
 
 ## Workflow
 
@@ -45,6 +43,7 @@ Plane is the source of truth for the member, issue, project, and repo mapping; i
 | Review queue | PRs in the person's repos past 48h |
 | Provenance | IST date, `tracker: live|stale`, last update |
 | Out of scope | What not to touch |
+| Pattern (local agents) | 7-day repos, top 3 repeated actions, most-used skill (counts only) |
 
 ## Plane reads
 
@@ -56,11 +55,27 @@ curl -fsS -H "X-API-Key: $PLANE_API_TOKEN" \
   "$PLANE_BASE_URL/api/v1/workspaces/$PLANE_WORKSPACE/projects/"
 ```
 
+## Local agent pattern signals
+
+Read only counts and names from the local harness stores. Never open session text.
+
+| Signal | Where to read it |
+|---|---|
+| Claude project history, session ids, file-change counts | $CLAUDE_DIR/projects/*/, $CLAUDE_DIR/file-history/, $CLAUDE_DIR/history.jsonl |
+| Pi session ids, working directories, dates | $PI_DIR/sessions/*/ |
+| Which skill was loaded | $PI_DIR/skills/ symlink names; $CLAUDE_DIR/skills/ presence |
+| Repo-local agent configs | `<repo>/.pi/` and `<repo>/CLAUDE.md` |
+
+Derive three numbers: 7-day repos, top 3 repeated actions, most-used skill.
+Record them in `Pattern (local agents)`. Do not echo tool output, code, or
+customer text from any session.
+
 
 ## Anti-patterns
 
+- **Reading private session content.** Local agents are signals (counts, names, dates), never a diary. Open nothing holding a prompt, secret, or customer text.
 - **Guessing the person from a name.** Two contributors can share a name; show candidates and ask.
-- **Generic contributor brief.** “The contributor” without a named person, pillar, and decision rights is a rumor with a date.
-- **Reading the whole roster.** Read one person's agent file, not all eighteen; the roster is a lookup, not a briefing.
+- **Generic contributor brief.** No person, pillar, and decision rights is a rumor with a date.
+- **Reading the whole roster.** One person's agent file, not all eighteen; the roster is a lookup, not a briefing.
 
 For the repo map see `yazhi-code-orient`; for framing see `yazhi-code-frame`; for the cross-repo queue see `yazhi-work-status`; for GitHub actions see `yazhi-code-action`; for routing see `yazhi-agency`.

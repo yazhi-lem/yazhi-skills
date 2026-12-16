@@ -40,7 +40,7 @@ A prompt that fits the largest tier can be three times too big for the smallest.
 5. **Respect the sovereign default.** The default path carries no provider key and calls no foreign API. A prompt that assumes a frontier model, a chat template you do not host, or a vendor-only tool is a design bug to raise, not a wording problem.
 6. **Add examples only where format compliance is the risk.** Two to five, always including one malformed case the model must reject.
 7. **Iterate one variable at a time against the case set.** Wording, example count, temperature; re-run every case and log the delta before the next change.
-8. **Version and register the prompt.** A dated identifier with a one-line changelog; never edit a live prompt in place.
+8. **Register the prompt in `library/prompts/`.** Start from the nearest template, keep its id and changelog, and never edit a live prompt in place.
 9. **Hand user-visible Tamil copy to a named reviewer.** A machine-fluent answer is a finding, not a pass; a purity claim belongs to `tamil-purity-scoring`.
 
 ## Anti-patterns
@@ -49,4 +49,4 @@ A prompt that fits the largest tier can be three times too big for the smallest.
 - **One language knob for thinking and answering.** They diverge, and a budget written for one breaks the other.
 - **Calling a Tamil string done because it is fluent.** Fluency is not review; a named speaker and a purity check are.
 
-Pair with `agent-platform-hardening` and `harness-language-contract`, whose contracts this prompt declares.
+Pair with `agent-platform-hardening` and `harness-language-contract`.
