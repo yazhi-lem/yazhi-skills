@@ -36,6 +36,7 @@ CATEGORY_TITLES: Dict[str, str] = {
     "tamil": "Tamil",
     "computer-use": "Computer Use",
     "tools": "Tools",
+    "ops": "Operations",
     "yazh-life": "Yazh Life Skills",
     "social-media": "Social Media",
     "design": "Design",

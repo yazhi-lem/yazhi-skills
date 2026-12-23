@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 144 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 148 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -83,12 +83,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 144 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 148 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 144 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 148 reference files.
 
-Those 144 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 144 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 148 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 148 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -118,7 +118,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 
 Reusable prompt templates live in [`library/prompts/`](library/prompts/README.md), not as skills: PR execution, code review, knowledge extraction, and Tamil cite-or-refuse. Each has named slots, an output contract, failure cases and a changelog. [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) owns when to use one and how to version it. Tamil copy in that library is a draft until a native speaker signs it off.
 
-## Catalog (144 skills)
+## Catalog (148 skills)
 
 ### Agentic (agentic)
 
@@ -289,6 +289,15 @@ How Yazhi wins and keeps Indian users without abandoning sovereign, Tamil-native
 | [`skill-authoring`](skills/tools/skill-authoring/SKILL.md) | The frontmatter contract and quality bar for SKILL.md files in this repo |
 | [`technical-documentation`](skills/tools/technical-documentation/SKILL.md) | Uniform Markdown structure, status labels and archive rules for repository docs |
 | [`google-style-adoption`](skills/tools/google-style-adoption/SKILL.md) | Which Google style guide applies, how it is enforced, and where deviations live |
+
+### Operations (ops)
+
+| Skill | Covers |
+| --- | --- |
+| [`backlog-management`](skills/ops/backlog-management/SKILL.md) | Keeping one prioritized queue with owners, states, and a weekly cut |
+| [`change-management`](skills/ops/change-management/SKILL.md) | Recording a change so it can be reviewed, rolled back, and audited |
+| [`engineering-structure`](skills/ops/engineering-structure/SKILL.md) | Repo shape, ownership, and the seams between packages |
+| [`project-planning`](skills/ops/project-planning/SKILL.md) | Milestones, estimates, and the plan a delivery team can execute |
 
 ### Yazh Life Skills (yazh-life)
 
