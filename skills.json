@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 151,
+  "count": 153,
   "categories": [
     {
       "id": "yazhi-org",
@@ -47,7 +47,7 @@
       "id": "ai-ml",
       "title": "AI/ML",
       "path": "skills/ai-ml",
-      "count": 5
+      "count": 7
     },
     {
       "id": "sovereign",
@@ -131,7 +131,7 @@
   "profiles": [
     {
       "id": "portable",
-      "count": 108
+      "count": 110
     }
   ],
   "collections": [
@@ -147,7 +147,7 @@
       "title": "Engineering",
       "map": "collections/engineering.md",
       "audience": "Developers, reviewers, and forward-deployed engineers",
-      "count": 46
+      "count": 48
     },
     {
       "id": "expression",
@@ -523,6 +523,13 @@
       "description": "Use when you need to keep both technical and non-technical customer stakeholders informed of progress, risk, and blockers throughout an engagement without either burying them in detail or blindsiding them with a late surprise. Helps you set a reporting cadence and format that builds trust and surfaces risk early without triggering unnecessary alarm."
     },
     {
+      "name": "aram-harness",
+      "category": "ai-ml",
+      "collection": "engineering",
+      "path": "skills/ai-ml/aram-harness/SKILL.md",
+      "description": "Use when gating an Indian-language model on safety, cultural respect and in-language behaviour before shipping — a release candidate, an on-device assistant, or a child-facing app. Runs the Araṃ Harness: 12 constitutional principles over 11 Indian languages, testing whether the model refuses harm in the caller's own language, cites classical texts honestly, stays neutral on caste/religion/politics, and keeps Tamil users out of English."
+    },
+    {
       "name": "fine-tuning-workflow",
       "category": "ai-ml",
       "collection": "engineering",
@@ -556,6 +563,13 @@
       "collection": "engineering",
       "path": "skills/ai-ml/rag-pipeline-design/SKILL.md",
       "description": "Use when building or debugging a retrieval-augmented generation system and answers are missing context, hallucinating, or retrieval feels like guesswork. Helps you design chunking, embedding, retrieval, and reranking stages that can be evaluated and tuned independently."
+    },
+    {
+      "name": "yazhi-harness",
+      "category": "ai-ml",
+      "collection": "engineering",
+      "path": "skills/ai-ml/yazhi-harness/SKILL.md",
+      "description": "Use when you need to measure an Indian-language model's actual capability across Tamil, Hindi, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Telugu and Urdu — before a release, after a fine-tune, or when someone claims a model \"works well in Tamil\" without numbers. Runs the model-agnostic Yazhi Harness (translation, reading comprehension, sentiment, paraphrase) and produces a report with per-language pass rates, confidence intervals and honest coverage gaps."
     },
     {
       "name": "airgapped-llm-deployment",

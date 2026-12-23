@@ -15,7 +15,7 @@ For developers, reviewers, and forward-deployed engineers.
 | Debug unknown failure | [`yazhi-code-debug`](../skills/yazhi-code/yazhi-code-debug/SKILL.md) |
 | Refactor without behavior change | [`yazhi-code-refactor`](../skills/yazhi-code/yazhi-code-refactor/SKILL.md) |
 | Prune dead code, deps, and duplication | [`yazhi-code-prune`](../skills/yazhi-code/yazhi-code-prune/SKILL.md) |
-| LLM systems | `prompt-engineering`, `rag-pipeline-design`, `llm-evaluation`, `model-monitoring`, `fine-tuning-workflow` |
+| LLM systems | `prompt-engineering`, `rag-pipeline-design`, `llm-evaluation`, `model-monitoring`, `fine-tuning-workflow`, `yazhi-harness`, `aram-harness` |
 | Local workspace memory and upstream | `brain-operator`, `apex-operator`, `upstream-monitor` |
 | Agents and GUI control | `agentic-reliability`, `agentic-security`, `agent-platform-hardening`, `harness-language-contract`, `browser-automation`, `gui-agent-design`, `desktop-workflow-automation` |
 
