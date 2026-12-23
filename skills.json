@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 148,
+  "count": 151,
   "categories": [
     {
       "id": "yazhi-org",
@@ -77,7 +77,7 @@
       "id": "tools",
       "title": "Tools",
       "path": "skills/tools",
-      "count": 6
+      "count": 9
     },
     {
       "id": "ops",
@@ -131,7 +131,7 @@
   "profiles": [
     {
       "id": "portable",
-      "count": 105
+      "count": 108
     }
   ],
   "collections": [
@@ -147,7 +147,7 @@
       "title": "Engineering",
       "map": "collections/engineering.md",
       "audience": "Developers, reviewers, and forward-deployed engineers",
-      "count": 43
+      "count": 46
     },
     {
       "id": "expression",
@@ -775,11 +775,25 @@
       "description": "Use when designing the perceive-decide-act loop for an agent that controls arbitrary GUIs via screenshots, coordinates, or an accessibility tree rather than a fixed API. Helps you choose a grounding strategy, define a safe action space, and add guardrails before the agent can click/type/scroll on real screens."
     },
     {
+      "name": "apex-operator",
+      "category": "tools",
+      "collection": "engineering",
+      "path": "skills/tools/apex-operator/SKILL.md",
+      "description": "Use when you need to inspect or maintain the health of the whole Yazhi workspace — every repo's branch/dirty/ahead-behind state, the sovereign forge, brain availability, root-repo gitlink drift, and the daily scan. Apex is the local operator/monitor at <workspace>/Yazhi/apex; prefer it over ad-hoc git commands across repos."
+    },
+    {
       "name": "api-design",
       "category": "tools",
       "collection": "engineering",
       "path": "skills/tools/api-design/SKILL.md",
       "description": "Use when designing a new REST or RPC API surface, or reviewing an existing one for consistency — resource naming, versioning, pagination, error shapes, and backward compatibility. Helps you avoid the breaking-change and inconsistency traps that make an API painful for every client that integrates against it."
+    },
+    {
+      "name": "brain-operator",
+      "category": "tools",
+      "collection": "engineering",
+      "path": "skills/tools/brain-operator/SKILL.md",
+      "description": "Use when you need to recall what the workspace already knows before planning, when you learn something worth keeping, or when Tamil copy needs a deterministic check — the Yazhi Brain is a Markdown zettelkasten with hybrid search, a link graph, a Tamil lint and an MCP server. Helps you read cited notes instead of re-deriving facts, and capture once instead of writing the same knowledge into three files."
     },
     {
       "name": "cli-tool-design",
@@ -815,6 +829,13 @@
       "collection": "engineering",
       "path": "skills/tools/technical-documentation/SKILL.md",
       "description": "Use when writing, rewriting, reviewing, or retiring a Markdown doc in any repository and you need the file contract — header, placement, size budget, link checks, archive rules. Enforces one structure; the green/blue/orange color decision belongs to org-doc-authoring."
+    },
+    {
+      "name": "upstream-monitor",
+      "category": "tools",
+      "collection": "engineering",
+      "path": "skills/tools/upstream-monitor/SKILL.md",
+      "description": "Use when you want to know what changed in the projects Yazhi depends on (llama.cpp, transformers, JAX/Flax, tokenizers, ONNX, agents, Rust text) and to turn that momentum into durable, sourced notes in the Yazhi Brain. The tool lives at <workspace>/Yazhi/repos/monitor."
     },
     {
       "name": "backlog-management",
