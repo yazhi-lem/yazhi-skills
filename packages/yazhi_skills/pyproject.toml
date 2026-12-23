@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "yazhi-skills"
+version = "2.0.0"
+description = "Query, validate and localise the Yazhi Agent Skills library across 11 Indian languages"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Yazhi", email = "vazav@lemuria.org.in" }]
+keywords = ["agent-skills", "tamil", "indic", "localization", "claude", "llm"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+#: Stdlib only. A skills library must install on an air-gapped machine with no
+#: wheels to fetch — this constraint is deliberate, not laziness.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+yazhi-skills = "yazhi_skills.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yazhi-lem/yazhi-skills"
+Repository = "https://github.com/yazhi-lem/yazhi-skills"
+
+[tool.hatch.build.targets.wheel]
+packages = ["yazhi_skills"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
