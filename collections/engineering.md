@@ -33,6 +33,7 @@ For developers, reviewers, and forward-deployed engineers.
 | LLM/agent risk | [`llm-security-review`](../skills/security/llm-security-review/SKILL.md) |
 | Threat model | [`threat-modeling`](../skills/security/threat-modeling/SKILL.md) |
 | Customer deployment | `poc-to-production`, `deployment-runbook`, `fde-support-escalation`, `fde-data-migration` |
+| Edge node personas | `anbu-ops`, `arivu-data`, `kanaku-biz`, `karuppu-sec`, `oviya-design`, `thozhan-dev`, `uyir-sre`, `vajra-assistant` |
 | Sovereign infrastructure | `sovereign-cloud-architecture`, `data-residency-compliance`, `open-model-selection`, `airgapped-llm-deployment` |
 
 Boundary: `yazhi-review` gives the verdict; these skills do the detailed work.

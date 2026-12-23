@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 153 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 161 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -83,12 +83,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 153 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 161 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 153 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 161 reference files.
 
-Those 153 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 153 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 161 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 161 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -118,7 +118,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 
 Reusable prompt templates live in [`library/prompts/`](library/prompts/README.md), not as skills: PR execution, code review, knowledge extraction, and Tamil cite-or-refuse. Each has named slots, an output contract, failure cases and a changelog. [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) owns when to use one and how to version it. Tamil copy in that library is a draft until a native speaker signs it off.
 
-## Catalog (153 skills)
+## Catalog (161 skills)
 
 ### Agentic (agentic)
 
@@ -193,6 +193,14 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`stakeholder-reporting`](skills/fde/stakeholder-reporting/SKILL.md) | Reporting cadence and format for technical and non-technical stakeholders |
 | [`fde-support-escalation`](skills/fde/fde-support-escalation/SKILL.md) | Triaging and escalating production failures at a customer site |
 | [`fde-data-migration`](skills/fde/fde-data-migration/SKILL.md) | Idempotent, reversible, verifiable customer data moves |
+| [`anbu-ops`](skills/fde/anbu-ops/SKILL.md) | Onboarding a node or agent and reconciling its task state |
+| [`arivu-data`](skills/fde/arivu-data/SKILL.md) | A reproducible Tamil corpus, then a quantised edge checkpoint |
+| [`kanaku-biz`](skills/fde/kanaku-biz/SKILL.md) | Pricing a self-hosted product and the barter that can pay for it |
+| [`karuppu-sec`](skills/fde/karuppu-sec/SKILL.md) | Hardening an edge node before it leaves the bench |
+| [`oviya-design`](skills/fde/oviya-design/SKILL.md) | Design tokens a low-end Tamil UI can actually render |
+| [`thozhan-dev`](skills/fde/thozhan-dev/SKILL.md) | An offline-first shell that stays small on the device |
+| [`uyir-sre`](skills/fde/uyir-sre/SKILL.md) | systemd recovery on a node with no cloud fallback |
+| [`vajra-assistant`](skills/fde/vajra-assistant/SKILL.md) | A co-founder session that ends in durable notes |
 
 ### AI/ML (ai-ml)
 
