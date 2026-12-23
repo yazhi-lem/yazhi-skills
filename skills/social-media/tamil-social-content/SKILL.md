@@ -57,3 +57,9 @@ NOTES: <code-mixing decision made, any terms kept in English and why>
 - **Losing brand voice in translation**: a bold, direct English post becoming softened or formal-sounding in Tamil because directness doesn't map 1:1 across languages without deliberate word choice.
 - **Forcing English technical terms into awkward Tamil equivalents**: translating terms like "cloud" or "AI" into constructed Tamil words the audience won't recognize, instead of retaining the English term as is common practice in technical Tamil writing.
 - **Skipping the code-mixing decision**: defaulting to pure Tamil script for a casual Instagram/reel audience that actually reads and expects Tanglish, reducing engagement.
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |

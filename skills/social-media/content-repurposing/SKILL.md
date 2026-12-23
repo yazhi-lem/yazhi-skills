@@ -42,3 +42,9 @@ PLATFORM: <name>
 - **Losing standalone context**: repurposing a point that only makes sense with surrounding context from the original piece, leaving readers of the social post confused.
 - **One-size-fits-all repurposing**: using the same extracted insight and near-identical phrasing across all platforms instead of matching each insight to the platform it fits best.
 - **Fabricating detail to fill gaps**: adding specifics (numbers, examples) not present in the source material to make a repurposed post feel more complete — always flag thin source material instead of inventing detail.
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |
