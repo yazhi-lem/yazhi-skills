@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 161 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 162 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -83,12 +83,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 161 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 162 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 161 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 162 reference files.
 
-Those 161 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 161 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 162 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 162 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -118,7 +118,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 
 Reusable prompt templates live in [`library/prompts/`](library/prompts/README.md), not as skills: PR execution, code review, knowledge extraction, and Tamil cite-or-refuse. Each has named slots, an output contract, failure cases and a changelog. [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) owns when to use one and how to version it. Tamil copy in that library is a draft until a native speaker signs it off.
 
-## Catalog (161 skills)
+## Catalog (162 skills)
 
 ### Agentic (agentic)
 
@@ -158,6 +158,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`yazhi-trinity`](skills/yazhi-org/yazhi-trinity/SKILL.md) | The three-state launch discipline — Intent, Proof, Release — across Adhan, Open Sangam, and Illakiya |
 | [`yazhi-ops`](skills/yazhi-org/yazhi-ops/SKILL.md) | The four operating loops — daily, weekly, monthly, quarterly — plus the engineer's day, the recovery path, and the escalation ladder |
 | [`yazhi-work-status`](skills/yazhi-org/yazhi-work-status/SKILL.md) | Daily read-only queue across all repos: light PR/issue review on relevance, quality, testing, readability, and size |
+| [`vazav-handoff`](skills/yazhi-org/vazav-handoff/SKILL.md) | The daily newsletter: what shipped, what is in review, and the one next ask |
 | [`org-repo-audit`](skills/yazhi-org/org-repo-audit/SKILL.md) | Report-only audits of stale, duplicate, or unhealthy docs and task artifacts across repos |
 | [`org-issue-triage`](skills/yazhi-org/org-issue-triage/SKILL.md) | Validating open issues and PRs after a strategy reset without discarding contributor work |
 | [`org-cross-repo-change`](skills/yazhi-org/org-cross-repo-change/SKILL.md) | Sequencing a proto, data, or doc contract change across producer and consumer repos |

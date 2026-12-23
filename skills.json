@@ -5,13 +5,13 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 161,
+  "count": 162,
   "categories": [
     {
       "id": "yazhi-org",
       "title": "Yazhi Organization",
       "path": "skills/yazhi-org",
-      "count": 16
+      "count": 17
     },
     {
       "id": "git",
@@ -140,7 +140,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 42
+      "count": 43
     },
     {
       "id": "engineering",
@@ -262,6 +262,13 @@
       "collection": "yazhi",
       "path": "skills/yazhi-org/org-service-boundaries/SKILL.md",
       "description": "Use when deciding where a new capability belongs across a multi-repo stack — service, model, app, content, client, or site — and a local-first or sovereignty constraint is at stake. Helps you keep model weights, external APIs, and language logic in their owning repos instead of duplicating them in a client."
+    },
+    {
+      "name": "vazav-handoff",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/vazav-handoff/SKILL.md",
+      "description": "Use when the founder (or an agent on their behalf) must hand off today's work to Vazav and the fedrals — what shipped, what is still open, and the next top of mind. Helps you write one detailed, standard handoff note into Yazhi/brain/ instead of a vague status paragraph nobody can act on."
     },
     {
       "name": "yazhi-agency",
