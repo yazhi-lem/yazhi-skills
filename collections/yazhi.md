@@ -17,6 +17,7 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Final verdict before merge | [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) |
 | Put the verdict on the pull request | [`yazhi-pr-comment`](../skills/yazhi-purpose/yazhi-pr-comment/SKILL.md) |
 | Run the organization cadence | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) |
+| Run delivery: backlog, change, plan, repo shape | [`backlog-management`](../skills/ops/backlog-management/SKILL.md), [`change-management`](../skills/ops/change-management/SKILL.md), [`project-planning`](../skills/ops/project-planning/SKILL.md), [`engineering-structure`](../skills/ops/engineering-structure/SKILL.md) |
 | Daily PR/issue status | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) → [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Draft an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) |
 | Launch across Adhan, Open Sangam, and Illakiya (Intent, Proof, Release) | [`yazhi-trinity`](../skills/yazhi-org/yazhi-trinity/SKILL.md) |
