@@ -69,3 +69,18 @@ jobs:
           )
           print(f"bundle layout ok: {len(bundles)} bundles, one SKILL.md each")
           PY
+
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pytest
+        run: python3 -m pip install --quiet pytest
+
+      - name: Harness tests (no network, no dataset snapshot)
+        run: python3 -m pytest -q packages/harness/tests

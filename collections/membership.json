@@ -78,6 +78,8 @@
         "fde-data-migration",
         "fde-support-escalation",
         "fine-tuning-workflow",
+        "aram-harness",
+        "yazhi-harness",
         "google-style-adoption",
         "gui-agent-design",
         "harness-language-contract",
