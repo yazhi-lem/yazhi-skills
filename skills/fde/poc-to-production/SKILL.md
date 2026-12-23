@@ -34,3 +34,4 @@ A POC is optimized to prove a concept fast under a compressed timeline, usually 
 - **No go/no-go gate.** Sliding from POC into production work without a checkpoint means nobody explicitly approved the added scope or timeline, which surfaces later as a stakeholder trust problem.
 - **Security review as an afterthought.** Scheduling the customer security review after the build is "done" — findings then force a redesign under deadline pressure instead of shaping the build.
 - **Undefined handoff.** Reaching launch day without an agreed on-call and escalation plan, leaving the FDE as the permanent single point of failure for support.
+Price the thing before the gate closes: `kanaku-biz` decides the licence shape, so a POC that goes live without a number becomes free support.

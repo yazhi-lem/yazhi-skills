@@ -42,3 +42,8 @@ Before returning copy, check it against these points:
 - **Silent default fallback**: applying default voice rules without flagging it, so the team publishes generic-sounding copy assuming it was brand-matched. Always state the voice source in output.
 - **Ignoring `brand-voice-reference.md` when it exists**: falling back to the default rules because the request didn't paste the voice in, when the repo already holds the canonical reference. Check the file before defaulting.
 - **Copying example posts too closely**: using supplied example posts as templates that get reworded rather than as a style reference, producing repetitive-sounding content across campaigns.
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |

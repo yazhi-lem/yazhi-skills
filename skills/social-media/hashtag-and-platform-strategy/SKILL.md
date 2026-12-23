@@ -46,3 +46,9 @@ NOTES: <format, timing, or platform-quirk notes>
 - **Rewriting copy to fit tags**: changing a final, quality-approved hook so a hashtag fits — the metadata exists to serve the copy, not the other way round.
 
 For the workflow that leads here see `social-content-master`; for the quality gate immediately before this step see `content-quality-review`; for Tamil hashtags and script-specific formatting see `tamil-social-content`.
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |

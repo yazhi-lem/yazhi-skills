@@ -54,3 +54,9 @@ Attach hashtags and posting notes only after the script is final, using `hashtag
 - **Missing visual cues**: writing only the spoken/on-screen line without specifying what's happening visually, leaving the editor to guess and causing rework.
 - **CTA buried mid-script**: placing the call to action before the final beats instead of at the very end, which lowers completion-to-action rate since viewers who drop off early never see it.
 - **Timing drift**: assigning generous beat lengths that push a "30-second" script to 45 seconds — total the segments before handing off, then cut a beat rather than rushing delivery.
+## Related
+
+| Skill | Why it is linked |
+| --- | --- |
+| [`social-content-master`](../social-content-master/SKILL.md) | the end-to-end workflow this skill is one step of |
+| [`tone-of-voice-application`](../tone-of-voice-application/SKILL.md) | the voice rules every platform inherits |
