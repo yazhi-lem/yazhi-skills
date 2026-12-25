@@ -17,6 +17,7 @@ A deliberately evolving side-collection for multilingual Indic and cross-cultura
 | Multilingual copy and code-mixing | [`indic-multilingual-content`](../skills/indic/indic-multilingual-content/SKILL.md) |
 | Fonts, layout, numbers, input | [`indic-localization`](../skills/indic/indic-localization/SKILL.md) |
 | Region/community context register | [`indic-cultural-context`](../skills/indic/indic-cultural-context/SKILL.md) |
+| Native-speaker sign-off for any locale | [`language-native-review`](../skills/indic/language-native-review/SKILL.md) |
 | Tamil writing, voice, and purity | `tamil-agent-voice`, `tamil-content-writing`, `tamil-tani-tamil`, `tamil-purity-scoring` |
 
 ## Evolution rule

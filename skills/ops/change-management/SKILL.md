@@ -34,7 +34,7 @@ Write these fields in the PR or change ticket. A missing field blocks the change
 1. **Keep the change small.** One reviewable unit; split a security-relevant change from an unrelated refactor so each can be judged on its own.
 2. **Write the change record before the diff is fully ready.** It exposes missing rollback and observability early.
 3. **Verify pre-flight as pass/fail items.** Backups taken, migration tested, feature flag present, dashboards live, on-call aware.
-4. **Get the tier-appropriate approval.** Self-approval is only acceptable at T0.
+4. **Get the tier-appropriate approval.** Self-approval is only acceptable at T0. Who may sign is `approval-eligibility`.
 5. **Deploy behind a flag or to a canary.** Compare the success metric against the previous window, not against a feeling.
 6. **Hold the observation window.** No “it looks fine, continue” inside five minutes.
 7. **Roll back on the trigger, not after debate.** The trigger was agreed when nobody was stressed.

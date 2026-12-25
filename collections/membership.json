@@ -39,10 +39,14 @@
         "yazhi-code-test",
         "yazhi-code-writeup",
         "yazhi-ops",
+        "approval-eligibility",
         "backlog-management",
         "change-management",
+        "database-architecture",
         "engineering-structure",
+        "maintainer-role",
         "project-planning",
+        "reviewer-matrix",
         "yazhi-purpose-gate",
         "yazhi-review",
         "yazhi-pr-comment",
@@ -167,7 +171,8 @@
         "indic-localization",
         "indic-multilingual-content",
         "indic-script-fundamentals",
-        "indic-transliteration"
+        "indic-transliteration",
+        "language-native-review"
       ]
     },
     "tamil": {
@@ -185,6 +190,7 @@
         "tamil-morphology-nlp",
         "tamil-numerals-symbols",
         "tamil-purity-scoring",
+        "tamil-review",
         "tamil-swaram-notation",
         "tamil-tani-tamil",
         "tamil-technical-terms",

@@ -345,6 +345,54 @@
       "alternates": [
         "pricing-strategy"
       ]
+    },
+    {
+      "collection": "yazhi",
+      "prompt": "Can the author approve this schema migration, or does it need two other humans?",
+      "expect": "approval-eligibility",
+      "alternates": [
+        "change-management"
+      ]
+    },
+    {
+      "collection": "yazhi",
+      "prompt": "Who has to sign security, Tamil, and the schema before this pull request can merge?",
+      "expect": "reviewer-matrix",
+      "alternates": [
+        "yazhi-review"
+      ]
+    },
+    {
+      "collection": "yazhi",
+      "prompt": "The repo has no backup maintainer and the owner is away for a week. Who may merge?",
+      "expect": "maintainer-role",
+      "alternates": [
+        "approval-eligibility"
+      ]
+    },
+    {
+      "collection": "yazhi",
+      "prompt": "Where should this tenant table live, and how do we roll the migration back without losing rows?",
+      "expect": "database-architecture",
+      "alternates": [
+        "code-architect"
+      ]
+    },
+    {
+      "collection": "indic",
+      "prompt": "These Hindi and Kannada UI strings need a native speaker to sign them before we merge.",
+      "expect": "language-native-review",
+      "alternates": [
+        "indic-localization"
+      ]
+    },
+    {
+      "collection": "tamil",
+      "prompt": "Sign off these Tamil UI strings before merge. They sound like translated English.",
+      "expect": "tamil-review",
+      "alternates": [
+        "tamil-content-writing"
+      ]
     }
   ]
 }

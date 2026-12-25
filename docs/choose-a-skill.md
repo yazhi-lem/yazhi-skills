@@ -1,7 +1,7 @@
 # Choose a skill
 
 Status: current · Owner: Vajra · Verified: 2026-11-28
-Scope: A task-first front door for the 144 skills in this repo.
+Scope: A task-first front door for the 168 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
 
@@ -15,6 +15,8 @@ The full catalog is ordered by category. This page is ordered by **who is asking
 | Run the day / week / month / quarter | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) for the cross-repo queue, then [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Write or retire a doc | [`technical-documentation`](../skills/tools/technical-documentation/SKILL.md) | [`org-doc-authoring`](../skills/yazhi-org/org-doc-authoring/SKILL.md) for the green/blue/orange decision |
 | Open or review a PR | [`org-impactful-change`](../skills/yazhi-org/org-impactful-change/SKILL.md) | `org-healthy-code`, `secure-code-review` |
+| Decide who may approve | [`approval-eligibility`](../skills/ops/approval-eligibility/SKILL.md) | `change-management` for the tier, `reviewer-matrix` for the axis |
+| Name the maintainer and backup | [`maintainer-role`](../skills/yazhi-org/maintainer-role/SKILL.md) | `yazhi-code-maintain` for the health pass |
 | Draft a contentful issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) | `org-impactful-change` for the PR contract, `yazhi-code-handoff` for the change |
 | Daily PR/issue status across repos | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) | [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) for sanitized comments and next actions |
 | Ship a release | [`org-release`](../skills/yazhi-org/org-release/SKILL.md) | `deployment-runbook` for customer sites |
@@ -28,6 +30,7 @@ Rules of thumb: every repo map or status note is dated orientation, not the sour
 | Task | Start here | Boundary |
 |---|---|---|
 | Design an API, CLI, or MCP surface | [`api-design`](../skills/tools/api-design/SKILL.md), [`cli-tool-design`](../skills/tools/cli-tool-design/SKILL.md), [`mcp-server-development`](../skills/tools/mcp-server-development/SKILL.md) | One interface at a time |
+| Design tables, tenancy, and backups | [`database-architecture`](../skills/yazhi-code/database-architecture/SKILL.md) | `fde-data-migration` runs the move. `code-architect` owns the service boundary |
 | Review a normal PR diff | [`secure-code-review`](../skills/security/secure-code-review/SKILL.md) | Use `pr-loophole-review` only when a control looks bypassed; `codebase-vulnerability-audit` is for whole-codebase sweeps |
 | Design a trust boundary | [`threat-modeling`](../skills/security/threat-modeling/SKILL.md) | `secure-design-patterns` for the code shape; `llm-security-review` for LLM/agent features |
 | Build an unattended agent | [`agentic-reliability`](../skills/agentic/agentic-reliability/SKILL.md) + [`agentic-security`](../skills/agentic/agentic-security/SKILL.md) | `gui-agent-design` only for screenshot/coordinate control |
@@ -68,6 +71,7 @@ There is no dedicated visual-design skill yet — the nearest reliable guidance 
 | Tamil UI copy, fonts, layout, dates/numbers | [`tamil-localization`](../skills/tamil/tamil-localization/SKILL.md) | Font shaping and layout breakage live here |
 | Make an agent speak grounded Tamil/Tanglish | [`tamil-agent-voice`](../skills/tamil/tamil-agent-voice/SKILL.md) | [`tamil-tani-tamil`](../skills/tamil/tamil-tani-tamil/SKILL.md), [`tamil-content-writing`](../skills/tamil/tamil-content-writing/SKILL.md) |
 | Natural Tamil copy / register | [`tamil-content-writing`](../skills/tamil/tamil-content-writing/SKILL.md), [`tamil-tani-tamil`](../skills/tamil/tamil-tani-tamil/SKILL.md), [`tamil-technical-terms`](../skills/tamil/tamil-technical-terms/SKILL.md) | One writing decision per string; do not load all three |
+| Sign off Tamil before merge | [`tamil-review`](../skills/tamil/tamil-review/SKILL.md) | `language-native-review` for the record shared with other locales |
 | Brand voice | [`tone-of-voice-application`](../skills/social-media/tone-of-voice-application/SKILL.md) + [`../brand-voice-reference.md`](../brand-voice-reference.md) | The reference overrides the skill's default voice |
 | Social assets | [`social-content-master`](../skills/social-media/social-content-master/SKILL.md) only for multi-piece batches | Single caption → `social-caption-writing`; single reel → `reel-script-generation`; Tamil → `tamil-social-content` |
 | Kid-facing UI/copy | [`age-appropriate-explaining`](../skills/yazh-life/age-appropriate-explaining/SKILL.md) | Safety escalation rules stay in `online-safety` / `first-aid-and-emergencies` |
@@ -123,6 +127,8 @@ Two collections split the language work. The [Tamil collection](../collections/t
 |---|---|---|
 | Decide if a feature fits the product before building it | [`yazhi-purpose-gate`](../skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) | Feature-fit gate; values themselves stay in `org-ethos` |
 | One verdict before merge or release | [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) | Routes to security/code/language owners instead of duplicating their checks |
+| Assign one signer per axis | [`reviewer-matrix`](../skills/yazhi-purpose/reviewer-matrix/SKILL.md) | `approval-eligibility` decides whether that person may sign |
+| Sign off any user-visible language | [`language-native-review`](../skills/indic/language-native-review/SKILL.md) | Tamil detail stays in `tamil-review` |
 
 In Pi, the [Yazhi extension](../extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-change` to queue these skills.
 
