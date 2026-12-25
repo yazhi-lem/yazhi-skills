@@ -20,7 +20,7 @@ This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) form
 /plugin install yazhi-skills@yazhi-skills
 ```
 
-All 162 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
+All 168 skills load namespaced as `yazhi-skills:<name>` — Claude picks them up automatically when relevant, or you invoke one directly with `/yazhi-skills:tamil-aksharas`. Update later with `/plugin marketplace update yazhi-skills`.
 
 Non-interactively:
 
@@ -69,7 +69,7 @@ Symlinks (the default) mean `git pull` updates every installed skill; `--mode co
 
 ### Portable install
 
-The portable profile installs 101 skills and skips the four Yazhi-specific categories. It requires Python 3.8 or later.
+The portable profile installs 104 skills and skips the four Yazhi-specific categories. It requires Python 3.8 or later.
 
 ```bash
 ./install.sh --profile portable
@@ -83,12 +83,12 @@ A `.skill` file is a zip archive containing **exactly one `SKILL.md`, at its roo
 
 | File | Contains | Use it for |
 | --- | --- | --- |
-| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 162 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
+| [`dist/yazhi-skills.skill`](dist/yazhi-skills.skill) | A generated router `SKILL.md` at the root, plus all 168 skills as reference files under `references/<category>/<name>.md` | Importing the whole collection as one skill |
 | `dist/skills/<name>.skill` | One skill, its own `SKILL.md` at the archive root, and nothing else | Importing a single skill on its own |
 
-The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 162 reference files.
+The collection bundle's root `SKILL.md` is a router, not a copy: it carries a trigger line and bundled path per skill, and instructs the reader to open the matching file before acting. That keeps the index small while the full procedural detail stays in the 168 reference files.
 
-Those 162 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 162 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
+Those 168 files are deliberately renamed away from `SKILL.md` on the way in. Shipping them at their repo paths would put 168 `SKILL.md` files in one archive, which is not a valid skill — the builder asserts the one-`SKILL.md` invariant, and CI re-checks it on every bundle.
 
 Rebuild them after changing any skill:
 
@@ -118,7 +118,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 
 Reusable prompt templates live in [`library/prompts/`](library/prompts/README.md), not as skills: PR execution, code review, knowledge extraction, and Tamil cite-or-refuse. Each has named slots, an output contract, failure cases and a changelog. [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) owns when to use one and how to version it. Tamil copy in that library is a draft until a native speaker signs it off.
 
-## Catalog (162 skills)
+## Catalog (168 skills)
 
 ### Agentic (agentic)
 
@@ -166,6 +166,7 @@ How to work inside the organization: ethos (அறம் / அன்பு / அ
 | [`org-service-boundaries`](skills/yazhi-org/org-service-boundaries/SKILL.md) | Deciding which repo owns a new capability under the no-weights/local-first rules |
 | [`yazhi-agency`](skills/yazhi-org/yazhi-agency/SKILL.md) | Routing work across eighteen roles: code bench, Tamil history bench, owner, dispatch mode, handoff contract, verification |
 | [`yazhi-local-stack`](skills/yazhi-org/yazhi-local-stack/SKILL.md) | What this box is hosting: unit, state, last log line, and the one command that restarts it |
+| [`maintainer-role`](skills/yazhi-org/maintainer-role/SKILL.md) | Named primary and backup maintainer, merge rights, and the absence path |
 
 ### Startup & Company (startup)
 
@@ -258,6 +259,7 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`tamil-tani-tamil`](skills/tamil/tamil-tani-tamil/SKILL.md) | தனித்தமிழ்: the per-term native/loanword/English decision and register rules |
 | [`tamil-purity-scoring`](skills/tamil/tamil-purity-scoring/SKILL.md) | Measuring Grantha-free and English-free text, and the two known gaps in the shipped metrics |
 | [`tamil-technical-terms`](skills/tamil/tamil-technical-terms/SKILL.md) | The established glossary (கணினி, மின்னஞ்சல், கைப்பேசி) and the coinage procedure |
+| [`tamil-review`](skills/tamil/tamil-review/SKILL.md) | Native Tamil sign-off before merge: calque, register, shaping, and purity claims |
 
 ### Computer Use (computer-use)
 
@@ -311,6 +313,7 @@ How Yazhi wins and keeps Indian users without abandoning sovereign, Tamil-native
 | [`backlog-management`](skills/ops/backlog-management/SKILL.md) | Keeping one prioritized queue with owners, states, and a weekly cut |
 | [`change-management`](skills/ops/change-management/SKILL.md) | Recording a change so it can be reviewed, rolled back, and audited |
 | [`engineering-structure`](skills/ops/engineering-structure/SKILL.md) | Repo shape, ownership, and the seams between packages |
+| [`approval-eligibility`](skills/ops/approval-eligibility/SKILL.md) | Who may approve a tier, and why the author cannot sign a high-risk change |
 | [`project-planning`](skills/ops/project-planning/SKILL.md) | Milestones, estimates, and the plan a delivery team can execute |
 
 ### Yazh Life Skills (yazh-life)
@@ -377,6 +380,7 @@ Idea-to-client pipeline plus a support loop for any repository: orient → frame
 | [`yazhi-code-handoff`](skills/yazhi-code/yazhi-code-handoff/SKILL.md) | Cold local review, named checks, and an honest commit or PR description |
 | [`yazhi-code-deliver`](skills/yazhi-code/yazhi-code-deliver/SKILL.md) | Moving merged code to a working client with environment proof and rollback |
 | [`yazhi-code-maintain`](skills/yazhi-code/yazhi-code-maintain/SKILL.md) | Dated single-repo health pass over gates, generated artifacts, docs dates, and toolchain drift |
+| [`database-architecture`](skills/yazhi-code/database-architecture/SKILL.md) | Schema owner, tenancy keys, reversible migrations, and where rows and backups live |
 | [`yazhi-code-writeup`](skills/yazhi-code/yazhi-code-writeup/SKILL.md) | Drafting contentful issues and PRs with evidence, acceptance criteria, scope, and a Pi creation flow |
 | [`yazhi-code-action`](skills/yazhi-code/yazhi-code-action/SKILL.md) | Turning a work-status report into sanitized, idempotent GitHub comments and routed next actions |
 | [`yazhi-code-improve`](skills/yazhi-code/yazhi-code-improve/SKILL.md) | Turning recurring friction into a small owned artifact with a baseline and adoption path |
@@ -389,6 +393,7 @@ Purpose fit and the merge-time verdict: sovereign defaults, Tamil-native craft, 
 | --- | --- |
 | [`yazhi-purpose-gate`](skills/yazhi-purpose/yazhi-purpose-gate/SKILL.md) | Proving a proposed feature is sovereign, Tamil-native, and open by default before framing |
 | [`yazhi-review`](skills/yazhi-purpose/yazhi-review/SKILL.md) | One pre-merge verdict across security, code, and language with purpose evidence |
+| [`reviewer-matrix`](skills/yazhi-purpose/reviewer-matrix/SKILL.md) | One human signer per axis — security, code, language, Tamil, visual, and data |
 | [`yazhi-pr-comment`](skills/yazhi-purpose/yazhi-pr-comment/SKILL.md) | Turning a verdict into the PR comment: what a green board misses, and the Tanglish shape |
 
 ### Indic & Multicultural (indic)
@@ -402,6 +407,7 @@ An evolving side-collection for multilingual Indic and cross-cultural work, besi
 | [`indic-multilingual-content`](skills/indic/indic-multilingual-content/SKILL.md) | Original-language drafting, register, code-mixing, and batch review |
 | [`indic-localization`](skills/indic/indic-localization/SKILL.md) | Fonts, shaping, expansion, plurals, numbers, and input across Indic locales |
 | [`indic-cultural-context`](skills/indic/indic-cultural-context/SKILL.md) | Living, sourced register for region/community context and cultural review |
+| [`language-native-review`](skills/indic/language-native-review/SKILL.md) | Native-speaker sign-off for user-visible copy in any locale |
 
 A thin [Pi extension](extensions/yazhi/README.md) adds `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, and `/yazhi-change`, plus conservative safety gates.
 

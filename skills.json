@@ -5,13 +5,13 @@
   "license": "GPL-3.0-or-later",
   "skillFormat": "SKILL.md with YAML frontmatter (name, description)",
   "generatedBy": "scripts/build_index.py — do not edit by hand",
-  "count": 162,
+  "count": 168,
   "categories": [
     {
       "id": "yazhi-org",
       "title": "Yazhi Organization",
       "path": "skills/yazhi-org",
-      "count": 17
+      "count": 18
     },
     {
       "id": "git",
@@ -65,7 +65,7 @@
       "id": "tamil",
       "title": "Tamil",
       "path": "skills/tamil",
-      "count": 14
+      "count": 15
     },
     {
       "id": "computer-use",
@@ -83,7 +83,7 @@
       "id": "ops",
       "title": "Operations",
       "path": "skills/ops",
-      "count": 4
+      "count": 5
     },
     {
       "id": "yazh-life",
@@ -107,13 +107,13 @@
       "id": "yazhi-code",
       "title": "Yazhi Code",
       "path": "skills/yazhi-code",
-      "count": 19
+      "count": 20
     },
     {
       "id": "yazhi-purpose",
       "title": "Yazhi Purpose",
       "path": "skills/yazhi-purpose",
-      "count": 3
+      "count": 4
     },
     {
       "id": "yazhi-growth",
@@ -125,13 +125,13 @@
       "id": "indic",
       "title": "Indic & Multicultural",
       "path": "skills/indic",
-      "count": 5
+      "count": 6
     }
   ],
   "profiles": [
     {
       "id": "portable",
-      "count": 118
+      "count": 121
     }
   ],
   "collections": [
@@ -140,7 +140,7 @@
       "title": "Yazhi operating system",
       "map": "collections/yazhi.md",
       "audience": "Maintainers, agents, release owners working inside Yazhi",
-      "count": 43
+      "count": 47
     },
     {
       "id": "engineering",
@@ -168,14 +168,14 @@
       "title": "Indic & multicultural",
       "map": "collections/indic.md",
       "audience": "Teams shipping more than one Indian language or culture",
-      "count": 5
+      "count": 6
     },
     {
       "id": "tamil",
       "title": "Tamil",
       "map": "collections/tamil.md",
       "audience": "Anyone producing Tamil text, fonts, keyboards, or language tooling",
-      "count": 14
+      "count": 15
     },
     {
       "id": "commons",
@@ -193,6 +193,13 @@
     }
   ],
   "skills": [
+    {
+      "name": "maintainer-role",
+      "category": "yazhi-org",
+      "collection": "yazhi",
+      "path": "skills/yazhi-org/maintainer-role/SKILL.md",
+      "description": "Use when a repository needs a named maintainer, merge rights, or a backup for when that person is away. Helps you keep one owner for review eligibility and stop a health pass from being mistaken for ownership."
+    },
     {
       "name": "org-cross-repo-change",
       "category": "yazhi-org",
@@ -796,6 +803,13 @@
       "description": "Use when measuring how pure a Tamil text or corpus is — scoring model output, filtering a pretraining corpus, or verifying a \"pure Tamil\" claim in a report. Helps you use a character formula and a token classifier honestly, and avoid the remaining gap that makes both overstate vocabulary purity."
     },
     {
+      "name": "tamil-review",
+      "category": "tamil",
+      "collection": "tamil",
+      "path": "skills/tamil/tamil-review/SKILL.md",
+      "description": "Use when Tamil user-visible copy, UI strings, or agent replies need a native sign-off before merge. Helps you catch calque, wrong register, broken shaping, and an unsigned purity claim. Tamil in this skill is a draft until a native speaker signs it."
+    },
+    {
       "name": "tamil-swaram-notation",
       "category": "tamil",
       "collection": "tamil",
@@ -913,6 +927,13 @@
       "collection": "engineering",
       "path": "skills/tools/upstream-monitor/SKILL.md",
       "description": "Use when you want to know what changed in the projects Yazhi depends on (llama.cpp, transformers, JAX/Flax, tokenizers, ONNX, agents, Rust text) and to turn that momentum into durable, sourced notes in the Yazhi Brain. The tool lives at <workspace>/Yazhi/repos/monitor."
+    },
+    {
+      "name": "approval-eligibility",
+      "category": "ops",
+      "collection": "yazhi",
+      "path": "skills/ops/approval-eligibility/SKILL.md",
+      "description": "Use when deciding whether a named person may approve a merge, a schema change, a release, or a production deploy. Helps you match the approver to blast radius and stop the author from signing their own high-risk change."
     },
     {
       "name": "backlog-management",
@@ -1118,6 +1139,13 @@
       "description": "Use when designing or reviewing code and visual assets for readability and scale in a Python service or a Next.js site — naming, module and component boundaries, type contracts, design tokens, and image assets. Helps you follow the consuming repository's style profile instead of inventing a second one; architecture belongs to `code-architect`."
     },
     {
+      "name": "database-architecture",
+      "category": "yazhi-code",
+      "collection": "yazhi",
+      "path": "skills/yazhi-code/database-architecture/SKILL.md",
+      "description": "Use when designing or changing tables, keys, tenancy, or where rows and backups live. Helps you keep one schema owner, a reversible migration, and data inside the approved jurisdiction. Running the migration stays with `fde-data-migration`."
+    },
+    {
       "name": "yazhi-code-action",
       "category": "yazhi-code",
       "collection": "yazhi",
@@ -1237,6 +1265,13 @@
       "description": "Use when drafting or creating a GitHub issue or change (pull request, doc edit, config) for any repository, including from Pi via `/yazhi-issue` or `/yazhi-change`. Helps you write a contentful, evidence-backed body with acceptance criteria, scope, test plan, and honest status; the PR body contract stays with `org-impactful-change`."
     },
     {
+      "name": "reviewer-matrix",
+      "category": "yazhi-purpose",
+      "collection": "yazhi",
+      "path": "skills/yazhi-purpose/reviewer-matrix/SKILL.md",
+      "description": "Use when a change needs more than one kind of reviewer and you must name who signs security, code, language, visual, and data before merge. Helps you assign one owner per axis so a general approval cannot cover a specialist gate."
+    },
+    {
       "name": "yazhi-pr-comment",
       "category": "yazhi-purpose",
       "collection": "yazhi",
@@ -1326,6 +1361,13 @@
       "collection": "indic",
       "path": "skills/indic/indic-transliteration/SKILL.md",
       "description": "Use when a product spans several Indian scripts — Devanagari, Bengali, Telugu, Kannada, Malayalam, Gurmukhi — and text must move between them or into Latin for indexing, slugs, or user input. Helps you pick one scheme per script pair and keep the ambiguity visible; Tamil-only romanization belongs to `tamil-transliteration`."
+    },
+    {
+      "name": "language-native-review",
+      "category": "indic",
+      "collection": "indic",
+      "path": "skills/indic/language-native-review/SKILL.md",
+      "description": "Use when user-visible copy in any language needs a native-speaker sign-off before merge. Helps you record the reviewer, the exact strings, and the date so machine-fluent text cannot pass as reviewed."
     }
   ]
 }

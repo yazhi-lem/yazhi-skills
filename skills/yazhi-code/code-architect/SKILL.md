@@ -23,7 +23,7 @@ Architecture is the set of boundaries the next change must cross. This skill own
 2. **State the capability and the data it touches in one sentence.** If the sentence needs "and" to join unrelated outcomes, split the design.
 3. **Choose the owner and the narrowest seam.** Extend an existing service, package, registry, or route. Name what stays untouched.
 4. **Define the contract and merge order.** Version the contract, make the producer additive first, and sequence consumer tolerance before the break.
-5. **Model the data and migration.** One source of truth, tenant/residency keys, numbered migration, rollback. Catalogue the table in the same change.
+5. **Model the data and migration.** One source of truth, tenant/residency keys, numbered migration, rollback. Catalogue the table in the same change. Schema detail is `database-architecture`.
 6. **Design failure, observability, and proof.** Name timeout/retry/degradation, span/metric, contract test, failure-injection case, and the proof command.
 7. **Write a short decision note.** Context, decision, alternatives, consequences, rollout, proof. No trade-off means a slogan.
 8. **Hand off.** Use `code-designer` for the implementation shape, `yazhi-code-design` for the slice plan, and `org-cross-repo-change` when the contract spans repositories.

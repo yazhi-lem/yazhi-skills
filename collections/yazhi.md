@@ -18,6 +18,10 @@ For people and agents working *inside* Yazhi: values, status, code pipeline, rev
 | Put the verdict on the pull request | [`yazhi-pr-comment`](../skills/yazhi-purpose/yazhi-pr-comment/SKILL.md) |
 | Run the organization cadence | [`yazhi-ops`](../skills/yazhi-org/yazhi-ops/SKILL.md) |
 | Run delivery: backlog, change, plan, repo shape | [`backlog-management`](../skills/ops/backlog-management/SKILL.md), [`change-management`](../skills/ops/change-management/SKILL.md), [`project-planning`](../skills/ops/project-planning/SKILL.md), [`engineering-structure`](../skills/ops/engineering-structure/SKILL.md) |
+| Decide who may approve | [`approval-eligibility`](../skills/ops/approval-eligibility/SKILL.md) |
+| Assign one signer per review axis | [`reviewer-matrix`](../skills/yazhi-purpose/reviewer-matrix/SKILL.md) |
+| Name the repo maintainer and backup | [`maintainer-role`](../skills/yazhi-org/maintainer-role/SKILL.md) |
+| Design tables, tenancy, and backup residency | [`database-architecture`](../skills/yazhi-code/database-architecture/SKILL.md) |
 | Daily PR/issue status | [`yazhi-work-status`](../skills/yazhi-org/yazhi-work-status/SKILL.md) → [`yazhi-code-action`](../skills/yazhi-code/yazhi-code-action/SKILL.md) |
 | Daily founder handoff | [`vazav-handoff`](../skills/yazhi-org/vazav-handoff/SKILL.md) |
 | Draft an issue or PR | [`yazhi-code-writeup`](../skills/yazhi-code/yazhi-code-writeup/SKILL.md) |

@@ -51,7 +51,7 @@ MIN_CATEGORY_SIZE = 3
 SEAM_CATEGORIES = {
     "design": "one discipline, routed under the expression collection",
     "agentic": "the two halves of one job — building and securing an unattended agent",
-    "yazhi-purpose": "the two decision gates: feature fit before build, verdict before merge",
+    "yazhi-purpose": "feature fit, reviewer assignment, and the merge verdict",
 }
 
 STOPWORDS = set(

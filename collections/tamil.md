@@ -26,6 +26,7 @@ For anyone producing or processing Tamil text, fonts, keyboards, or language too
 | Keyboard / IME / transliteration input | [`tamil-input-methods`](../skills/tamil/tamil-input-methods/SKILL.md) |
 | Search and NLP over Tamil morphology | [`tamil-morphology-nlp`](../skills/tamil/tamil-morphology-nlp/SKILL.md) |
 | Measure corpus purity | [`tamil-purity-scoring`](../skills/tamil/tamil-purity-scoring/SKILL.md) |
+| Native sign-off before Tamil copy merges | [`tamil-review`](../skills/tamil/tamil-review/SKILL.md) |
 
 ## Order of use
 
@@ -33,4 +34,4 @@ For anyone producing or processing Tamil text, fonts, keyboards, or language too
 2. For product copy, start at `tamil-content-writing`, then `tani-tamil` or `technical-terms` for register and vocabulary.
 3. For UI, `tamil-localization` owns the surface; the script skills own the glyphs.
 
-Boundary: cross-script and cross-language seams belong to [`indic/`](./indic.md); `indic-transliteration` owns generic romanization, `tamil-transliteration` owns the Tamil scheme. Native-speaker review is required before any Tamil copy merges — see [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md).
+Boundary: cross-script and cross-language seams belong to [`indic/`](./indic.md); `indic-transliteration` owns generic romanization, `tamil-transliteration` owns the Tamil scheme. Native-speaker review is required before any Tamil copy merges — [`tamil-review`](../skills/tamil/tamil-review/SKILL.md) owns the Tamil pass, [`language-native-review`](../skills/indic/language-native-review/SKILL.md) owns the record, and [`yazhi-review`](../skills/yazhi-purpose/yazhi-review/SKILL.md) owns the verdict.
