@@ -425,6 +425,8 @@ The five per-repo status snapshots and `yazhi-org-status` were retired on 2026-1
 
 ## Contributing
 
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full contribution workflow.
+
 1. Read [`skill-authoring`](skills/tools/skill-authoring/SKILL.md) — it is the contribution guide.
 2. Add `skills/<category>/<skill-name>/SKILL.md`. The directory name and frontmatter `name` must match.
 3. Add a row to the catalog above.
