@@ -37,3 +37,14 @@ python3 scripts/eval_skills.py --check
 Commit the regenerated `skills.json`, `.claude-plugin/plugin.json`, and
 `dist/` alongside your change — CI fails if any of them is stale. Do not
 hand-edit those generated files; regenerate them with the commands above.
+
+### Run the tests
+
+Run the three test suites checked by CI from the repository root. The two
+pytest suites need pytest installed (`python3 -m pip install pytest`).
+
+```bash
+python3 -m unittest discover -s scripts -t scripts -p "test_*.py"
+python3 -m pytest -q packages/harness/tests
+python3 -m pytest -q packages/yazhi_skills/tests
+```
