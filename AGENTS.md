@@ -6,13 +6,15 @@ Scope: the agent and developer harness for changing the shared `yazhi-skills` ca
 
 ## Read order
 
-1. [`README.md`](./README.md) — install, catalog, contribution workflow.
-2. [`CONTRIBUTING.md`](./CONTRIBUTING.md) — adding/changing a skill and the validation gate.
-3. [`docs/README.md`](./docs/README.md) — current doc index and rules.
-4. [`docs/choose-a-skill.md`](./docs/choose-a-skill.md) — task/audience front door.
-5. [`skills/tools/skill-authoring/SKILL.md`](./skills/tools/skill-authoring/SKILL.md) — the `SKILL.md` contract.
-6. [`docs/yazhi-code-style.md`](./docs/yazhi-code-style.md) — code, architecture and image style.
-7. [`collections/README.md`](./collections/README.md) and [`collections/membership.json`](./collections/membership.json) — collection routing and membership data.
+1. [`YAZHI.md`](./YAZHI.md) — identity: vision, mission, ownership, contribution, final goals.
+2. [`.yazhi/README.md`](./.yazhi/README.md) — repo-specific agent map; `.yazhi/STRUCTURE.md` is the layout standard.
+3. [`README.md`](./README.md) — install, catalog, contribution workflow.
+4. [`CONTRIBUTING.md`](./CONTRIBUTING.md) — adding/changing a skill and the validation gate.
+5. [`docs/README.md`](./docs/README.md) — current doc index and rules.
+6. [`docs/choose-a-skill.md`](./docs/choose-a-skill.md) — task/audience front door.
+7. [`skills/tools/skill-authoring/SKILL.md`](./skills/tools/skill-authoring/SKILL.md) — the `SKILL.md` contract.
+8. [`docs/yazhi-code-style.md`](./docs/yazhi-code-style.md) — code, architecture and image style.
+9. [`collections/README.md`](./collections/README.md) and [`collections/membership.json`](./collections/membership.json) — collection routing and membership data.
 
 ## Hard rules
 
