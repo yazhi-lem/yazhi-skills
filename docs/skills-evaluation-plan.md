@@ -1,6 +1,6 @@
 # Skills evaluation plan
 
-Status: current · Owner: Vajra · Verified: 2026-12-03 against `main`
+Status: current · Owner: maintainers · Verified: 2026-12-03 against `main`
 Scope: How each collection in this repo is evaluated, with what evidence, at what gate, and by whom.
 
 `validate_skills.py` answers "is this file well-shaped?" It cannot answer "does this skill help?". As of 2026-12-03 the catalog is 130 skills, 82,628 body words, in 17 package categories and 7 routing collections — with 0 shape errors and 25 skills over the word target. A clean validator run is therefore a floor, not a verdict.
@@ -114,9 +114,9 @@ Do not delete a skill to improve a score. Retire it because no route to it exist
 | When | What runs | Owner |
 |---|---|---|
 | Every PR | Tier 0 + Tier 1 (`validate.yml`) | Contributor |
-| Any description rewrite, and each release | Tier 2 golden set | Vajra |
+| Any description rewrite, and each release | Tier 2 golden set | maintainers |
 | Quarterly | Tier 3, 3 skills per collection | Collection reviewer (table above) |
-| Quarterly | Tier 4 outcome note per collection | Vajra |
+| Quarterly | Tier 4 outcome note per collection | maintainers |
 
 ## Adding a collection
 
@@ -140,6 +140,5 @@ If it cannot name a failure cost and a reviewer, it is a category, not a collect
 ## See also
 
 - [`skill-efficiency.md`](./skill-efficiency.md) — the rules a Tier 1 failure usually violates.
-- [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) — the overlap map this plan measures.
 - [`../collections/README.md`](../collections/README.md) — the collection tree.
 - [`../skills/tools/skill-authoring/SKILL.md`](../skills/tools/skill-authoring/SKILL.md) — the file contract.

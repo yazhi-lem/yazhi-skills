@@ -7,7 +7,7 @@ Each skill lives at `skills/<category>/<skill-name>/SKILL.md` and follows a comm
 
 **Portability:** skills are generic by default. No absolute or local paths, internal repo names, employee names, or tracker internals; use `<repo>`, `<workspace>`, `<org>`, and Plane. `validate_skills.py` fails on violations.
 
-New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [2026-11-27 skills audit](docs/skills-audit-2026-11-27.md) records what is duplicated, inconsistent, or still being consolidated, and the [evaluation plan](docs/skills-evaluation-plan.md) says how each of the 7 collections is scored and gated.
+New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [evaluation plan](docs/skills-evaluation-plan.md) says how each collection is scored and gated.
 
 This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) format, so the same files work in Claude Code, Claude Desktop, Pi, and any other tool that reads `SKILL.md`. See [Install](#install) for how to import them; Pi users can jump to [`docs/pi.md`](docs/pi.md).
 
@@ -118,7 +118,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 
 Reusable prompt templates live in [`library/prompts/`](library/prompts/README.md), not as skills: PR execution, code review, knowledge extraction, and Tamil cite-or-refuse. Each has named slots, an output contract, failure cases and a changelog. [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) owns when to use one and how to version it. Tamil copy in that library is a draft until a native speaker signs it off.
 
-## Catalog (168 skills)
+## Catalog (167 skills)
 
 ### Agentic (agentic)
 
@@ -202,7 +202,6 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`oviya-design`](skills/fde/oviya-design/SKILL.md) | Design tokens a low-end Tamil UI can actually render |
 | [`thozhan-dev`](skills/fde/thozhan-dev/SKILL.md) | An offline-first shell that stays small on the device |
 | [`uyir-sre`](skills/fde/uyir-sre/SKILL.md) | systemd recovery on a node with no cloud fallback |
-| [`vajra-assistant`](skills/fde/vajra-assistant/SKILL.md) | A co-founder session that ends in durable notes |
 
 ### AI/ML (ai-ml)
 

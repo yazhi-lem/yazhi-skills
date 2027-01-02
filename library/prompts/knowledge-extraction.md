@@ -4,7 +4,7 @@
 |---|---|
 | Version | 1 |
 | Status | tested |
-| Owner | Vajra |
+| Owner | maintainers |
 | Pairs with | `yazhi-code-implement`, `llm-evaluation`, `org-healthy-code` |
 | Eval case | one digital table page, one scanned page, one page with no table |
 

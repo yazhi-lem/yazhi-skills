@@ -48,5 +48,4 @@ For the standing task list see `yazhi-work-status`, for deploy steps see `deploy
 | Skill | Why it is linked |
 | --- | --- |
 | [`deployment-runbook`](../deployment-runbook/SKILL.md) | handing a freshly onboarded node to a customer |
-| [`vajra-assistant`](../vajra-assistant/SKILL.md) | recording the onboarding decision where the next agent reads it |
 | [`uyir-sre`](../uyir-sre/SKILL.md) | what to do when the onboarding daemon dies later |

@@ -1,6 +1,6 @@
 # Collections
 
-Status: current · Owner: Vajra · Verified: 2026-11-27
+Status: current · Owner: maintainers · Verified: 2026-11-27
 Scope: Logical split of the skill catalog by audience and domain.
 
 The canonical package layout stays `skills/<category>/<skill-name>/SKILL.md` — that is what Claude, Pi, the plugin manifest, installer, and bundles all read. This directory adds a second, human-facing tree: curated maps that answer "which skills do I need today?" without forcing readers through every category.
@@ -27,4 +27,4 @@ Rules for this tree:
 - Membership is a partition, not a tag: one primary collection per skill, enforced by `scripts/eval_skills.py --check`.
 - A collection needs ≥ 3 skills, a map with a `Boundary:` or `Order of use` line, and ≥ 3 routing cases — see [`docs/skills-evaluation-plan.md`](../docs/skills-evaluation-plan.md).
 
-See [`docs/choose-a-skill.md`](../docs/choose-a-skill.md) for the short task-first front door and [`docs/skills-audit-2026-11-27.md`](../docs/skills-audit-2026-11-27.md) for why overlap is controlled by boundaries rather than deletion.
+See [`docs/choose-a-skill.md`](../docs/choose-a-skill.md) for the short task-first front door for why overlap is controlled by boundaries rather than deletion.

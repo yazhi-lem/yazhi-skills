@@ -4,7 +4,7 @@
 |---|---|
 | Version | 1 |
 | Status | tested |
-| Owner | Vajra |
+| Owner | maintainers |
 | Pairs with | `yazhi-git-pr`, `org-impactful-change`, `yazhi-code-implement` |
 | Eval case | one merged docs PR and one slice PR per repo |
 

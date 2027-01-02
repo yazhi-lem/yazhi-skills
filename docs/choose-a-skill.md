@@ -1,6 +1,6 @@
 # Choose a skill
 
-Status: current · Owner: Vajra · Verified: 2026-11-28
+Status: current · Owner: maintainers · Verified: 2026-11-28
 Scope: A task-first front door for the 168 skills in this repo.
 
 The full catalog is ordered by category. This page is ordered by **who is asking** and **what they are trying to do**. Pick one primary skill; follow its cross-references only when it names another skill. If two skills seem to fit, the narrower trigger wins.
@@ -141,5 +141,3 @@ In Pi, the [Yazhi extension](../extensions/yazhi/README.md) adds `/yazhi-start`,
 - **Tamil:** reference inventories (`tamil-aksharas`, `tamil-aksharas`, `tamil-numerals-symbols`) answer "what glyphs exist"; processing/writing skills answer "what should I do with them".
 - **Issues and PRs:** `yazhi-code-writeup` owns the draft and the create step; `org-impactful-change` owns the PR body contract; `org-issue-triage` owns close/keep decisions.
 - **Session start:** `yazhi-work-start` resolves the person, Plane task, and repo; `yazhi-code-orient` maps the repo once the task is chosen.
-
-See [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) for why these boundaries exist and what is still being consolidated.

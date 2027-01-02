@@ -1,6 +1,6 @@
 # Code and image style profile — Python services and the Next.js site
 
-Status: current · Owner: Vajra · Verified: 2026-12-15
+Status: current · Owner: maintainers · Verified: 2026-12-15
 Scope: The concrete style rules behind `code-designer` and `code-architect`. Read the owning repo's current docs before applying them; this page is a map, not a replacement.
 
 ## Sources of truth

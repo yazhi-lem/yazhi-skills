@@ -1,6 +1,6 @@
 # Using yazhi-skills with Pi
 
-Status: current · Owner: Vajra · Verified: 2026-11-28 against `main`
+Status: current · Owner: maintainers · Verified: 2026-11-28 against `main`
 Scope: How to install and invoke these skills in the Pi coding agent.
 
 Every skill here is a plain directory containing `SKILL.md`, which is the

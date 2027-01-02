@@ -1,6 +1,6 @@
 # Pi harness lessons for yazhi-code
 
-Status: current · Owner: Vajra · Verified: 2026-11-27
+Status: current · Owner: maintainers · Verified: 2026-11-27
 Scope: What the Pi coding agent harness actually does, and which `yazhi-code` skill owns each lesson.
 
 Sources read from `<pi-package>/`: `README.md`; `docs/skills.md`, `how-pi-works.md`, `sessions.md`, `compaction.md`, `security.md`, `codemode.md`, `prompt-templates.md`, `sdk.md`; and the `examples/extensions/` implementations for git checkpoints, permission gates, plan mode, subagents, dirty-repo guards, confirm-destructive, and handoff.
