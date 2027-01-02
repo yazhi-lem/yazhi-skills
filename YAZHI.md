@@ -31,6 +31,8 @@ Use the shared [`yazhi-skills`](https://github.com/yazhi-lem/yazhi-skills) workf
 
 Follow `CONTRIBUTING.md`: one skill directory per task, `name` matching directory, description starts "Use when...", one primary collection in `collections/membership.json`, generic skill text (no local paths or internal names), regenerate `skills.json`/manifests/`dist/` and never hand-edit them; skill-contract changes affect every consumer repo, so use `org-cross-repo-change`.
 
+## Final goals
+
 1. Provide one portable, validated, evaluated and certified skills catalogue that every Yazhi repo and supported agent host can install.
 2. Keep each skill atomic with a clear trigger and evidence, and keep workflow text out of consuming repos (link, do not copy).
 3. Keep counts and claims read from disk (`skills.json`), generated artefacts current, and contribution routed through `skill-authoring`.
