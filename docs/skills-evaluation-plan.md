@@ -140,6 +140,5 @@ If it cannot name a failure cost and a reviewer, it is a category, not a collect
 ## See also
 
 - [`skill-efficiency.md`](./skill-efficiency.md) — the rules a Tier 1 failure usually violates.
-- [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) — the overlap map this plan measures.
 - [`../collections/README.md`](../collections/README.md) — the collection tree.
 - [`../skills/tools/skill-authoring/SKILL.md`](../skills/tools/skill-authoring/SKILL.md) — the file contract.

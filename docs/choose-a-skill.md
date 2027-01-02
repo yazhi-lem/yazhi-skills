@@ -141,5 +141,3 @@ In Pi, the [Yazhi extension](../extensions/yazhi/README.md) adds `/yazhi-start`,
 - **Tamil:** reference inventories (`tamil-aksharas`, `tamil-aksharas`, `tamil-numerals-symbols`) answer "what glyphs exist"; processing/writing skills answer "what should I do with them".
 - **Issues and PRs:** `yazhi-code-writeup` owns the draft and the create step; `org-impactful-change` owns the PR body contract; `org-issue-triage` owns close/keep decisions.
 - **Session start:** `yazhi-work-start` resolves the person, Plane task, and repo; `yazhi-code-orient` maps the repo once the task is chosen.
-
-See [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) for why these boundaries exist and what is still being consolidated.

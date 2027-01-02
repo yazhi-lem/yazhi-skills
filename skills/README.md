@@ -4,7 +4,7 @@ Status: current · Verified: 2026-11-28
 
 Canonical skill catalog for this repository. Layout: `skills/<category>/<skill-name>/SKILL.md`.
 
-Not sure which one to use? [`docs/choose-a-skill.md`](../docs/choose-a-skill.md) routes by task/audience; [`docs/skills-audit-2026-11-27.md`](../docs/skills-audit-2026-11-27.md) explains the current overlap and consolidation plan.
+Not sure which one to use? [`docs/choose-a-skill.md`](../docs/choose-a-skill.md) routes by task/audience;
 
 | Category | Covers |
 |---|---|

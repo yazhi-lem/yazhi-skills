@@ -7,7 +7,7 @@ Each skill lives at `skills/<category>/<skill-name>/SKILL.md` and follows a comm
 
 **Portability:** skills are generic by default. No absolute or local paths, internal repo names, employee names, or tracker internals; use `<repo>`, `<workspace>`, `<org>`, and Plane. `validate_skills.py` fails on violations.
 
-New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [2026-11-27 skills audit](docs/skills-audit-2026-11-27.md) records what is duplicated, inconsistent, or still being consolidated, and the [evaluation plan](docs/skills-evaluation-plan.md) says how each of the 7 collections is scored and gated.
+New here? Start with [Choose a skill](docs/choose-a-skill.md) — it routes by task and audience (maintainers, developers, designers, commons) instead of by category. The [evaluation plan](docs/skills-evaluation-plan.md) says how each collection is scored and gated.
 
 This is the portable [Agent Skills](https://code.claude.com/docs/en/skills) format, so the same files work in Claude Code, Claude Desktop, Pi, and any other tool that reads `SKILL.md`. See [Install](#install) for how to import them; Pi users can jump to [`docs/pi.md`](docs/pi.md).
 

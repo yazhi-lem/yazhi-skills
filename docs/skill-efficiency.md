@@ -29,4 +29,4 @@ A skill is prompt context, not documentation. Every extra paragraph competes wit
 
 The validator now surfaces **25 skills above 700 words** as warnings. They are not errors because deleting procedural detail without an owner is worse than a long skill. Reduce them one at a time: choose the longest, move its reference material to the owning skill, run `validate_skills.py`, and regenerate bundles in the same PR. `--strict` becomes a CI gate only when that count reaches zero.
 
-See [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) for the overlap map and [`choose-a-skill.md`](./choose-a-skill.md) for the audience front doors.
+See [`choose-a-skill.md`](./choose-a-skill.md) for the audience front doors.

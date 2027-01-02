@@ -13,9 +13,7 @@ Documentation index for the yazhi-skills repository.
 | [`skill-efficiency.md`](./skill-efficiency.md) | Conciseness, routing, and status-claim rules for skills |
 | [`skills-evaluation-plan.md`](./skills-evaluation-plan.md) | The four evaluation tiers, per-collection rubrics, gates, and cadence |
 | [`skills-certification.md`](./skills-certification.md) | Certification levels, evidence, registry shape and expiry rules |
-| [`skills-organization-plan.md`](./skills-organization-plan.md) | The six-phase programme: budget, triggers, balance, behavior, outcome |
 | [`../evals/`](../evals/) | Routing golden set, ratchet baseline, and generated scorecard |
-| [`skills-audit-2026-11-27.md`](./skills-audit-2026-11-27.md) | Hard review: duplicate triggers, stale facts, consistency debt, consolidation plan |
 | [`pi.md`](./pi.md) | Installing and invoking the skills in the Pi coding agent |
 | [`../.codex-plugin/`](../.codex-plugin/) | Codex, Cursor and `.agents` manifests — one skills tree, one manifest per host |
 | [`../extensions/yazhi/README.md`](../extensions/yazhi/README.md) | Yazhi Pi extension: `/yazhi-start`, `/yazhi-purpose`, `/yazhi-review`, `/yazhi-issue`, `/yazhi-change`, and safety gates |
