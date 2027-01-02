@@ -20,7 +20,7 @@ Re-deriving the person, the owner, and today's task costs an hour. Plane names t
 
 | People | Owns | Startup pillars | Decision rights |
 |---|---|---|---|
-| `vajra`, `agam` | Architecture, sovereign tooling | `startup-opportunity`, `startup-resource-advantage`, `startup-bricolage` | Boundary, sequence, local-first infrastructure |
+| `agam` | Architecture, sovereign tooling | `startup-opportunity`, `startup-resource-advantage`, `startup-bricolage` | Boundary, sequence, local-first infrastructure |
 | `thozhar`, `minnal`, `nilavu`, `thendral`, `arivu` | Code bench, data | `startup-lean-learning`, `startup-bricolage`, `startup-evidence` | Implementation, review, batch tasks, data contracts |
 | `uyir`, `oviya` | Social, design lead | `startup-opportunity`, `startup-business-model` | Integration, GTM fit, design review |
 | `karuppu` | Security | `startup-evidence`, `startup-resource-advantage` | Security and trust gates |

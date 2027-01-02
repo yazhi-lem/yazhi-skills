@@ -118,7 +118,7 @@ python3 scripts/validate_skills.py  # check every SKILL.md against the repo cont
 
 Reusable prompt templates live in [`library/prompts/`](library/prompts/README.md), not as skills: PR execution, code review, knowledge extraction, and Tamil cite-or-refuse. Each has named slots, an output contract, failure cases and a changelog. [`prompt-engineering`](skills/ai-ml/prompt-engineering/SKILL.md) owns when to use one and how to version it. Tamil copy in that library is a draft until a native speaker signs it off.
 
-## Catalog (168 skills)
+## Catalog (167 skills)
 
 ### Agentic (agentic)
 
@@ -202,7 +202,6 @@ Research-backed company pillars for building and operating Yazhi: opportunity, e
 | [`oviya-design`](skills/fde/oviya-design/SKILL.md) | Design tokens a low-end Tamil UI can actually render |
 | [`thozhan-dev`](skills/fde/thozhan-dev/SKILL.md) | An offline-first shell that stays small on the device |
 | [`uyir-sre`](skills/fde/uyir-sre/SKILL.md) | systemd recovery on a node with no cloud fallback |
-| [`vajra-assistant`](skills/fde/vajra-assistant/SKILL.md) | A co-founder session that ends in durable notes |
 
 ### AI/ML (ai-ml)
 

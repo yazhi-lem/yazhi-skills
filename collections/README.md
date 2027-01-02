@@ -1,6 +1,6 @@
 # Collections
 
-Status: current · Owner: Vajra · Verified: 2026-11-27
+Status: current · Owner: maintainers · Verified: 2026-11-27
 Scope: Logical split of the skill catalog by audience and domain.
 
 The canonical package layout stays `skills/<category>/<skill-name>/SKILL.md` — that is what Claude, Pi, the plugin manifest, installer, and bundles all read. This directory adds a second, human-facing tree: curated maps that answer "which skills do I need today?" without forcing readers through every category.

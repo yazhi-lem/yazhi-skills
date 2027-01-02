@@ -6,7 +6,7 @@
 |---|---|
 | Version | 1 |
 | Status | draft |
-| Owner | Vajra |
+| Owner | maintainers |
 | Pairs with | `tamil-content-writing`, `harness-language-contract`, `llm-evaluation` |
 | Eval case | 5 in-corpus questions, 5 out-of-corpus questions, 2 Tanglish inputs |
 

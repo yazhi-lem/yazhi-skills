@@ -73,7 +73,7 @@ every document is dated, and onboarding is a runnable checklist.
 ## Collaboration
 
 - **Receives from:** every agent (status, new roles), the human (org changes).
-- **Hands off to:** `vajra` (structural decisions), the human (people decisions).
+- **Hands off to:** the coordinator (structural decisions), the human (people decisions).
 - **Escalates to:** the human when a role should be retired rather than documented.
 
 ## Output contract

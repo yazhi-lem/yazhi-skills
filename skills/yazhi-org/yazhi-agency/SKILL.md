@@ -9,7 +9,6 @@ A roster is not an org. Eighteen roles produce nothing until work is routed to o
 
 | Role | Agent | Use when | Writes? |
 |---|---|---|---|
-| Coordinator | `vajra` | The task is vague, architectural, or spans roles | no |
 | Coder Lead | `thozhar` | Code quality, dispatch, and final code review | yes |
 | Pair Programmer | `minnal` | Fast local slice, component edit, test update | yes |
 | Deep Worker | `nilavu` | Multi-file refactor, migration, recovery | yes |

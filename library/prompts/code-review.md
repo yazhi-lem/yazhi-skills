@@ -4,7 +4,7 @@
 |---|---|
 | Version | 1 |
 | Status | tested |
-| Owner | Vajra |
+| Owner | maintainers |
 | Pairs with | `secure-code-review`, `org-healthy-code`, `yazhi-git-pr` |
 | Eval case | one small diff, one auth-touching diff, one docs-only diff |
 

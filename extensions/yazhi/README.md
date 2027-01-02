@@ -1,6 +1,6 @@
 # Yazhi Pi extension
 
-Status: current · Owner: Vajra · Verified: 2026-11-28
+Status: current · Owner: maintainers · Verified: 2026-11-28
 Scope: A thin Pi harness adapter for the `yazhi-purpose` and `yazhi-code` skills.
 
 This extension does not auto-commit, auto-push, replace tools, or change model settings. It adds five commands and three conservative gates that follow Pi's own examples (`git-checkpoint`, `permission-gate`, `protected-paths`, `dirty-repo-guard`).

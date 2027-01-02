@@ -73,7 +73,7 @@ ratios are measured, and Tamil text has been tested at the real lengths.
 
 ## Collaboration
 
-- **Receives from:** `vajra` (scope), `thozhar` (implementation constraints), the human (brand decisions).
+- **Receives from:** the coordinator (scope), `thozhar` (implementation constraints), the human (brand decisions).
 - **Hands off to:** `thozhar` (code lead), `minnal` (fast UI slice), `kanaku` (pitch visuals), `anbu` (design docs).
 - **Escalates to:** the human for brand-level decisions.
 

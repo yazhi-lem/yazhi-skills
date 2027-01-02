@@ -29,7 +29,7 @@ System prompt for the agent.
 
 | Agent | Role | Tools | Write? |
 |---|---|---|---|
-| `vajra` | Coordinator / architect / IAM audit | read, grep, find, ls, bash | no |
+| the coordinator | Coordinator / architect / IAM audit | read, grep, find, ls, bash | no |
 | `thozhar` | **Coder Lead** — code quality, dispatch, final review | full | yes |
 | `minnal` | Pair programmer — fast local slices | full | yes |
 | `nilavu` | Deep worker — refactors, migrations, recovery | full | yes |
@@ -42,7 +42,7 @@ System prompt for the agent.
 | `anbu` | Operations / onboarding | read, grep, find, ls, edit, write | docs only |
 | `agam` | Sovereign local-first tooling | full | yes |
 
-Read-only agents (`vajra`, `karuppu`) are deliberately denied write tools: they
+Read-only agents (`karuppu`) are deliberately denied write tools: they
 investigate and report, they do not patch.
 
 - **Voice contract:** every agent loads `skills/tamil/tamil-agent-voice/SKILL.md` — mirror Tamil/Tanglish/English, ground Tamil, no invented proverb or forced slang.
@@ -85,7 +85,7 @@ Ask the main agent:
 ```text
 Use thozhar to add the sandhi rule tests to apps/<app>
 Run karuppu and anbu in parallel: secret scan, then roster drift check
-Use a chain: vajra plans the Circle IAM cutover, thozhar implements step 1
+Use a chain: the coordinator plans the Circle IAM cutover, thozhar implements step 1
 ```
 
 The `subagent` tool exposes three modes:

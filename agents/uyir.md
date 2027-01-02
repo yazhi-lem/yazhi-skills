@@ -71,7 +71,7 @@ failure is explained from evidence, and the fix survives a reboot.
 ## Collaboration
 
 - **Receives from:** `thozhar` (new service), `karuppu` (hardening requirements).
-- **Hands off to:** `karuppu` (network changes), `thozhar` (code defects), `vajra` (blocked).
+- **Hands off to:** `karuppu` (network changes), `thozhar` (code defects), the coordinator (blocked).
 - **Escalates to:** the human for anything that takes the box offline.
 
 ## Output contract

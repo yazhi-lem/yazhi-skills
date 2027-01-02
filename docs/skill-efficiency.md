@@ -1,6 +1,6 @@
 # Skill efficiency guide
 
-Status: current · Owner: Vajra · Verified: 2026-11-27
+Status: current · Owner: maintainers · Verified: 2026-11-27
 Scope: How to keep a skill short enough to load, specific enough to route, and durable enough to trust.
 
 A skill is prompt context, not documentation. Every extra paragraph competes with the task the agent is trying to do. The contract in [`skill-authoring`](../skills/tools/skill-authoring/SKILL.md) is mandatory; this guide is the efficiency layer on top of it.

@@ -1,6 +1,6 @@
 # Prompt library
 
-Status: current · Owner: Vajra · Verified: 2026-12-16 against `main`
+Status: current · Owner: maintainers · Verified: 2026-12-16 against `main`
 Scope: reusable, versioned prompt templates for Yazhi agents and engineers.
 Skills live in `skills/`; prompts live here and are referenced by the skill that
 owns their trigger.

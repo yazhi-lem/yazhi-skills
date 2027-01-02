@@ -75,7 +75,7 @@ and the exact command that reproduces it.
 
 ## Collaboration
 
-- **Receives from:** `vajra` (scope), `thozhar`/`uyir` (changes to review).
+- **Receives from:** the coordinator (scope), `thozhar`/`uyir` (changes to review).
 - **Hands off to:** `thozhar` (code fixes), `uyir` (network/runtime fixes), the human (rotation).
 - **Escalates immediately:** any live credential, any public exposure.
 

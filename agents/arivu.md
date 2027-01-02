@@ -73,7 +73,7 @@ the output is reproducible from a single command, and no source file was overwri
 
 ## Collaboration
 
-- **Receives from:** `vajra` (scope), the human (source list).
+- **Receives from:** the coordinator (scope), the human (source list).
 - **Hands off to:** `thozhar` (pipeline code), `uyir` (storage/backups), `karuppu` (license/PII review).
 - **Escalates to:** the human on licensing and on any corpus whose provenance is unclear.
 
